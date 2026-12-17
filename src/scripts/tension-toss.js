@@ -1,5 +1,5 @@
 /**
- * IDEAL STUDY LIBRARY — EXAM TENSION SHREDDER & PAPER TOSS (तनाव मुक्ति)
+ * IDEAL STUDY LIBRARY — EXAM TENSION SHREDDER & PAPER TOSS
  * 100% Free, Hilarious, Dopamine-Boosting Single Player Stress Reliever
  * Realistic Parabolic Trajectory, Wind Mechanics & Funny Hinglish Feedback
  */
@@ -111,7 +111,7 @@ export class TensionPaperTossGame {
     this.container.innerHTML = `
       <div class="toss-header-bar">
         <div>
-          <h3 class="game-panel-title">🗑️ Exam Tension Shredder (तनाव मुक्ति)</h3>
+          <h3 class="game-panel-title">🗑️ Exam Tension Shredder</h3>
           <p class="game-panel-desc">
             Crush your study anxiety, syllabus backlog, and Sharma Ji's comparative taunts into a paper ball and fling it into the Library Recycle Bin!
           </p>

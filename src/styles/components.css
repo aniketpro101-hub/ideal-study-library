@@ -3761,10 +3761,31 @@
 .zen-modal-header {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  padding: 1.25rem 1.5rem;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1.15rem 1.35rem;
   border-bottom: 1px solid rgba(74, 20, 140, 0.08);
   background: linear-gradient(135deg, rgba(250, 245, 255, 0.9) 0%, rgba(243, 232, 255, 0.9) 100%);
+  flex-shrink: 0;
+}
+.zen-modal-header .modal-close-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(74, 20, 140, 0.08);
+  color: var(--color-imperial-purple);
+  font-size: 1.35rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.zen-modal-header .modal-close-btn:hover {
+  background: rgba(74, 20, 140, 0.16);
+  transform: scale(1.06);
 }
 .zen-header-badge {
   font-size: 1.8rem;
@@ -3774,25 +3795,33 @@
   font-size: 1.25rem;
   color: var(--color-imperial-purple);
   margin-top: 0.15rem;
+  line-height: 1.25;
 }
 
 .zen-tabs-bar {
   display: flex;
+  align-items: stretch;
   border-bottom: 1px solid rgba(74, 20, 140, 0.08);
   background: #FFF;
-  overflow-x: auto;
+  flex-shrink: 0;
 }
 .zen-tab-btn {
   flex: 1;
-  padding: 0.75rem 0.65rem;
-  font-size: 0.84rem;
+  min-width: 0;
+  padding: 0.72rem 0.5rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: var(--color-text-secondary);
   background: none;
   border: none;
   border-bottom: 2.5px solid transparent;
   cursor: pointer;
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.25;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   transition: all var(--transition-fast);
 }
 .zen-tab-btn:hover {
@@ -3806,9 +3835,16 @@
 }
 
 .zen-modal-body {
-  padding: 1.25rem 1.5rem;
+  padding: 1.15rem 1.35rem;
   overflow-y: auto;
   flex: 1;
+  min-height: 0;
+}
+.zen-modal-footer {
+  padding: 0.85rem 1.35rem;
+  border-top: 1px solid rgba(74, 20, 140, 0.08);
+  background: rgba(250, 245, 255, 0.75);
+  flex-shrink: 0;
 }
 .zen-tab-panel {
   display: none;
@@ -4698,8 +4734,53 @@
   .chess-arena-layout {
     grid-template-columns: 1fr;
   }
+  .chess-header-bar {
+    gap: 0.85rem;
+  }
+  .chess-header-controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.35rem;
+    width: 100%;
+  }
+  .chess-mini-btn {
+    justify-content: center;
+    padding: 0.4rem 0.25rem;
+    font-size: 0.72rem;
+    white-space: nowrap;
+  }
+  .chess-mode-pills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.35rem;
+  }
+  .chess-mode-pill {
+    justify-content: center;
+    text-align: center;
+    padding: 0.45rem 0.3rem;
+    font-size: 0.72rem;
+    line-height: 1.2;
+  }
+  .chess-bot-settings {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.35rem;
+  }
+  .chess-bot-settings > span,
+  .chess-bot-settings > label {
+    grid-column: 1 / -1;
+    font-size: 0.76rem;
+  }
+  .bot-level-btn {
+    padding: 0.35rem 0.25rem;
+    font-size: 0.72rem;
+    text-align: center;
+  }
   .chess-board-column {
     max-width: 360px;
+  }
+  .chess-piece {
+    font-size: clamp(1.55rem, 6.2vw, 2.2rem);
   }
   .chess-online-card {
     grid-template-columns: 1fr;
@@ -4825,29 +4906,40 @@
 
 .bubble-arena-container {
   position: relative;
-  height: 320px;
+  min-height: 290px;
+  padding: 1.25rem 1rem;
   border-radius: var(--radius-lg);
-  background: radial-gradient(circle at 50% 50%, rgba(250, 245, 255, 0.8), rgba(243, 232, 255, 0.4));
+  background: radial-gradient(circle at 50% 50%, rgba(250, 245, 255, 0.85), rgba(243, 232, 255, 0.45));
   border: 1px dashed rgba(74, 20, 140, 0.18);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-content: center;
+  gap: 0.75rem;
   overflow: hidden;
 }
 .zen-bubble-item {
-  position: absolute;
+  position: relative;
+  width: 92px;
+  height: 92px;
+  padding: 0.4rem;
+  flex-shrink: 0;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.95), rgba(234, 220, 255, 0.75));
+  background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.96), rgba(234, 220, 255, 0.78));
   border: 1.5px solid rgba(124, 58, 237, 0.35);
-  box-shadow: 0 6px 20px rgba(74, 20, 140, 0.15), inset 0 2px 4px rgba(255, 255, 255, 0.9);
+  box-shadow: 0 6px 20px rgba(74, 20, 140, 0.14), inset 0 2px 4px rgba(255, 255, 255, 0.9);
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
   font-size: 0.72rem;
+  line-height: 1.2;
   font-weight: 800;
   color: var(--color-imperial-purple);
   cursor: pointer;
   user-select: none;
-  animation: bubbleFloat 4s infinite ease-in-out alternate;
-  transition: transform 0.2s ease, opacity 0.2s ease;
+  animation: bubbleFloat 3.6s infinite ease-in-out alternate;
+  transition: transform 0.2s ease, opacity 0.25s ease;
 }
 .zen-bubble-item:hover {
   transform: scale(1.1);
@@ -4949,14 +5041,51 @@
     font-size: 1.6rem;
   }
   .bubble-arena-container {
-    height: 260px;
+    min-height: 260px;
+    padding: 0.9rem 0.6rem;
+    gap: 0.55rem;
+  }
+  .zen-bubble-item {
+    width: 78px;
+    height: 78px;
+    font-size: 0.66rem;
+    padding: 0.3rem;
+  }
+  .math-arena-box {
+    padding: 1.35rem 1rem;
+  }
+  .math-question-text {
+    font-size: clamp(1.45rem, 5.5vw, 1.9rem);
   }
   .math-options-grid {
     grid-template-columns: repeat(2, 1fr);
   }
   .zen-focus-modal {
     width: min(540px, calc(100% - 24px));
-    max-height: 92vh;
+    max-height: 90vh;
+  }
+  .zen-modal-header {
+    padding: 0.95rem 1rem;
+  }
+  .zen-modal-title {
+    font-size: 1.05rem;
+  }
+  .zen-tab-btn {
+    font-size: 0.73rem;
+    padding: 0.55rem 0.3rem;
+  }
+  .zen-modal-body {
+    padding: 0.9rem 1rem;
+  }
+  .zen-sound-card {
+    padding: 0.7rem 0.85rem;
+    gap: 0.65rem;
+  }
+  .zen-sound-icon {
+    font-size: 1.35rem;
+  }
+  .zen-modal-footer {
+    padding: 0.75rem 1rem;
   }
 }
 

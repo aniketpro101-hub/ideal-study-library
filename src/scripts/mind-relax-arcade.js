@@ -299,17 +299,8 @@ function initBubbleStressGame() {
       const text = AFFIRMATIONS[i % AFFIRMATIONS.length];
       bubble.textContent = text;
 
-      // Random position & float delay
-      const left = Math.floor(Math.random() * 80) + 8;
-      const top = Math.floor(Math.random() * 75) + 10;
-      const delay = (Math.random() * 2).toFixed(1);
-      const size = Math.floor(Math.random() * 20) + 70; // 70px to 90px
-
-      bubble.style.left = `${left}%`;
-      bubble.style.top = `${top}%`;
+      const delay = ((i * 0.28) % 2.4).toFixed(2);
       bubble.style.animationDelay = `${delay}s`;
-      bubble.style.width = `${size}px`;
-      bubble.style.height = `${size}px`;
 
       bubble.addEventListener('click', (e) => {
         popBubble(bubble, e);

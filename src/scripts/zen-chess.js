@@ -1,5 +1,5 @@
 /**
- * IDEAL STUDY LIBRARY — ZEN SCHOLAR CHESS (शतरंज शांति)
+ * IDEAL STUDY LIBRARY — ZEN SCHOLAR CHESS
  * 100% Free, Zero-Server, Browser-Memory Multiplayer & Zen Solo Bot
  * PeerJS WebRTC P2P + BroadcastChannel fallback + QR Code Generator
  */
@@ -128,7 +128,7 @@ export class ZenChessGame {
     this.container.innerHTML = `
       <div class="chess-header-bar">
         <div>
-          <h3 class="game-panel-title">♟️ Zen Scholar Chess (शतरंज शांति)</h3>
+          <h3 class="game-panel-title">♟️ Zen Scholar Chess</h3>
           <p class="game-panel-desc">
             Play with your library friend over <strong>Free Serverless Room PIN or QR Code</strong>, or enjoy a calm cognitive reset against our friendly Zen Study Bot.
           </p>
