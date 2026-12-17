@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="favGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A148C" />
+      <stop offset="50%" stop-color="#7B1FA2" />
+      <stop offset="100%" stop-color="#E91E63" />
+    </linearGradient>
+    <linearGradient id="favFlame" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#E91E63" />
+      <stop offset="100%" stop-color="#FFB300" />
+    </linearGradient>
+  </defs>
+
+  <rect width="128" height="128" rx="28" fill="#1E0A3C" />
+  
+  <g transform="translate(-11, -12)">
+    <!-- Base Book -->
+    <path d="M 75 110 C 50 106, 28 110, 18 118 C 16 119, 14 117, 14 114 C 14 100, 30 96, 75 100 Z" fill="url(#favGrad)" />
+    <path d="M 75 110 C 100 106, 122 110, 132 118 C 134 119, 136 117, 136 114 C 136 100, 120 96, 75 100 Z" fill="url(#favGrad)" />
+    
+    <!-- Rising Lotus Knowledge Petals -->
+    <path d="M 75 98 C 70 74, 66 48, 75 28 C 84 48, 80 74, 75 98 Z" fill="url(#favGrad)" />
+    <path d="M 73 98 C 60 78, 42 62, 50 40 C 65 56, 72 82, 73 98 Z" fill="url(#favGrad)" />
+    <path d="M 77 98 C 90 78, 108 62, 100 40 C 85 56, 78 82, 77 98 Z" fill="url(#favGrad)" />
+    <path d="M 71 101 C 52 86, 26 78, 30 56 C 48 68, 65 88, 71 101 Z" fill="url(#favGrad)" />
+    <path d="M 79 101 C 98 86, 124 78, 120 56 C 102 68, 85 88, 79 101 Z" fill="url(#favGrad)" />
+
+    <!-- Pinnacle Flame -->
+    <path d="M 75 26 C 71 19, 73 12, 75 8 C 77 12, 79 19, 75 26 Z" fill="url(#favFlame)" />
+  </g>
+</svg>

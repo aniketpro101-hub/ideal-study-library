@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "canonical_career_count": 500,
+  "sector_count": 22,
+  "entry_pathway_count": 66,
+  "modern_specialization_count": 103,
+  "career_ids_unique": true,
+  "career_titles_unique": true,
+  "pathway_source_related_link_checks": "pass",
+  "sector_mirror_check": "pass",
+  "excluded_content_scan": "pass",
+  "institution_directory_count": 0,
+  "failures": [],
+  "factual_validation": "Not established by machine checks. Profiles are concise editorial guidance, with qualitative scope and source verification limits.",
+  "counting_note": "Master and sector files intentionally mirror the same 500 IDs. Indexes, courses, sources and ways of working are not additional careers."
+}

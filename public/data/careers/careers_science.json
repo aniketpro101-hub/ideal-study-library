@@ -1,0 +1,1649 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "science",
+    "title": "Pure science, life science and research",
+    "scope_context": "Science careers include laboratory, analytical, computational and field work. Research appointments generally require specialization and often postgraduate or doctoral training.",
+    "typical_workplaces": [
+      "Research laboratories",
+      "Industrial R&D",
+      "Testing facilities",
+      "Universities",
+      "Biotechnology companies"
+    ],
+    "technology_and_future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+    "source_ids": [
+      "ugc",
+      "nqr"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-astronomer-and-astrophysicist",
+      "title": "Astronomer and astrophysicist",
+      "sector_id": "science",
+      "what_you_do": "Study celestial objects and physical processes in the universe.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Physics",
+        "mathematics",
+        "computation"
+      ],
+      "scope_today": "A long research-oriented path, commonly requiring doctoral study rather than an astronomy short course.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-geophysicist",
+        "career-mathematician",
+        "career-biochemist"
+      ],
+      "tags": [
+        "science",
+        "Physics",
+        "mathematics"
+      ],
+      "seo": {
+        "meta_title": "Astronomer and astrophysicist",
+        "meta_description": "Study celestial objects and physical processes in the universe."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-biochemist",
+      "title": "Biochemist",
+      "sector_id": "science",
+      "what_you_do": "Study chemical processes in living systems.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Biochemical assays",
+        "laboratory methods",
+        "data interpretation"
+      ],
+      "scope_today": "Research and industrial pathways usually need strong practical training and often postgraduate specialization.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-geologist",
+        "career-astronomer-and-astrophysicist",
+        "career-bioinformatics-analyst"
+      ],
+      "tags": [
+        "science",
+        "Biochemical assays",
+        "laboratory methods"
+      ],
+      "seo": {
+        "meta_title": "Biochemist",
+        "meta_description": "Study chemical processes in living systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-bioinformatics-analyst",
+      "title": "Bioinformatics analyst",
+      "sector_id": "science",
+      "what_you_do": "Develop or use computational methods for biological data.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Programming",
+        "biology",
+        "statistics"
+      ],
+      "scope_today": "Works across research and life sciences; biology-only or coding-only preparation can leave important gaps.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-genomics-analyst",
+        "career-clinical-data-manager",
+        "career-astronomer-and-astrophysicist"
+      ],
+      "tags": [
+        "science",
+        "Programming",
+        "biology"
+      ],
+      "seo": {
+        "meta_title": "Bioinformatics analyst",
+        "meta_description": "Develop or use computational methods for biological data."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-biologist",
+      "title": "Biologist",
+      "sector_id": "science",
+      "what_you_do": "Study organisms and biological systems through field or laboratory work.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Biological methods",
+        "observation",
+        "data analysis"
+      ],
+      "scope_today": "A broad degree often needs specialization for a defined research or industrial role.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-meteorologist",
+        "career-oceanographer",
+        "career-astronomer-and-astrophysicist"
+      ],
+      "tags": [
+        "science",
+        "Biological methods",
+        "observation"
+      ],
+      "seo": {
+        "meta_title": "Biologist",
+        "meta_description": "Study organisms and biological systems through field or laboratory work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-biostatistician",
+      "title": "Biostatistician",
+      "sector_id": "science",
+      "what_you_do": "Design and analyse health and life-science studies.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Statistics",
+        "study design",
+        "statistical software"
+      ],
+      "scope_today": "Often needs specialist postgraduate training; rigorous inference is more important than software familiarity alone.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-astronomer-and-astrophysicist",
+        "career-biochemist",
+        "career-bioinformatics-analyst"
+      ],
+      "tags": [
+        "science",
+        "Statistics",
+        "study design"
+      ],
+      "seo": {
+        "meta_title": "Biostatistician",
+        "meta_description": "Design and analyse health and life-science studies."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-biotechnologist",
+      "title": "Biotechnologist",
+      "sector_id": "science",
+      "what_you_do": "Apply biological processes to products, manufacturing or research.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Bioprocessing",
+        "laboratory skills",
+        "quality"
+      ],
+      "scope_today": "Job titles vary; distinguish actual technical work from promotional claims about the degree name.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-hydrologist",
+        "career-industrial-research-scientist",
+        "career-nanomaterials-researcher"
+      ],
+      "tags": [
+        "science",
+        "Bioprocessing",
+        "laboratory skills"
+      ],
+      "seo": {
+        "meta_title": "Biotechnologist",
+        "meta_description": "Apply biological processes to products, manufacturing or research."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-chemist",
+      "title": "Chemist",
+      "sector_id": "science",
+      "what_you_do": "Analyse substances and develop chemical methods or products.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Analytical chemistry",
+        "laboratory safety",
+        "measurement"
+      ],
+      "scope_today": "Industrial and testing roles differ from research; instrument competence helps translate a degree into employment.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-industrial-research-scientist",
+        "career-scientific-instrument-specialist",
+        "career-astronomer-and-astrophysicist"
+      ],
+      "tags": [
+        "science",
+        "Analytical chemistry",
+        "laboratory safety"
+      ],
+      "seo": {
+        "meta_title": "Chemist",
+        "meta_description": "Analyse substances and develop chemical methods or products."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-clinical-data-manager",
+      "title": "Clinical data manager",
+      "sector_id": "science",
+      "what_you_do": "Maintain consistent, traceable data for clinical studies.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Data quality",
+        "clinical terminology",
+        "database workflows"
+      ],
+      "scope_today": "Life-science and data skills combine here; accuracy and audit trails are central responsibilities.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bioinformatics-analyst",
+        "career-genomics-analyst",
+        "career-astronomer-and-astrophysicist"
+      ],
+      "tags": [
+        "science",
+        "Data quality",
+        "clinical terminology"
+      ],
+      "seo": {
+        "meta_title": "Clinical data manager",
+        "meta_description": "Maintain consistent, traceable data for clinical studies."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-clinical-research-coordinator",
+      "title": "Clinical research coordinator",
+      "sector_id": "science",
+      "what_you_do": "Coordinate study documentation and participant processes under supervision.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Study documentation",
+        "ethics",
+        "communication"
+      ],
+      "scope_today": "Trial procedures and participant protection matter; a certificate does not authorize independent clinical practice.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr",
+        "ncahp"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-astronomer-and-astrophysicist",
+        "career-biochemist",
+        "career-bioinformatics-analyst"
+      ],
+      "tags": [
+        "science",
+        "Study documentation",
+        "ethics"
+      ],
+      "seo": {
+        "meta_title": "Clinical research coordinator",
+        "meta_description": "Coordinate study documentation and participant processes under supervision."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-forensic-scientist",
+      "title": "Forensic scientist",
+      "sector_id": "science",
+      "what_you_do": "Examine physical evidence using validated scientific methods.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Laboratory methods",
+        "evidence integrity",
+        "reporting"
+      ],
+      "scope_today": "Laboratory appointments have subject-specific requirements; a degree does not grant police powers.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-astronomer-and-astrophysicist",
+        "career-biochemist",
+        "career-bioinformatics-analyst"
+      ],
+      "tags": [
+        "science",
+        "Laboratory methods",
+        "evidence integrity"
+      ],
+      "seo": {
+        "meta_title": "Forensic scientist",
+        "meta_description": "Examine physical evidence using validated scientific methods."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-formulation-scientist",
+      "title": "Formulation scientist",
+      "sector_id": "science",
+      "what_you_do": "Develop and test stable, usable pharmaceutical or other formulations.",
+      "entry_pathway_ids": [
+        "route-pharmacy",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-pharmacy",
+          "eligibility": "Recognized DPharm or BPharm and applicable entry, practical and registration requirements.",
+          "typical_time": "DPharm typically 2 academic years plus prescribed training; BPharm typically 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Formulation",
+        "analytical testing",
+        "experimental design"
+      ],
+      "scope_today": "Usually needs relevant technical/postgraduate preparation and strong laboratory experience.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "State registration and applicable examination/practical rules apply. A pharmacy sales course is not pharmacist qualification.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr",
+        "pci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-pharmacovigilance-associate",
+        "career-regulatory-affairs-professional",
+        "career-molecular-biologist"
+      ],
+      "tags": [
+        "science",
+        "Formulation",
+        "analytical testing"
+      ],
+      "seo": {
+        "meta_title": "Formulation scientist",
+        "meta_description": "Develop and test stable, usable pharmaceutical or other formulations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-genomics-analyst",
+      "title": "Genomics analyst",
+      "sector_id": "science",
+      "what_you_do": "Analyse sequence data and interpret genomic patterns.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Genetics",
+        "statistics",
+        "programming"
+      ],
+      "scope_today": "A modern specialization combining biological knowledge and computation; clinical interpretation has additional professional boundaries.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bioinformatics-analyst",
+        "career-clinical-data-manager",
+        "career-physicist"
+      ],
+      "tags": [
+        "science",
+        "Genetics",
+        "statistics"
+      ],
+      "seo": {
+        "meta_title": "Genomics analyst",
+        "meta_description": "Analyse sequence data and interpret genomic patterns."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-geologist",
+      "title": "Geologist",
+      "sector_id": "science",
+      "what_you_do": "Study earth materials, structures and resource processes.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Field mapping",
+        "geology",
+        "data interpretation"
+      ],
+      "scope_today": "Field mobility and specialization matter; resource-related employment can be cyclical.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biochemist",
+        "career-astronomer-and-astrophysicist",
+        "career-bioinformatics-analyst"
+      ],
+      "tags": [
+        "science",
+        "Field mapping",
+        "geology"
+      ],
+      "seo": {
+        "meta_title": "Geologist",
+        "meta_description": "Study earth materials, structures and resource processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-geophysicist",
+      "title": "Geophysicist",
+      "sector_id": "science",
+      "what_you_do": "Use physical measurements to investigate the subsurface.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Physics",
+        "signal processing",
+        "modelling"
+      ],
+      "scope_today": "A specialist postgraduate route with applications in resources, engineering and research.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-astronomer-and-astrophysicist",
+        "career-hydrologist",
+        "career-mathematician"
+      ],
+      "tags": [
+        "science",
+        "Physics",
+        "signal processing"
+      ],
+      "seo": {
+        "meta_title": "Geophysicist",
+        "meta_description": "Use physical measurements to investigate the subsurface."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-hydrologist",
+      "title": "Hydrologist",
+      "sector_id": "science",
+      "what_you_do": "Analyse the movement, storage and availability of water.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Hydrology",
+        "modelling",
+        "field data"
+      ],
+      "scope_today": "Water studies often require relevant postgraduate specialization and careful interpretation of local measurements.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biotechnologist",
+        "career-industrial-research-scientist",
+        "career-nanomaterials-researcher"
+      ],
+      "tags": [
+        "science",
+        "Hydrology",
+        "modelling"
+      ],
+      "seo": {
+        "meta_title": "Hydrologist",
+        "meta_description": "Analyse the movement, storage and availability of water."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-research-scientist",
+      "title": "Industrial research scientist",
+      "sector_id": "science",
+      "what_you_do": "Develop and test new materials, processes or products.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Research design",
+        "measurement",
+        "technical reporting"
+      ],
+      "scope_today": "A progression role usually requiring advanced specialization; R&D budgets and location affect opportunities.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-scientific-instrument-specialist",
+        "career-biotechnologist",
+        "career-hydrologist"
+      ],
+      "tags": [
+        "science",
+        "Research design",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Industrial research scientist",
+        "meta_description": "Develop and test new materials, processes or products."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mathematician",
+      "title": "Mathematician",
+      "sector_id": "science",
+      "what_you_do": "Develop mathematical methods for theoretical or applied problems.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Proofs",
+        "modelling",
+        "computation"
+      ],
+      "scope_today": "Academic research often needs a doctorate; applied roles require relevant computational or domain skills.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-astronomer-and-astrophysicist",
+        "career-geophysicist",
+        "career-hydrologist"
+      ],
+      "tags": [
+        "science",
+        "Proofs",
+        "modelling"
+      ],
+      "seo": {
+        "meta_title": "Mathematician",
+        "meta_description": "Develop mathematical methods for theoretical or applied problems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-medical-physicist",
+      "title": "Medical physicist",
+      "sector_id": "science",
+      "what_you_do": "Apply qualified physics expertise to medical radiation and related systems.",
+      "entry_pathway_ids": [
+        "route-medicalphysics"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalphysics",
+          "eligibility": "The accepted physics/medical-physics postgraduate qualification and prescribed clinical preparation for the intended role.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Radiation physics",
+        "dosimetry",
+        "safety"
+      ],
+      "scope_today": "Requires the accepted specialized qualification and clinical preparation; generic physics graduation does not establish professional eligibility.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Radiation-safety responsibilities can have additional AERB requirements; generic physics graduation does not establish eligibility."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr",
+        "aerb"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-astronomer-and-astrophysicist",
+        "career-biochemist",
+        "career-bioinformatics-analyst"
+      ],
+      "tags": [
+        "science",
+        "Radiation physics",
+        "dosimetry"
+      ],
+      "seo": {
+        "meta_title": "Medical physicist",
+        "meta_description": "Apply qualified physics expertise to medical radiation and related systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-meteorologist",
+      "title": "Meteorologist",
+      "sector_id": "science",
+      "what_you_do": "Analyse atmospheric observations and weather processes.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Atmospheric science",
+        "modelling",
+        "data analysis"
+      ],
+      "scope_today": "Research and operational appointments have specific qualifications; not a general weather-presenter qualification.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biologist",
+        "career-geophysicist",
+        "career-hydrologist"
+      ],
+      "tags": [
+        "science",
+        "Atmospheric science",
+        "modelling"
+      ],
+      "seo": {
+        "meta_title": "Meteorologist",
+        "meta_description": "Analyse atmospheric observations and weather processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-microbiologist",
+      "title": "Microbiologist",
+      "sector_id": "science",
+      "what_you_do": "Study and test microorganisms in laboratory or industrial settings.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Aseptic techniques",
+        "microbiology",
+        "quality control"
+      ],
+      "scope_today": "Relevant to food, pharmaceuticals and research; clinical reporting rights require separate verification.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-astronomer-and-astrophysicist",
+        "career-biochemist",
+        "career-bioinformatics-analyst"
+      ],
+      "tags": [
+        "science",
+        "Aseptic techniques",
+        "microbiology"
+      ],
+      "seo": {
+        "meta_title": "Microbiologist",
+        "meta_description": "Study and test microorganisms in laboratory or industrial settings."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-molecular-biologist",
+      "title": "Molecular biologist",
+      "sector_id": "science",
+      "what_you_do": "Investigate genes, proteins and cellular mechanisms.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Molecular methods",
+        "experimental design",
+        "bioinformatics"
+      ],
+      "scope_today": "Specialized laboratory roles commonly require postgraduate training and reproducible experimental skills.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-formulation-scientist",
+        "career-astronomer-and-astrophysicist",
+        "career-biochemist"
+      ],
+      "tags": [
+        "science",
+        "Molecular methods",
+        "experimental design"
+      ],
+      "seo": {
+        "meta_title": "Molecular biologist",
+        "meta_description": "Investigate genes, proteins and cellular mechanisms."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-nanomaterials-researcher",
+      "title": "Nanomaterials researcher",
+      "sector_id": "science",
+      "what_you_do": "Investigate materials whose small-scale structure changes their properties.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Materials science",
+        "characterization",
+        "experimentation"
+      ],
+      "scope_today": "A specialized research pathway, commonly requiring postgraduate or doctoral preparation rather than a short nanotechnology course.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biotechnologist",
+        "career-hydrologist",
+        "career-industrial-research-scientist"
+      ],
+      "tags": [
+        "science",
+        "Materials science",
+        "characterization"
+      ],
+      "seo": {
+        "meta_title": "Nanomaterials researcher",
+        "meta_description": "Investigate materials whose small-scale structure changes their properties."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-oceanographer",
+      "title": "Oceanographer",
+      "sector_id": "science",
+      "what_you_do": "Study ocean systems using field observations and modelling.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Marine science",
+        "data analysis",
+        "field methods"
+      ],
+      "scope_today": "Specialized institutional and research work; sea-going assignments and advanced study may be needed.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biologist",
+        "career-meteorologist",
+        "career-astronomer-and-astrophysicist"
+      ],
+      "tags": [
+        "science",
+        "Marine science",
+        "data analysis"
+      ],
+      "seo": {
+        "meta_title": "Oceanographer",
+        "meta_description": "Study ocean systems using field observations and modelling."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-pharmacovigilance-associate",
+      "title": "Pharmacovigilance associate",
+      "sector_id": "science",
+      "what_you_do": "Process and assess medicine-safety information within authorized workflows.",
+      "entry_pathway_ids": [
+        "route-pharmacy",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-pharmacy",
+          "eligibility": "Recognized DPharm or BPharm and applicable entry, practical and registration requirements.",
+          "typical_time": "DPharm typically 2 academic years plus prescribed training; BPharm typically 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Drug safety",
+        "medical terminology",
+        "documentation"
+      ],
+      "scope_today": "Automation affects routine case processing; scientific judgment and quality improve progression.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "State registration and applicable examination/practical rules apply. A pharmacy sales course is not pharmacist qualification.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr",
+        "pci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-regulatory-affairs-professional",
+        "career-formulation-scientist",
+        "career-astronomer-and-astrophysicist"
+      ],
+      "tags": [
+        "science",
+        "Drug safety",
+        "medical terminology"
+      ],
+      "seo": {
+        "meta_title": "Pharmacovigilance associate",
+        "meta_description": "Process and assess medicine-safety information within authorized workflows."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-physicist",
+      "title": "Physicist",
+      "sector_id": "science",
+      "what_you_do": "Investigate physical phenomena through theory, experiments or computation.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Mathematics",
+        "experimentation",
+        "programming"
+      ],
+      "scope_today": "Research positions often need postgraduate or doctoral study; a physics degree also supports technical alternatives.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-genomics-analyst",
+        "career-nanomaterials-researcher",
+        "career-statistician"
+      ],
+      "tags": [
+        "science",
+        "Mathematics",
+        "experimentation"
+      ],
+      "seo": {
+        "meta_title": "Physicist",
+        "meta_description": "Investigate physical phenomena through theory, experiments or computation."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-regulatory-affairs-professional",
+      "title": "Regulatory affairs professional",
+      "sector_id": "science",
+      "what_you_do": "Prepare and maintain product regulatory submissions and compliance records.",
+      "entry_pathway_ids": [
+        "route-pharmacy",
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-pharmacy",
+          "eligibility": "Recognized DPharm or BPharm and applicable entry, practical and registration requirements.",
+          "typical_time": "DPharm typically 2 academic years plus prescribed training; BPharm typically 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Regulatory reading",
+        "technical writing",
+        "documentation"
+      ],
+      "scope_today": "Requirements differ for drugs, devices and other products; domain specialization is essential.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "State registration and applicable examination/practical rules apply. A pharmacy sales course is not pharmacist qualification.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr",
+        "pci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-pharmacovigilance-associate",
+        "career-biotechnologist",
+        "career-formulation-scientist"
+      ],
+      "tags": [
+        "science",
+        "Regulatory reading",
+        "technical writing"
+      ],
+      "seo": {
+        "meta_title": "Regulatory affairs professional",
+        "meta_description": "Prepare and maintain product regulatory submissions and compliance records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-scientific-instrument-specialist",
+      "title": "Scientific instrument specialist",
+      "sector_id": "science",
+      "what_you_do": "Operate, troubleshoot and explain advanced laboratory instruments.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Instrumentation",
+        "measurement",
+        "technical communication"
+      ],
+      "scope_today": "Instrument vendors and laboratories value applications expertise and practical troubleshooting.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-industrial-research-scientist",
+        "career-biotechnologist",
+        "career-hydrologist"
+      ],
+      "tags": [
+        "science",
+        "Instrumentation",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Scientific instrument specialist",
+        "meta_description": "Operate, troubleshoot and explain advanced laboratory instruments."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-statistician",
+      "title": "Statistician",
+      "sector_id": "science",
+      "what_you_do": "Design studies and analyse uncertainty in data.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Probability",
+        "statistical inference",
+        "programming"
+      ],
+      "scope_today": "Useful across public, health and business work; subject-depth requirements vary by appointment.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-genomics-analyst",
+        "career-physicist",
+        "career-astronomer-and-astrophysicist"
+      ],
+      "tags": [
+        "science",
+        "Probability",
+        "statistical inference"
+      ],
+      "seo": {
+        "meta_title": "Statistician",
+        "meta_description": "Design studies and analyse uncertainty in data."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-technical-standards-and-metrology-analyst",
+      "title": "Technical standards and metrology analyst",
+      "sector_id": "science",
+      "what_you_do": "Measure products and evaluate conformity to defined standards.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Calibration",
+        "uncertainty",
+        "standards interpretation"
+      ],
+      "scope_today": "Testing responsibility requires traceability and competence; certification language alone is insufficient.",
+      "scope_context_id": "science",
+      "future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biotechnologist",
+        "career-hydrologist",
+        "career-industrial-research-scientist"
+      ],
+      "tags": [
+        "science",
+        "Calibration",
+        "uncertainty"
+      ],
+      "seo": {
+        "meta_title": "Technical standards and metrology analyst",
+        "meta_description": "Measure products and evaluate conformity to defined standards."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

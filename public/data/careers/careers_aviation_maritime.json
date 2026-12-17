@@ -1,0 +1,940 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "aviation_maritime",
+    "title": "Civil aviation, merchant shipping and maritime services",
+    "scope_context": "These industries contain both licensed operational professions and unlicensed support roles. Training approval, medical fitness and employer conditions are critical.",
+    "typical_workplaces": [
+      "Airlines",
+      "Airports",
+      "Maintenance organizations",
+      "Shipping companies",
+      "Ports",
+      "Maritime services"
+    ],
+    "technology_and_future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+    "source_ids": [
+      "dgca",
+      "shipping"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-air-traffic-controller",
+      "title": "Air traffic controller",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Manage aircraft movement within an authorized operational system.",
+      "entry_pathway_ids": [
+        "route-atc"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-atc",
+          "eligibility": "Specified science/engineering degree and language/other conditions in the recruiting authority's rules.",
+          "typical_time": "Degree plus selection and operational training."
+        }
+      ],
+      "useful_skills": [
+        "Attention",
+        "communication",
+        "spatial reasoning"
+      ],
+      "scope_today": "A safety-critical selection and training route with specific education and medical requirements.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Employer selection, aviation training, medical and operational authorizations apply; no private course guarantees appointment."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-airport-ground-operations-professional",
+        "career-cabin-crew-professional",
+        "career-air-cargo-operations-professional"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Attention",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Air traffic controller",
+        "meta_description": "Manage aircraft movement within an authorized operational system."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-air-cargo-operations-professional",
+      "title": "Air-cargo operations professional",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Coordinate air-freight handling, records and cargo processes.",
+      "entry_pathway_ids": [
+        "route-aviation",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-aviation",
+          "eligibility": "Class 12 or relevant degree depending on role; safety, language, medical and employer conditions vary.",
+          "typical_time": "Role-specific months of training or a relevant degree; operational authorizations can require more."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Documentation",
+        "safety",
+        "logistics"
+      ],
+      "scope_today": "Dangerous-goods and other specialized duties require appropriate training and authorization.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Pilot, dispatcher, ATC, cabin crew and ground staff have different qualification/authorization requirements.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-airport-ground-operations-professional",
+        "career-port-and-terminal-operations-professional",
+        "career-cabin-crew-professional"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Documentation",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Air-cargo operations professional",
+        "meta_description": "Coordinate air-freight handling, records and cargo processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-aircraft-maintenance-licensing-route",
+      "title": "Aircraft maintenance licensing route",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Maintain and certify aircraft tasks within granted privileges.",
+      "entry_pathway_ids": [
+        "route-ame"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-ame",
+          "eligibility": "Accepted science/technical education and the approved training or experience route for the licence category.",
+          "typical_time": "Several years of modules and practical experience; course completion is not a licence."
+        }
+      ],
+      "useful_skills": [
+        "Maintenance",
+        "technical records",
+        "safety"
+      ],
+      "scope_today": "Approved education, modules and experience do not become certification privileges automatically.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Aerospace engineering degree and aircraft maintenance certification privileges are not interchangeable."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-cargo-operations-professional",
+        "career-airport-ground-operations-professional",
+        "career-drone-remote-pilot"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Maintenance",
+        "technical records"
+      ],
+      "seo": {
+        "meta_title": "Aircraft maintenance licensing route",
+        "meta_description": "Maintain and certify aircraft tasks within granted privileges."
+      },
+      "alternative_names": [
+        "AME"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-airport-ground-operations-professional",
+      "title": "Airport ground-operations professional",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Coordinate permitted passenger, ramp or operational ground tasks.",
+      "entry_pathway_ids": [
+        "route-aviation",
+        "route-hotel"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-aviation",
+          "eligibility": "Class 12 or relevant degree depending on role; safety, language, medical and employer conditions vary.",
+          "typical_time": "Role-specific months of training or a relevant degree; operational authorizations can require more."
+        },
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        }
+      ],
+      "useful_skills": [
+        "Coordination",
+        "safety",
+        "communication"
+      ],
+      "scope_today": "Different functions have different training and security conditions; not every airport job is airline employment.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Pilot, dispatcher, ATC, cabin crew and ground staff have different qualification/authorization requirements.",
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-cargo-operations-professional",
+        "career-cabin-crew-professional",
+        "career-flight-dispatcher"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Coordination",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Airport ground-operations professional",
+        "meta_description": "Coordinate permitted passenger, ramp or operational ground tasks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cabin-crew-professional",
+      "title": "Cabin crew professional",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Deliver cabin safety and passenger service within airline training.",
+      "entry_pathway_ids": [
+        "route-aviation"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-aviation",
+          "eligibility": "Class 12 or relevant degree depending on role; safety, language, medical and employer conditions vary.",
+          "typical_time": "Role-specific months of training or a relevant degree; operational authorizations can require more."
+        }
+      ],
+      "useful_skills": [
+        "Safety procedures",
+        "communication",
+        "service"
+      ],
+      "scope_today": "Employer medical, language and other conditions apply; private training does not guarantee airline selection.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Pilot, dispatcher, ATC, cabin crew and ground staff have different qualification/authorization requirements."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-airport-ground-operations-professional",
+        "career-air-cargo-operations-professional",
+        "career-flight-dispatcher"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Safety procedures",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Cabin crew professional",
+        "meta_description": "Deliver cabin safety and passenger service within airline training."
+      },
+      "alternative_names": [
+        "Air hostess",
+        "Flight attendant"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-commercial-pilot",
+      "title": "Commercial pilot",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Operate aircraft within licence, rating and employer authorizations.",
+      "entry_pathway_ids": [
+        "route-pilot"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-pilot",
+          "eligibility": "Prescribed 10+2 Physics/Mathematics or accepted equivalent, medical fitness and aviation eligibility.",
+          "typical_time": "Often 18–36 months or longer for training; weather, flying access, exams and ratings affect time."
+        }
+      ],
+      "useful_skills": [
+        "Flying",
+        "procedures",
+        "decision making"
+      ],
+      "scope_today": "Training is costly and outcomes vary; a CPL is not a guaranteed airline job.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "DGCA licensing, flying hours, exams, ratings and medical conditions apply. CPL does not guarantee airline employment."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-traffic-controller",
+        "career-air-cargo-operations-professional",
+        "career-aircraft-maintenance-licensing-route"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Flying",
+        "procedures"
+      ],
+      "seo": {
+        "meta_title": "Commercial pilot",
+        "meta_description": "Operate aircraft within licence, rating and employer authorizations."
+      },
+      "alternative_names": [
+        "Pilot"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-drone-remote-pilot",
+      "title": "Drone remote pilot",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Operate unmanned aircraft within permitted certification and operational rules.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Flight planning",
+        "safety",
+        "mission execution"
+      ],
+      "scope_today": "School-level training is not universal operating permission; check age, certification, aircraft and activity conditions.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-cargo-operations-professional",
+        "career-aircraft-maintenance-licensing-route",
+        "career-airport-ground-operations-professional"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Flight planning",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Drone remote pilot",
+        "meta_description": "Operate unmanned aircraft within permitted certification and operational rules."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-drone-systems-technician",
+      "title": "Drone systems technician",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Assemble, test or maintain unmanned-aircraft components.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-eng",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Electronics",
+        "mechanics",
+        "testing"
+      ],
+      "scope_today": "Technical maintenance and remote-pilot certification are different competencies.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "dgt",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-electro-technical-officer",
+        "career-marine-surveyor-progression-route",
+        "career-naval-architect"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Electronics",
+        "mechanics"
+      ],
+      "seo": {
+        "meta_title": "Drone systems technician",
+        "meta_description": "Assemble, test or maintain unmanned-aircraft components."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-electro-technical-officer",
+      "title": "Electro-technical officer",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Maintain shipboard electrical and electronic systems within certification rules.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Electrical systems",
+        "automation",
+        "safety"
+      ],
+      "scope_today": "Requires the accepted maritime education/training route and certification, not any electrical qualification alone.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-drone-systems-technician",
+        "career-port-and-terminal-operations-professional",
+        "career-marine-surveyor-progression-route"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Electrical systems",
+        "automation"
+      ],
+      "seo": {
+        "meta_title": "Electro-technical officer",
+        "meta_description": "Maintain shipboard electrical and electronic systems within certification rules."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-flight-dispatcher",
+      "title": "Flight dispatcher",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Support flight planning and operational control under applicable rules.",
+      "entry_pathway_ids": [
+        "route-aviation"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-aviation",
+          "eligibility": "Class 12 or relevant degree depending on role; safety, language, medical and employer conditions vary.",
+          "typical_time": "Role-specific months of training or a relevant degree; operational authorizations can require more."
+        }
+      ],
+      "useful_skills": [
+        "Flight planning",
+        "weather",
+        "operational communication"
+      ],
+      "scope_today": "Requires the appropriate qualification, training and authorization; generic airport training is insufficient.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Pilot, dispatcher, ATC, cabin crew and ground staff have different qualification/authorization requirements."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-cargo-operations-professional",
+        "career-airport-ground-operations-professional",
+        "career-cabin-crew-professional"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Flight planning",
+        "weather"
+      ],
+      "seo": {
+        "meta_title": "Flight dispatcher",
+        "meta_description": "Support flight planning and operational control under applicable rules."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-marine-engineering-officer",
+      "title": "Marine engineering officer",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Operate and maintain ship propulsion and machinery systems.",
+      "entry_pathway_ids": [
+        "route-seaengine"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-seaengine",
+          "eligibility": "Accepted PCM-based marine-engineering degree or approved conversion route.",
+          "typical_time": "Typically 4-year degree route or accepted prior-degree conversion, plus sea-service/certification requirements."
+        }
+      ],
+      "useful_skills": [
+        "Marine machinery",
+        "maintenance",
+        "safety"
+      ],
+      "scope_today": "Sea service, competency assessment and medical suitability affect progression.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Medical, training approval, sea time and certificates of competency govern progression."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-marine-surveyor-progression-route",
+        "career-air-cargo-operations-professional",
+        "career-aircraft-maintenance-licensing-route"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Marine machinery",
+        "maintenance"
+      ],
+      "seo": {
+        "meta_title": "Marine engineering officer",
+        "meta_description": "Operate and maintain ship propulsion and machinery systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-marine-surveyor-progression-route",
+      "title": "Marine surveyor progression route",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Inspect marine equipment or vessels within qualified authority.",
+      "entry_pathway_ids": [
+        "route-seaengine",
+        "route-seadeck",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-seaengine",
+          "eligibility": "Accepted PCM-based marine-engineering degree or approved conversion route.",
+          "typical_time": "Typically 4-year degree route or accepted prior-degree conversion, plus sea-service/certification requirements."
+        },
+        {
+          "pathway_id": "route-seadeck",
+          "eligibility": "Prescribed Class 12 PCM/English, approved training and seafarer medical conditions.",
+          "typical_time": "Typically approved diploma/degree route plus sea service, competency examinations and certificates."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Inspection",
+        "marine standards",
+        "reporting"
+      ],
+      "scope_today": "Often requires substantial relevant experience and authorization; not a universal fresh-graduate appointment.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Medical, training approval, sea time and certificates of competency govern progression.",
+        "DGS-approved training, shipboard berths and certification matter; commercial shipping is not the Indian Navy.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-drone-systems-technician",
+        "career-electro-technical-officer",
+        "career-marine-engineering-officer"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Inspection",
+        "marine standards"
+      ],
+      "seo": {
+        "meta_title": "Marine surveyor progression route",
+        "meta_description": "Inspect marine equipment or vessels within qualified authority."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-merchant-shipping-deck-officer",
+      "title": "Merchant-shipping deck officer",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Train for navigation and deck-operation responsibility aboard commercial ships.",
+      "entry_pathway_ids": [
+        "route-seadeck"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-seadeck",
+          "eligibility": "Prescribed Class 12 PCM/English, approved training and seafarer medical conditions.",
+          "typical_time": "Typically approved diploma/degree route plus sea service, competency examinations and certificates."
+        }
+      ],
+      "useful_skills": [
+        "Navigation",
+        "seamanship",
+        "safety"
+      ],
+      "scope_today": "Approved training and sea-time access matter; sponsorship or fees should not be mistaken for guaranteed placement.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "DGS-approved training, shipboard berths and certification matter; commercial shipping is not the Indian Navy."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-marine-surveyor-progression-route",
+        "career-air-cargo-operations-professional",
+        "career-aircraft-maintenance-licensing-route"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Navigation",
+        "seamanship"
+      ],
+      "seo": {
+        "meta_title": "Merchant-shipping deck officer",
+        "meta_description": "Train for navigation and deck-operation responsibility aboard commercial ships."
+      },
+      "alternative_names": [
+        "Merchant Navy deck officer"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-merchant-shipping-rating",
+      "title": "Merchant-shipping rating",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Perform trained deck or engine support duties at sea.",
+      "entry_pathway_ids": [
+        "route-rating"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-rating",
+          "eligibility": "Accepted school qualification and approved pre-sea training for the specific rating route.",
+          "typical_time": "Approved pre-sea training often months, followed by sea service and further certification."
+        }
+      ],
+      "useful_skills": [
+        "Seamanship",
+        "technical support",
+        "safety"
+      ],
+      "scope_today": "Role-specific approved training and lawful employment terms matter; ratings and officers are different routes.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check age, subjects, medical fitness and training approval. Never assume paid training guarantees a sea berth."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-cargo-operations-professional",
+        "career-aircraft-maintenance-licensing-route",
+        "career-airport-ground-operations-professional"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Seamanship",
+        "technical support"
+      ],
+      "seo": {
+        "meta_title": "Merchant-shipping rating",
+        "meta_description": "Perform trained deck or engine support duties at sea."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-naval-architect",
+      "title": "Naval architect",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Design and analyse ships or marine structures.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Hydrodynamics",
+        "structures",
+        "design"
+      ],
+      "scope_today": "A specialized engineering route, distinct from merchant-ship navigation or naval commissioned entry.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-drone-systems-technician",
+        "career-electro-technical-officer",
+        "career-marine-surveyor-progression-route"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Hydrodynamics",
+        "structures"
+      ],
+      "seo": {
+        "meta_title": "Naval architect",
+        "meta_description": "Design and analyse ships or marine structures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-port-and-terminal-operations-professional",
+      "title": "Port and terminal operations professional",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Coordinate cargo movement and operational tasks at a port.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Logistics",
+        "safety",
+        "coordination"
+      ],
+      "scope_today": "Shore-based roles differ from seafaring certification; shifts and equipment-safety responsibilities can apply.",
+      "scope_context_id": "aviation_maritime",
+      "future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "dgca",
+        "shipping",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-cargo-operations-professional",
+        "career-electro-technical-officer",
+        "career-drone-systems-technician"
+      ],
+      "tags": [
+        "aviation_maritime",
+        "Logistics",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Port and terminal operations professional",
+        "meta_description": "Coordinate cargo movement and operational tasks at a port."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

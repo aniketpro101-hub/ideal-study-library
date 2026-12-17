@@ -1,0 +1,455 @@
+/* ==========================================================================
+   IDEAL STUDY LIBRARY — MASTER EFFECTS SUITE (OPTIONS A + B + C UNIFIED)
+   Daylight Academic Luxury, 3D Workstation, Lenis Inertia & Micro-Interactions
+   ========================================================================== */
+
+/* 1. LENIS SMOOTH MOMENTUM SCROLLING INTEGRATION */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* 2. GOLDEN SCROLL PROGRESS BAR (Awwwards 2.5px Hairline) */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-wisdom-gold), var(--color-warm-magenta), #FFD54F);
+  z-index: 10005;
+  pointer-events: none;
+  transition: width 0.06s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 0 10px rgba(255, 160, 0, 0.55);
+}
+
+/* 3. DIRECTION-AWARE AUTO-HIDING NAVBAR */
+.site-header {
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1), background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.site-header.header-hidden {
+  transform: translateY(-105%) !important;
+}
+
+.site-header.scrolled {
+  background: rgba(255, 255, 255, 0.94) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  box-shadow: 0 12px 36px rgba(74, 20, 140, 0.09) !important;
+  border-bottom: 1px solid rgba(255, 160, 0, 0.2) !important;
+}
+
+/* 4. MAGNETIC CTA BUTTONS */
+.magnetic-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 4.1 SPLIT-TEXT STAGGERED HERO TITLE */
+.title-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: titleWordEntrance 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.title-word:nth-child(1) { animation-delay: 0.08s; }
+.title-word:nth-child(2) { animation-delay: 0.16s; }
+.title-word:nth-child(3) { animation-delay: 0.24s; }
+.title-word:nth-child(4) { animation-delay: 0.32s; }
+.title-word:nth-child(5) { animation-delay: 0.42s; }
+
+@keyframes titleWordEntrance {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 5. GOLDEN MARKER HIGHLIGHTER SWEEP */
+.marker-sweep {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.marker-sweep::after {
+  content: '';
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: 8%;
+  height: 34%;
+  background: linear-gradient(90deg, rgba(255, 213, 79, 0.65), rgba(255, 160, 0, 0.45));
+  border-radius: 4px;
+  z-index: -1;
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.marker-sweep.swept::after {
+  transform: scaleX(1);
+}
+
+/* 6. 3D TILT CARDS WITH SPECULAR GLARE */
+.tilt-card-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+  will-change: transform;
+}
+
+.card-specular-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: radial-gradient(circle at var(--glare-x, 50%) var(--glare-y, 50%), rgba(255, 255, 255, 0.5) 0%, rgba(255, 255, 255, 0) 65%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 10;
+  mix-blend-mode: overlay;
+}
+
+.tilt-card-3d:hover .card-specular-glare {
+  opacity: 1;
+}
+
+/* 7. HOLOGRAPHIC GOLD FOIL SHIMMER (For 24/7 Dedicated Plan) */
+.holographic-gold-card {
+  position: relative;
+  overflow: hidden;
+  border: 1.5px solid rgba(255, 160, 0, 0.4) !important;
+}
+
+.holographic-gold-card::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(
+    from 180deg at 50% 50%,
+    rgba(255, 215, 0, 0) 0deg,
+    rgba(255, 160, 0, 0.12) 60deg,
+    rgba(255, 255, 255, 0.25) 120deg,
+    rgba(216, 27, 96, 0.1) 180deg,
+    rgba(255, 160, 0, 0.12) 240deg,
+    rgba(255, 215, 0, 0) 360deg
+  );
+  transform: rotate(var(--foil-angle, 0deg));
+  pointer-events: none;
+  z-index: 1;
+  transition: opacity 0.3s ease;
+  opacity: 0.7;
+}
+
+/* 8. INTERACTIVE DESK LAMP CURSOR SPOTLIGHT */
+.workstation-photo-canvas.has-spotlight {
+  position: relative;
+  overflow: hidden;
+  cursor: crosshair;
+}
+
+.workstation-photo-canvas.has-spotlight::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    circle 180px at var(--lamp-x, 50%) var(--lamp-y, 50%),
+    rgba(255, 248, 225, 0.38) 0%,
+    rgba(255, 213, 79, 0.18) 45%,
+    rgba(0, 0, 0, 0.12) 100%
+  );
+  opacity: var(--lamp-spotlight-opacity, 0);
+  transition: opacity 0.3s ease;
+  z-index: 5;
+  mix-blend-mode: soft-light;
+}
+
+.workstation-photo-canvas.has-spotlight:hover::after {
+  opacity: 1;
+}
+
+/* 9. BEFORE / AFTER FOCUS COMPARISON SLIDER */
+.focus-compare-wrapper {
+  margin: 3.5rem 0 2rem;
+  background: var(--color-bg-surface);
+  border-radius: var(--radius-xl);
+  padding: 2rem;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(74, 20, 140, 0.08);
+}
+
+.focus-compare-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.focus-compare-slider {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  height: 440px;
+  margin: 0 auto;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(74, 20, 140, 0.12);
+  user-select: none;
+  touch-action: pan-y;
+}
+
+@media (max-width: 768px) {
+  .focus-compare-slider {
+    height: 300px;
+  }
+}
+
+.focus-compare-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.focus-compare-overlay {
+  position: absolute;
+  inset: 0;
+  width: 50%;
+  overflow: hidden;
+  border-right: 3px solid var(--color-wisdom-gold);
+}
+
+.focus-compare-overlay .focus-compare-image {
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (max-width: 980px) {
+  .focus-compare-overlay .focus-compare-image {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+.focus-compare-label {
+  position: absolute;
+  top: 16px;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.label-home-distracted {
+  left: 16px;
+  background: rgba(194, 24, 91, 0.92);
+  color: #fff;
+}
+
+.label-ideal-focused {
+  right: 16px;
+  background: rgba(46, 125, 50, 0.92);
+  color: #fff;
+}
+
+.focus-compare-handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  border: 3px solid var(--color-wisdom-gold);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: ew-resize;
+  z-index: 20;
+  color: var(--color-imperial-purple);
+  font-size: 1.1rem;
+}
+
+/* 10. INTERACTIVE 3D THREE.JS WORKSTATION VIEWER */
+.workstation-3d-box {
+  background: linear-gradient(135deg, #FAF5FF 0%, #FFF8E1 100%);
+  border-radius: var(--radius-xl);
+  border: 1.5px solid rgba(255, 160, 0, 0.25);
+  padding: 1.5rem;
+  margin-top: 2rem;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+.workstation-3d-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.workstation-3d-title-group {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.workstation-3d-badge {
+  background: var(--color-imperial-purple);
+  color: #fff;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.workstation-3d-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-3d-control {
+  background: #FFFFFF;
+  border: 1.5px solid var(--color-imperial-purple-light);
+  color: var(--color-imperial-purple);
+  padding: 0.4rem 0.85rem;
+  border-radius: var(--radius-md);
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(74, 20, 140, 0.06);
+}
+
+.btn-3d-control:hover, .btn-3d-control.active {
+  background: var(--color-imperial-purple);
+  color: #FFFFFF;
+  border-color: var(--color-imperial-purple);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(74, 20, 140, 0.18);
+}
+
+.cubicle-3d-canvas-wrap {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 40%, #FFFFFF 0%, #F3E8FF 80%, #EDE7F6 100%);
+  border: 1px solid rgba(74, 20, 140, 0.1);
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+@media (max-width: 768px) {
+  .cubicle-3d-canvas-wrap {
+    height: 360px;
+  }
+}
+
+#cubicle-3d-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: grab;
+}
+
+#cubicle-3d-canvas:active {
+  cursor: grabbing;
+}
+
+.cubicle-3d-hint {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-text-secondary);
+  pointer-events: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid rgba(74, 20, 140, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* 11. TOAST NOTIFICATION FOR COPY ACTIONS */
+.copy-toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100px);
+  background: var(--color-imperial-purple);
+  color: #FFFFFF;
+  padding: 0.75rem 1.4rem;
+  border-radius: var(--radius-full);
+  font-size: 0.9rem;
+  font-weight: 700;
+  box-shadow: 0 12px 30px rgba(74, 20, 140, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  z-index: 10050;
+  pointer-events: none;
+  opacity: 0;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
+  border: 1.5px solid var(--color-wisdom-gold);
+}
+
+.copy-toast.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* 12. NATIVE VIEW TRANSITIONS API SUPPORT */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.35s;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}

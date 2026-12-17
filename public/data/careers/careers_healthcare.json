@@ -1,0 +1,2831 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "healthcare",
+    "title": "Medicine, nursing, allied health and patient care",
+    "scope_context": "Healthcare roles differ sharply in professional rights, education and supervision. Population need is not proof of funded vacancies or permission to practise.",
+    "typical_workplaces": [
+      "Hospitals",
+      "Clinics",
+      "Diagnostic laboratories",
+      "Rehabilitation services",
+      "Community care",
+      "Healthcare companies"
+    ],
+    "technology_and_future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+    "source_ids": [
+      "nmc",
+      "inc",
+      "pci",
+      "ncahp",
+      "rci",
+      "survey"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-anaesthesia-technologist",
+      "title": "Anaesthesia technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Support anaesthesia equipment and clinical teams.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Equipment checks",
+        "monitoring support",
+        "infection control"
+      ],
+      "scope_today": "Not interchangeable with anaesthesiologist; tasks must stay within qualified supervised scope.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dialysis-technologist",
+        "career-cardiac-care-technologist",
+        "career-emergency-medical-technician"
+      ],
+      "tags": [
+        "healthcare",
+        "Equipment checks",
+        "monitoring support"
+      ],
+      "seo": {
+        "meta_title": "Anaesthesia technologist",
+        "meta_description": "Support anaesthesia equipment and clinical teams."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-anaesthesiologist",
+      "title": "Anaesthesiologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Manage anaesthesia, perioperative physiology and related critical care.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Physiology",
+        "monitoring",
+        "emergency response"
+      ],
+      "scope_today": "Safety-critical specialist work; equipment familiarity cannot substitute for medical qualification.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-emergency-medicine-specialist",
+        "career-infection-prevention-professional",
+        "career-obstetrician-and-gynaecologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Physiology",
+        "monitoring"
+      ],
+      "seo": {
+        "meta_title": "Anaesthesiologist",
+        "meta_description": "Manage anaesthesia, perioperative physiology and related critical care."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-audiologist",
+      "title": "Audiologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Assess hearing and provide appropriate audiological services.",
+      "entry_pathway_ids": [
+        "route-speech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-speech",
+          "eligibility": "Class 12 with the subject combination accepted for a recognized professional course.",
+          "typical_time": "BASLP commonly 4 years including internship; specialization may add study."
+        }
+      ],
+      "useful_skills": [
+        "Hearing assessment",
+        "audiometry",
+        "rehabilitation"
+      ],
+      "scope_today": "A regulated professional route; hearing-device sales training is not equivalent qualification.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify RCI-recognized qualification and registration for the intended professional role."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-speech-language-professional",
+        "career-occupational-therapist",
+        "career-physiotherapist"
+      ],
+      "tags": [
+        "healthcare",
+        "Hearing assessment",
+        "audiometry"
+      ],
+      "seo": {
+        "meta_title": "Audiologist",
+        "meta_description": "Assess hearing and provide appropriate audiological services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ayurvedic-physician",
+      "title": "Ayurvedic physician",
+      "sector_id": "healthcare",
+      "what_you_do": "Practise Ayurveda within the recognized system-specific scope.",
+      "entry_pathway_ids": [
+        "route-ayurveda"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-ayurveda",
+          "eligibility": "Prescribed Class 12 science/English conditions and NEET UG for recognized BAMS entry.",
+          "typical_time": "Normally 5.5 years including internship."
+        }
+      ],
+      "useful_skills": [
+        "System-specific clinical knowledge",
+        "communication",
+        "records"
+      ],
+      "scope_today": "Registration and local legal scope apply; do not equate this pathway with MBBS.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Registration and permitted scope are system-specific; not the same qualification as MBBS."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ayush"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-clinical-pharmacy-professional",
+        "career-dietitian-and-nutrition-professional",
+        "career-general-medical-practitioner"
+      ],
+      "tags": [
+        "healthcare",
+        "System-specific clinical knowledge",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Ayurvedic physician",
+        "meta_description": "Practise Ayurveda within the recognized system-specific scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cardiac-care-technologist",
+      "title": "Cardiac care technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Support cardiac investigations and related clinical procedures.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Cardiac monitoring",
+        "equipment",
+        "patient care"
+      ],
+      "scope_today": "Professional requirements depend on the exact cardiac specialty and approved role.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-medical-imaging-technologist",
+        "career-respiratory-therapist",
+        "career-anaesthesia-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Cardiac monitoring",
+        "equipment"
+      ],
+      "seo": {
+        "meta_title": "Cardiac care technologist",
+        "meta_description": "Support cardiac investigations and related clinical procedures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-clinical-pharmacy-professional",
+      "title": "Clinical pharmacy professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Support appropriate medicine use in multidisciplinary clinical care.",
+      "entry_pathway_ids": [
+        "route-pharmd",
+        "route-pharmacy"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-pharmd",
+          "eligibility": "Prescribed Class 12 science or accepted prior pharmacy qualification for the permitted entry route.",
+          "typical_time": "Regular PharmD typically 6 years including internship/residency."
+        },
+        {
+          "pathway_id": "route-pharmacy",
+          "eligibility": "Recognized DPharm or BPharm and applicable entry, practical and registration requirements.",
+          "typical_time": "DPharm typically 2 academic years plus prescribed training; BPharm typically 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Medication review",
+        "clinical evidence",
+        "communication"
+      ],
+      "scope_today": "Specialized clinical education and employer conditions matter; the role is not independent physician practice.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "PharmD is not MBBS and does not confer independent physician practice rights.",
+        "State registration and applicable examination/practical rules apply. A pharmacy sales course is not pharmacist qualification."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-registered-pharmacist",
+        "career-ayurvedic-physician",
+        "career-dietitian-and-nutrition-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Medication review",
+        "clinical evidence"
+      ],
+      "seo": {
+        "meta_title": "Clinical pharmacy professional",
+        "meta_description": "Support appropriate medicine use in multidisciplinary clinical care."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-clinical-psychologist",
+      "title": "Clinical psychologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide qualified psychological assessment and clinical interventions.",
+      "entry_pathway_ids": [
+        "route-clinicalpsych"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-clinicalpsych",
+          "eligibility": "Relevant prior degree plus the RCI-recognized professional qualification accepted under applicable rules.",
+          "typical_time": "Multi-stage degree and professional training; duration depends on the accepted qualification."
+        }
+      ],
+      "useful_skills": [
+        "Assessment",
+        "therapy skills",
+        "ethics"
+      ],
+      "scope_today": "RCI-recognized professional qualification and registration must be verified for the intended title and role.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "RCI-recognized qualification and applicable registration are essential; a generic MA or online counselling certificate is not automatically sufficient."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-counselling-psychologist",
+        "career-anaesthesia-technologist",
+        "career-anaesthesiologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Assessment",
+        "therapy skills"
+      ],
+      "seo": {
+        "meta_title": "Clinical psychologist",
+        "meta_description": "Provide qualified psychological assessment and clinical interventions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-community-health-nurse",
+      "title": "Community health nurse",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide nursing care and prevention services in community settings.",
+      "entry_pathway_ids": [
+        "route-nurse"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-nurse",
+          "eligibility": "For BSc Nursing, prescribed Class 12 PCB/English and other conditions; recognized GNM is a separate permitted route where applicable.",
+          "typical_time": "BSc commonly 4 years; GNM commonly 3 years, with its own requirements."
+        }
+      ],
+      "useful_skills": [
+        "Public health",
+        "assessment",
+        "health education"
+      ],
+      "scope_today": "Outreach needs do not guarantee a government post; employer selection and qualifications apply.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Approved education, clinical training and applicable nursing registration are required; do not treat a caregiver certificate as nursing qualification."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-healthcare-quality-coordinator",
+        "career-infection-prevention-professional",
+        "career-midwife"
+      ],
+      "tags": [
+        "healthcare",
+        "Public health",
+        "assessment"
+      ],
+      "seo": {
+        "meta_title": "Community health nurse",
+        "meta_description": "Provide nursing care and prevention services in community settings."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-counselling-psychologist",
+      "title": "Counselling psychologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Support psychological wellbeing within training and lawful competence.",
+      "entry_pathway_ids": [
+        "route-psych"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-psych",
+          "eligibility": "Psychology or related degree followed by role-appropriate postgraduate study and supervised training.",
+          "typical_time": "Usually 3–4 years for bachelor study, with additional professional training."
+        }
+      ],
+      "useful_skills": [
+        "Counselling skills",
+        "ethics",
+        "referral judgment"
+      ],
+      "scope_today": "Postgraduate and supervised preparation are important; do not assume authority to diagnose every condition.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Ordinary graduation does not qualify a clinical psychologist. Do not provide diagnosis or regulated services without required competence and authorization."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-clinical-psychologist",
+        "career-anaesthesia-technologist",
+        "career-anaesthesiologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Counselling skills",
+        "ethics"
+      ],
+      "seo": {
+        "meta_title": "Counselling psychologist",
+        "meta_description": "Support psychological wellbeing within training and lawful competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-dentist",
+      "title": "Dentist",
+      "sector_id": "healthcare",
+      "what_you_do": "Assess and treat oral and dental conditions.",
+      "entry_pathway_ids": [
+        "route-bds"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-bds",
+          "eligibility": "Prescribed Class 12 science/English eligibility and NEET UG, followed by recognized BDS.",
+          "typical_time": "Normally 5 years including internship."
+        }
+      ],
+      "useful_skills": [
+        "Dental procedures",
+        "infection control",
+        "patient communication"
+      ],
+      "scope_today": "Practice can involve employment or self-employment; equipment costs and competition affect outcomes.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Dental registration and practice conditions apply; specialist practice can need further study."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "dental"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesia-technologist",
+        "career-dialysis-technologist",
+        "career-homoeopathic-physician"
+      ],
+      "tags": [
+        "healthcare",
+        "Dental procedures",
+        "infection control"
+      ],
+      "seo": {
+        "meta_title": "Dentist",
+        "meta_description": "Assess and treat oral and dental conditions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-dialysis-technologist",
+      "title": "Dialysis technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Operate dialysis systems and support patient monitoring.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Dialysis equipment",
+        "infection control",
+        "monitoring"
+      ],
+      "scope_today": "Requires recognized training and clinical supervision; not independent kidney-disease treatment.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist",
+        "career-emergency-medical-technician"
+      ],
+      "tags": [
+        "healthcare",
+        "Dialysis equipment",
+        "infection control"
+      ],
+      "seo": {
+        "meta_title": "Dialysis technologist",
+        "meta_description": "Operate dialysis systems and support patient monitoring."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-dietitian-and-nutrition-professional",
+      "title": "Dietitian and nutrition professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide evidence-informed nutrition services within qualified scope.",
+      "entry_pathway_ids": [
+        "route-nutrition"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-nutrition",
+          "eligibility": "Relevant science/home-science degree; professional dietetics roles can require postgraduate and supervised clinical training.",
+          "typical_time": "Often 3–4 years plus professional specialization where needed."
+        }
+      ],
+      "useful_skills": [
+        "Nutrition assessment",
+        "meal planning",
+        "communication"
+      ],
+      "scope_today": "Clinical dietetics needs appropriate professional preparation; social-media popularity is not qualification.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Programme subject eligibility varies. Clinical responsibilities and applicable professional standards must be verified."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ayurvedic-physician",
+        "career-clinical-pharmacy-professional",
+        "career-general-medical-practitioner"
+      ],
+      "tags": [
+        "healthcare",
+        "Nutrition assessment",
+        "meal planning"
+      ],
+      "seo": {
+        "meta_title": "Dietitian and nutrition professional",
+        "meta_description": "Provide evidence-informed nutrition services within qualified scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-emergency-medical-technician",
+      "title": "Emergency medical technician",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide trained pre-hospital emergency response within authorized scope.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "First response",
+        "patient transport",
+        "teamwork"
+      ],
+      "scope_today": "Qualification level determines responsibility; advanced paramedic work requires additional recognized preparation.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-operation-theatre-technologist",
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "First response",
+        "patient transport"
+      ],
+      "seo": {
+        "meta_title": "Emergency medical technician",
+        "meta_description": "Provide trained pre-hospital emergency response within authorized scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-emergency-medicine-specialist",
+      "title": "Emergency medicine specialist",
+      "sector_id": "healthcare",
+      "what_you_do": "Manage acute illness and injury in emergency settings.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Rapid assessment",
+        "resuscitation",
+        "teamwork"
+      ],
+      "scope_today": "Shift work and high-pressure decisions are inherent; specialist medical training is needed.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesiologist",
+        "career-infection-prevention-professional",
+        "career-obstetrician-and-gynaecologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Rapid assessment",
+        "resuscitation"
+      ],
+      "seo": {
+        "meta_title": "Emergency medicine specialist",
+        "meta_description": "Manage acute illness and injury in emergency settings."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-general-medical-practitioner",
+      "title": "General medical practitioner",
+      "sector_id": "healthcare",
+      "what_you_do": "Assess and manage patients within recognized medical competence.",
+      "entry_pathway_ids": [
+        "route-mbbs"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-mbbs",
+          "eligibility": "Prescribed Class 12 science/English eligibility and NEET UG, followed by recognized medical education.",
+          "typical_time": "Normally 5.5 years including internship."
+        }
+      ],
+      "useful_skills": [
+        "Clinical reasoning",
+        "communication",
+        "patient safety"
+      ],
+      "scope_today": "A regulated long-training route; registration and lawful scope matter more than a generic healthcare certificate.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Recognized qualification, internship and applicable registration are required before independent medical practice."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ayurvedic-physician",
+        "career-clinical-pharmacy-professional",
+        "career-dietitian-and-nutrition-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Clinical reasoning",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "General medical practitioner",
+        "meta_description": "Assess and manage patients within recognized medical competence."
+      },
+      "alternative_names": [
+        "Doctor",
+        "MBBS doctor"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-geriatric-care-assistant",
+      "title": "Geriatric care assistant",
+      "sector_id": "healthcare",
+      "what_you_do": "Support older people's daily living under appropriate supervision.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Personal care",
+        "safeguarding",
+        "communication"
+      ],
+      "scope_today": "Care work differs from registered nursing; safe role boundaries and reliable employment terms are important.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-medical-coding-professional",
+        "career-ayurvedic-physician",
+        "career-clinical-pharmacy-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Personal care",
+        "safeguarding"
+      ],
+      "seo": {
+        "meta_title": "Geriatric care assistant",
+        "meta_description": "Support older people's daily living under appropriate supervision."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-health-information-manager",
+      "title": "Health information manager",
+      "sector_id": "healthcare",
+      "what_you_do": "Organize health records, coding workflows and information quality.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Health records",
+        "data quality",
+        "privacy"
+      ],
+      "scope_today": "Digitization increases information-management needs; privacy and clinical terminology are key differentiators.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-healthcare-quality-coordinator",
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Health records",
+        "data quality"
+      ],
+      "seo": {
+        "meta_title": "Health information manager",
+        "meta_description": "Organize health records, coding workflows and information quality."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-healthcare-quality-coordinator",
+      "title": "Healthcare quality coordinator",
+      "sector_id": "healthcare",
+      "what_you_do": "Monitor safety processes, service indicators and improvement actions.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-allied",
+        "route-nurse"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        },
+        {
+          "pathway_id": "route-nurse",
+          "eligibility": "For BSc Nursing, prescribed Class 12 PCB/English and other conditions; recognized GNM is a separate permitted route where applicable.",
+          "typical_time": "BSc commonly 4 years; GNM commonly 3 years, with its own requirements."
+        }
+      ],
+      "useful_skills": [
+        "Quality methods",
+        "documentation",
+        "process analysis"
+      ],
+      "scope_today": "Clinical context and practical quality work matter more than accreditation terminology alone.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights.",
+        "Approved education, clinical training and applicable nursing registration are required; do not treat a caregiver certificate as nursing qualification."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-health-information-manager",
+        "career-infection-prevention-professional",
+        "career-anaesthesia-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Quality methods",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Healthcare quality coordinator",
+        "meta_description": "Monitor safety processes, service indicators and improvement actions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-homoeopathic-physician",
+      "title": "Homoeopathic physician",
+      "sector_id": "healthcare",
+      "what_you_do": "Practise homoeopathy within the recognized system-specific scope.",
+      "entry_pathway_ids": [
+        "route-homeopathy"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-homeopathy",
+          "eligibility": "Prescribed Class 12 science/English conditions and NEET UG for recognized BHMS entry.",
+          "typical_time": "Normally 5.5 years including internship."
+        }
+      ],
+      "useful_skills": [
+        "System-specific education",
+        "patient communication",
+        "records"
+      ],
+      "scope_today": "Recognized professional education and applicable registration remain essential.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "System-specific recognition and registration apply; do not imply unrestricted modern-medicine rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ayush"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-siddha-physician",
+        "career-unani-physician",
+        "career-ayurvedic-physician"
+      ],
+      "tags": [
+        "healthcare",
+        "System-specific education",
+        "patient communication"
+      ],
+      "seo": {
+        "meta_title": "Homoeopathic physician",
+        "meta_description": "Practise homoeopathy within the recognized system-specific scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-hospital-administrator",
+      "title": "Hospital administrator",
+      "sector_id": "healthcare",
+      "what_you_do": "Coordinate hospital operations, resources and service processes.",
+      "entry_pathway_ids": [
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Operations",
+        "healthcare processes",
+        "communication"
+      ],
+      "scope_today": "Healthcare exposure strengthens management education; administration does not confer clinical authority.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-health-information-manager",
+        "career-healthcare-quality-coordinator",
+        "career-ayurvedic-physician"
+      ],
+      "tags": [
+        "healthcare",
+        "Operations",
+        "healthcare processes"
+      ],
+      "seo": {
+        "meta_title": "Hospital administrator",
+        "meta_description": "Coordinate hospital operations, resources and service processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-infection-prevention-professional",
+      "title": "Infection prevention professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Monitor and improve infection-control systems in care settings.",
+      "entry_pathway_ids": [
+        "route-nurse",
+        "route-medicalpg",
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-nurse",
+          "eligibility": "For BSc Nursing, prescribed Class 12 PCB/English and other conditions; recognized GNM is a separate permitted route where applicable.",
+          "typical_time": "BSc commonly 4 years; GNM commonly 3 years, with its own requirements."
+        },
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        },
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Infection control",
+        "audit",
+        "staff education"
+      ],
+      "scope_today": "Often a specialization after clinical training and experience, not a universal standalone entry certificate.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Approved education, clinical training and applicable nursing registration are required; do not treat a caregiver certificate as nursing qualification.",
+        "This is a long postgraduate route, not a separate direct-after-12th short course.",
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-healthcare-quality-coordinator",
+        "career-anaesthesia-technologist",
+        "career-anaesthesiologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Infection control",
+        "audit"
+      ],
+      "seo": {
+        "meta_title": "Infection prevention professional",
+        "meta_description": "Monitor and improve infection-control systems in care settings."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-medical-coding-professional",
+      "title": "Medical coding professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Translate clinical documentation into standardized coding systems.",
+      "entry_pathway_ids": [
+        "route-allied",
+        "route-science",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Medical terminology",
+        "coding standards",
+        "accuracy"
+      ],
+      "scope_today": "Entry requirements vary; automated coding increases the value of audit and complex-case competence.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist",
+        "career-dialysis-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Medical terminology",
+        "coding standards"
+      ],
+      "seo": {
+        "meta_title": "Medical coding professional",
+        "meta_description": "Translate clinical documentation into standardized coding systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-medical-imaging-technologist",
+      "title": "Medical imaging technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Operate imaging equipment and support safe examinations.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Imaging equipment",
+        "radiation safety",
+        "patient care"
+      ],
+      "scope_today": "Recognized professional training is needed; independent diagnostic interpretation is a separate role.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cardiac-care-technologist",
+        "career-anaesthesia-technologist",
+        "career-dialysis-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Imaging equipment",
+        "radiation safety"
+      ],
+      "seo": {
+        "meta_title": "Medical imaging technologist",
+        "meta_description": "Operate imaging equipment and support safe examinations."
+      },
+      "alternative_names": [
+        "Radiography technologist"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-medical-laboratory-technologist",
+      "title": "Medical laboratory technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Perform and quality-check clinical laboratory tests.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Laboratory techniques",
+        "biosafety",
+        "quality control"
+      ],
+      "scope_today": "Verify recognized laboratory qualification and supervision; technician training does not confer pathologist status.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist",
+        "career-dialysis-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Laboratory techniques",
+        "biosafety"
+      ],
+      "seo": {
+        "meta_title": "Medical laboratory technologist",
+        "meta_description": "Perform and quality-check clinical laboratory tests."
+      },
+      "alternative_names": [
+        "Laboratory technician",
+        "MLT"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-midwife",
+      "title": "Midwife",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide qualified pregnancy, birth and postnatal care within permitted scope.",
+      "entry_pathway_ids": [
+        "route-nurse"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-nurse",
+          "eligibility": "For BSc Nursing, prescribed Class 12 PCB/English and other conditions; recognized GNM is a separate permitted route where applicable.",
+          "typical_time": "BSc commonly 4 years; GNM commonly 3 years, with its own requirements."
+        }
+      ],
+      "useful_skills": [
+        "Maternal care",
+        "emergency recognition",
+        "communication"
+      ],
+      "scope_today": "Requires the recognized nursing/midwifery route and relevant training, not a generic birth-coach certificate.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Approved education, clinical training and applicable nursing registration are required; do not treat a caregiver certificate as nursing qualification."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-registered-nurse",
+        "career-community-health-nurse",
+        "career-healthcare-quality-coordinator"
+      ],
+      "tags": [
+        "healthcare",
+        "Maternal care",
+        "emergency recognition"
+      ],
+      "seo": {
+        "meta_title": "Midwife",
+        "meta_description": "Provide qualified pregnancy, birth and postnatal care within permitted scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-naturopathy-professional",
+      "title": "Naturopathy professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide permitted naturopathy and yogic-science services.",
+      "entry_pathway_ids": [
+        "route-naturopathy"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-naturopathy",
+          "eligibility": "Science-subject and admission conditions depend on the accepted BNYS programme and authority.",
+          "typical_time": "Often 5.5 years including internship; verify the programme."
+        }
+      ],
+      "useful_skills": [
+        "Health education",
+        "safety",
+        "communication"
+      ],
+      "scope_today": "Practice and registration arrangements vary; avoid unsupported claims of unrestricted medical rights.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Do not assume one universal NEET or registration rule across all programmes or states."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ayush"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ayurvedic-physician",
+        "career-clinical-pharmacy-professional",
+        "career-dietitian-and-nutrition-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Health education",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Naturopathy professional",
+        "meta_description": "Provide permitted naturopathy and yogic-science services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-obstetrician-and-gynaecologist",
+      "title": "Obstetrician and gynaecologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide specialist reproductive, pregnancy and gynaecological care.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Clinical judgment",
+        "procedural skills",
+        "emergency care"
+      ],
+      "scope_today": "Long professional training and high-responsibility clinical duties are central to the role.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ophthalmologist",
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist"
+      ],
+      "tags": [
+        "healthcare",
+        "Clinical judgment",
+        "procedural skills"
+      ],
+      "seo": {
+        "meta_title": "Obstetrician and gynaecologist",
+        "meta_description": "Provide specialist reproductive, pregnancy and gynaecological care."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-occupational-therapist",
+      "title": "Occupational therapist",
+      "sector_id": "healthcare",
+      "what_you_do": "Help people develop skills for daily living, education and work.",
+      "entry_pathway_ids": [
+        "route-occupational"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-occupational",
+          "eligibility": "Prescribed Class 12 science eligibility and recognized professional programme.",
+          "typical_time": "Typically about 4–5 years including clinical requirements."
+        }
+      ],
+      "useful_skills": [
+        "Functional assessment",
+        "adaptation",
+        "rehabilitation"
+      ],
+      "scope_today": "Work spans disability and rehabilitation services; professional qualification and supervised practice matter.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Recognized professional education is needed; occupational therapy is not the same as general exercise coaching."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-audiologist",
+        "career-physiotherapist",
+        "career-anaesthesia-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Functional assessment",
+        "adaptation"
+      ],
+      "seo": {
+        "meta_title": "Occupational therapist",
+        "meta_description": "Help people develop skills for daily living, education and work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-operation-theatre-technologist",
+      "title": "Operation theatre technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Prepare and support operating-room equipment and procedures.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Sterile technique",
+        "equipment readiness",
+        "teamwork"
+      ],
+      "scope_today": "Hospital-based supervised work; course quality and practical clinical exposure are important.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-emergency-medical-technician",
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Sterile technique",
+        "equipment readiness"
+      ],
+      "seo": {
+        "meta_title": "Operation theatre technologist",
+        "meta_description": "Prepare and support operating-room equipment and procedures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ophthalmologist",
+      "title": "Ophthalmologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Diagnose and treat eye disease, including permitted surgery.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Clinical examination",
+        "eye care",
+        "procedural skills"
+      ],
+      "scope_today": "Different from optometry and spectacle dispensing; specialist medical training is required.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-obstetrician-and-gynaecologist",
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist"
+      ],
+      "tags": [
+        "healthcare",
+        "Clinical examination",
+        "eye care"
+      ],
+      "seo": {
+        "meta_title": "Ophthalmologist",
+        "meta_description": "Diagnose and treat eye disease, including permitted surgery."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-optometrist",
+      "title": "Optometrist",
+      "sector_id": "healthcare",
+      "what_you_do": "Assess vision and provide permitted optical and eye-care services.",
+      "entry_pathway_ids": [
+        "route-optometry"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-optometry",
+          "eligibility": "Class 12 science with the subjects accepted by the programme.",
+          "typical_time": "Commonly 4 years including internship; verify applicable standards."
+        }
+      ],
+      "useful_skills": [
+        "Refraction",
+        "eye assessment",
+        "patient communication"
+      ],
+      "scope_today": "Distinct from an ophthalmologist; professional scope and referral responsibilities must be respected.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Optometrist is distinct from ophthalmologist, who follows the medical-specialist route."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dentist",
+        "career-homoeopathic-physician",
+        "career-anaesthesia-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Refraction",
+        "eye assessment"
+      ],
+      "seo": {
+        "meta_title": "Optometrist",
+        "meta_description": "Assess vision and provide permitted optical and eye-care services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-paediatrician",
+      "title": "Paediatrician",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide medical care for infants, children and adolescents.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Child health",
+        "communication",
+        "clinical assessment"
+      ],
+      "scope_today": "Specialist qualification and child-focused clinical competence are necessary.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-psychiatrist",
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist"
+      ],
+      "tags": [
+        "healthcare",
+        "Child health",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Paediatrician",
+        "meta_description": "Provide medical care for infants, children and adolescents."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-pathologist",
+      "title": "Pathologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Interpret laboratory and tissue findings for clinical diagnosis.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Laboratory medicine",
+        "microscopy",
+        "quality"
+      ],
+      "scope_today": "Distinct from laboratory technician work; diagnostic authority requires the appropriate medical qualification.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist",
+        "career-infection-prevention-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Laboratory medicine",
+        "microscopy"
+      ],
+      "seo": {
+        "meta_title": "Pathologist",
+        "meta_description": "Interpret laboratory and tissue findings for clinical diagnosis."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-perfusion-technologist",
+      "title": "Perfusion technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Operate extracorporeal circulation equipment within a clinical team.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Physiology",
+        "equipment operation",
+        "clinical safety"
+      ],
+      "scope_today": "A specialized high-responsibility role requiring recognized training and substantial supervised practice.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist",
+        "career-dialysis-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Physiology",
+        "equipment operation"
+      ],
+      "seo": {
+        "meta_title": "Perfusion technologist",
+        "meta_description": "Operate extracorporeal circulation equipment within a clinical team."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-physician-specialist",
+      "title": "Physician specialist",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide specialist diagnosis and treatment in internal medicine.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Clinical assessment",
+        "evidence appraisal",
+        "care coordination"
+      ],
+      "scope_today": "Requires medical postgraduate training; not direct eligibility from a biology degree.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-psychiatrist",
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist"
+      ],
+      "tags": [
+        "healthcare",
+        "Clinical assessment",
+        "evidence appraisal"
+      ],
+      "seo": {
+        "meta_title": "Physician specialist",
+        "meta_description": "Provide specialist diagnosis and treatment in internal medicine."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-physiotherapist",
+      "title": "Physiotherapist",
+      "sector_id": "healthcare",
+      "what_you_do": "Assess movement problems and provide professional rehabilitation.",
+      "entry_pathway_ids": [
+        "route-physio"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-physio",
+          "eligibility": "Prescribed Class 12 science eligibility and recognized professional programme.",
+          "typical_time": "Typically about 4–5 years including clinical/internship requirements; verify applicable standards."
+        }
+      ],
+      "useful_skills": [
+        "Movement assessment",
+        "rehabilitation",
+        "patient safety"
+      ],
+      "scope_today": "Distinct from massage and gym coaching; recognized clinical education is essential.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Professional standards and registration conditions must be checked; a fitness certificate is not physiotherapy qualification."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-audiologist",
+        "career-general-medical-practitioner",
+        "career-occupational-therapist"
+      ],
+      "tags": [
+        "healthcare",
+        "Movement assessment",
+        "rehabilitation"
+      ],
+      "seo": {
+        "meta_title": "Physiotherapist",
+        "meta_description": "Assess movement problems and provide professional rehabilitation."
+      },
+      "alternative_names": [
+        "Physical therapist"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-prosthetics-and-orthotics-professional",
+      "title": "Prosthetics and orthotics professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Design and fit devices supporting mobility and physical function.",
+      "entry_pathway_ids": [
+        "route-prosthetics"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-prosthetics",
+          "eligibility": "Prescribed science eligibility followed by the recognized professional qualification and supervised clinical training.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Biomechanics",
+        "fabrication",
+        "patient assessment"
+      ],
+      "scope_today": "Check the profession-specific recognized qualification and applicable RCI framework.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify applicable RCI-recognized education, registration and clinical scope; a fabrication workshop certificate is not equivalent."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesia-technologist",
+        "career-anaesthesiologist",
+        "career-audiologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Biomechanics",
+        "fabrication"
+      ],
+      "seo": {
+        "meta_title": "Prosthetics and orthotics professional",
+        "meta_description": "Design and fit devices supporting mobility and physical function."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-psychiatrist",
+      "title": "Psychiatrist",
+      "sector_id": "healthcare",
+      "what_you_do": "Diagnose and medically manage mental-health conditions.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Clinical assessment",
+        "communication",
+        "pharmacology"
+      ],
+      "scope_today": "A medical specialty, different from psychology and counselling qualifications.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-paediatrician",
+        "career-physician-specialist",
+        "career-anaesthesiologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Clinical assessment",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Psychiatrist",
+        "meta_description": "Diagnose and medically manage mental-health conditions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-public-health-professional",
+      "title": "Public health professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Analyse and improve population-health programmes and systems.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-social",
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Epidemiology",
+        "programme evaluation",
+        "data analysis"
+      ],
+      "scope_today": "Many roles require MPH or relevant postgraduate training; public health is not automatically medical practice.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist",
+        "career-infection-prevention-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Epidemiology",
+        "programme evaluation"
+      ],
+      "seo": {
+        "meta_title": "Public health professional",
+        "meta_description": "Analyse and improve population-health programmes and systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-radiologist",
+      "title": "Radiologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Interpret medical imaging and perform permitted image-guided procedures.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Imaging",
+        "clinical reasoning",
+        "reporting"
+      ],
+      "scope_today": "AI assists interpretation, but specialist responsibility and clinical context remain important.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist",
+        "career-infection-prevention-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Imaging",
+        "clinical reasoning"
+      ],
+      "seo": {
+        "meta_title": "Radiologist",
+        "meta_description": "Interpret medical imaging and perform permitted image-guided procedures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-radiotherapy-technologist",
+      "title": "Radiotherapy technologist",
+      "sector_id": "healthcare",
+      "what_you_do": "Support the safe delivery of prescribed radiation treatment.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Radiation safety",
+        "precision",
+        "patient positioning"
+      ],
+      "scope_today": "A specialist allied-health route with stringent safety and supervised-practice requirements.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesia-technologist",
+        "career-cardiac-care-technologist",
+        "career-dialysis-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Radiation safety",
+        "precision"
+      ],
+      "seo": {
+        "meta_title": "Radiotherapy technologist",
+        "meta_description": "Support the safe delivery of prescribed radiation treatment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-registered-nurse",
+      "title": "Registered nurse",
+      "sector_id": "healthcare",
+      "what_you_do": "Deliver nursing assessment, care and patient monitoring.",
+      "entry_pathway_ids": [
+        "route-nurse"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-nurse",
+          "eligibility": "For BSc Nursing, prescribed Class 12 PCB/English and other conditions; recognized GNM is a separate permitted route where applicable.",
+          "typical_time": "BSc commonly 4 years; GNM commonly 3 years, with its own requirements."
+        }
+      ],
+      "useful_skills": [
+        "Clinical care",
+        "infection control",
+        "communication"
+      ],
+      "scope_today": "Clinical competence and registration matter; domestic and overseas practice requirements are separate.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Approved education, clinical training and applicable nursing registration are required; do not treat a caregiver certificate as nursing qualification."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-midwife",
+        "career-community-health-nurse",
+        "career-healthcare-quality-coordinator"
+      ],
+      "tags": [
+        "healthcare",
+        "Clinical care",
+        "infection control"
+      ],
+      "seo": {
+        "meta_title": "Registered nurse",
+        "meta_description": "Deliver nursing assessment, care and patient monitoring."
+      },
+      "alternative_names": [
+        "Staff nurse"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-registered-pharmacist",
+      "title": "Registered pharmacist",
+      "sector_id": "healthcare",
+      "what_you_do": "Dispense medicines and fulfil professional pharmacy responsibilities.",
+      "entry_pathway_ids": [
+        "route-pharmacy"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-pharmacy",
+          "eligibility": "Recognized DPharm or BPharm and applicable entry, practical and registration requirements.",
+          "typical_time": "DPharm typically 2 academic years plus prescribed training; BPharm typically 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Pharmacology",
+        "dispensing",
+        "legal compliance"
+      ],
+      "scope_today": "A licensed professional function; retail employment and independent business ownership have additional conditions.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "State registration and applicable examination/practical rules apply. A pharmacy sales course is not pharmacist qualification."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-clinical-pharmacy-professional",
+        "career-anaesthesia-technologist",
+        "career-anaesthesiologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Pharmacology",
+        "dispensing"
+      ],
+      "seo": {
+        "meta_title": "Registered pharmacist",
+        "meta_description": "Dispense medicines and fulfil professional pharmacy responsibilities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-respiratory-therapist",
+      "title": "Respiratory therapist",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide permitted respiratory assessment and treatment support.",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Respiratory physiology",
+        "equipment",
+        "patient monitoring"
+      ],
+      "scope_today": "Verify the recognized professional route; short device training is not full qualification.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cardiac-care-technologist",
+        "career-anaesthesia-technologist",
+        "career-dialysis-technologist"
+      ],
+      "tags": [
+        "healthcare",
+        "Respiratory physiology",
+        "equipment"
+      ],
+      "seo": {
+        "meta_title": "Respiratory therapist",
+        "meta_description": "Provide permitted respiratory assessment and treatment support."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-siddha-physician",
+      "title": "Siddha physician",
+      "sector_id": "healthcare",
+      "what_you_do": "Practise Siddha medicine within the recognized system-specific scope.",
+      "entry_pathway_ids": [
+        "route-siddha"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-siddha",
+          "eligibility": "Prescribed Class 12 science conditions, NEET UG and applicable language requirements.",
+          "typical_time": "Normally 5.5 years including internship."
+        }
+      ],
+      "useful_skills": [
+        "System-specific education",
+        "clinical communication",
+        "records"
+      ],
+      "scope_today": "Check accepted education and registration rather than relying on a short traditional-medicine course.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check recognized BSMS education and system-specific registration and practice rules."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ayush"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-unani-physician",
+        "career-homoeopathic-physician",
+        "career-ayurvedic-physician"
+      ],
+      "tags": [
+        "healthcare",
+        "System-specific education",
+        "clinical communication"
+      ],
+      "seo": {
+        "meta_title": "Siddha physician",
+        "meta_description": "Practise Siddha medicine within the recognized system-specific scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-speech-language-professional",
+      "title": "Speech-language professional",
+      "sector_id": "healthcare",
+      "what_you_do": "Assess and manage communication and related functional difficulties.",
+      "entry_pathway_ids": [
+        "route-speech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-speech",
+          "eligibility": "Class 12 with the subject combination accepted for a recognized professional course.",
+          "typical_time": "BASLP commonly 4 years including internship; specialization may add study."
+        }
+      ],
+      "useful_skills": [
+        "Language assessment",
+        "therapy planning",
+        "communication"
+      ],
+      "scope_today": "Requires recognized professional preparation and applicable registration, not a short fluency course.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify RCI-recognized qualification and registration for the intended professional role."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-audiologist",
+        "career-ayurvedic-physician",
+        "career-clinical-pharmacy-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Language assessment",
+        "therapy planning"
+      ],
+      "seo": {
+        "meta_title": "Speech-language professional",
+        "meta_description": "Assess and manage communication and related functional difficulties."
+      },
+      "alternative_names": [
+        "Speech-language pathologist"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-surgeon",
+      "title": "Surgeon",
+      "sector_id": "healthcare",
+      "what_you_do": "Provide operative and perioperative care within a surgical specialty.",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-medicalpg",
+          "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+          "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields."
+        }
+      ],
+      "useful_skills": [
+        "Anatomy",
+        "operative skills",
+        "clinical judgment"
+      ],
+      "scope_today": "A demanding postgraduate route with supervised training and substantial responsibility.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "This is a long postgraduate route, not a separate direct-after-12th short course."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-anaesthesiologist",
+        "career-emergency-medicine-specialist",
+        "career-infection-prevention-professional"
+      ],
+      "tags": [
+        "healthcare",
+        "Anatomy",
+        "operative skills"
+      ],
+      "seo": {
+        "meta_title": "Surgeon",
+        "meta_description": "Provide operative and perioperative care within a surgical specialty."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-unani-physician",
+      "title": "Unani physician",
+      "sector_id": "healthcare",
+      "what_you_do": "Practise Unani medicine within the recognized system-specific scope.",
+      "entry_pathway_ids": [
+        "route-unani"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-unani",
+          "eligibility": "Prescribed Class 12 science conditions, NEET UG and any applicable language requirements.",
+          "typical_time": "Normally 5.5 years including internship."
+        }
+      ],
+      "useful_skills": [
+        "System-specific education",
+        "clinical communication",
+        "records"
+      ],
+      "scope_today": "A system-specific regulated route with language and programme conditions to verify.",
+      "scope_context_id": "healthcare",
+      "future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check recognized BUMS education and system-specific registration and practice rules."
+      ],
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey",
+        "ayush"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-siddha-physician",
+        "career-homoeopathic-physician",
+        "career-ayurvedic-physician"
+      ],
+      "tags": [
+        "healthcare",
+        "System-specific education",
+        "clinical communication"
+      ],
+      "seo": {
+        "meta_title": "Unani physician",
+        "meta_description": "Practise Unani medicine within the recognized system-specific scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

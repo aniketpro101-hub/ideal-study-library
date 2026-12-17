@@ -1,0 +1,1393 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "business",
+    "title": "Business, management, sales and commerce",
+    "scope_context": "Business roles exist across sectors and often grow through demonstrated responsibility rather than a degree title. Senior management is progression, not an automatic graduate outcome.",
+    "typical_workplaces": [
+      "Private companies",
+      "Public enterprises",
+      "Professional services",
+      "Retail businesses",
+      "Start-ups"
+    ],
+    "technology_and_future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+    "source_ids": [
+      "ncs",
+      "ugc",
+      "survey"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-brand-management-professional",
+      "title": "Brand management professional",
+      "sector_id": "business",
+      "what_you_do": "Coordinate a brand's positioning and marketing activities.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Consumer understanding",
+        "planning",
+        "communication"
+      ],
+      "scope_today": "Often a progression route after marketing experience; outcomes depend on execution and business conditions.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-analyst",
+        "career-company-operations-assistant",
+        "career-customer-success-professional"
+      ],
+      "tags": [
+        "business",
+        "Consumer understanding",
+        "planning"
+      ],
+      "seo": {
+        "meta_title": "Brand management professional",
+        "meta_description": "Coordinate a brand's positioning and marketing activities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-business-analyst",
+      "title": "Business analyst",
+      "sector_id": "business",
+      "what_you_do": "Translate organizational needs into process or system requirements.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Requirements",
+        "process mapping",
+        "communication"
+      ],
+      "scope_today": "Titles vary between software and operations; demonstrate actual problem analysis rather than only notation knowledge.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-customer-success-professional",
+        "career-compensation-and-benefits-analyst",
+        "career-export-import-documentation-professional"
+      ],
+      "tags": [
+        "business",
+        "Requirements",
+        "process mapping"
+      ],
+      "seo": {
+        "meta_title": "Business analyst",
+        "meta_description": "Translate organizational needs into process or system requirements."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-business-development-professional",
+      "title": "Business development professional",
+      "sector_id": "business",
+      "what_you_do": "Develop partnerships and new commercial opportunities.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Research",
+        "negotiation",
+        "relationship management"
+      ],
+      "scope_today": "Often overlaps sales; sustainable results matter more than a fashionable title.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-real-estate-sales-professional",
+        "career-sales-professional",
+        "career-company-operations-assistant"
+      ],
+      "tags": [
+        "business",
+        "Research",
+        "negotiation"
+      ],
+      "seo": {
+        "meta_title": "Business development professional",
+        "meta_description": "Develop partnerships and new commercial opportunities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-company-operations-assistant",
+      "title": "Company operations assistant",
+      "sector_id": "business",
+      "what_you_do": "Maintain office workflows, schedules and business records.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Office software",
+        "organization",
+        "communication"
+      ],
+      "scope_today": "Routine coordination is automating; reliable execution and discretion improve progression.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-development-professional",
+        "career-e-commerce-operations-specialist",
+        "career-real-estate-sales-professional"
+      ],
+      "tags": [
+        "business",
+        "Office software",
+        "organization"
+      ],
+      "seo": {
+        "meta_title": "Company operations assistant",
+        "meta_description": "Maintain office workflows, schedules and business records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-compensation-and-benefits-analyst",
+      "title": "Compensation and benefits analyst",
+      "sector_id": "business",
+      "what_you_do": "Analyse employee pay structures and benefit programmes.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Spreadsheets",
+        "payroll concepts",
+        "analysis"
+      ],
+      "scope_today": "Specialist HR-finance work; accuracy and understanding of employment rules matter.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-management-consultant",
+        "career-business-analyst",
+        "career-export-import-documentation-professional"
+      ],
+      "tags": [
+        "business",
+        "Spreadsheets",
+        "payroll concepts"
+      ],
+      "seo": {
+        "meta_title": "Compensation and benefits analyst",
+        "meta_description": "Analyse employee pay structures and benefit programmes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-customer-success-professional",
+      "title": "Customer-success professional",
+      "sector_id": "business",
+      "what_you_do": "Help customers adopt services and achieve useful outcomes.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Product understanding",
+        "communication",
+        "problem solving"
+      ],
+      "scope_today": "Common in subscription services; retention and service quality can matter more than simple selling.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-analyst",
+        "career-product-manager",
+        "career-brand-management-professional"
+      ],
+      "tags": [
+        "business",
+        "Product understanding",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Customer-success professional",
+        "meta_description": "Help customers adopt services and achieve useful outcomes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-e-commerce-operations-specialist",
+      "title": "E-commerce operations specialist",
+      "sector_id": "business",
+      "what_you_do": "Manage listings, orders and operational quality for online commerce.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Cataloguing",
+        "order systems",
+        "analytics"
+      ],
+      "scope_today": "Work extends beyond posting products; returns, service costs and platform dependence affect results.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-development-professional",
+        "career-company-operations-assistant",
+        "career-real-estate-sales-professional"
+      ],
+      "tags": [
+        "business",
+        "Cataloguing",
+        "order systems"
+      ],
+      "seo": {
+        "meta_title": "E-commerce operations specialist",
+        "meta_description": "Manage listings, orders and operational quality for online commerce."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-export-import-documentation-professional",
+      "title": "Export-import documentation professional",
+      "sector_id": "business",
+      "what_you_do": "Manage trade documents and shipment-related compliance workflows.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Trade documentation",
+        "coordination",
+        "regulatory reading"
+      ],
+      "scope_today": "Customs-broker licensing is separate; practical documentation skills support logistics and trading employers.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-analyst",
+        "career-compensation-and-benefits-analyst",
+        "career-management-consultant"
+      ],
+      "tags": [
+        "business",
+        "Trade documentation",
+        "coordination"
+      ],
+      "seo": {
+        "meta_title": "Export-import documentation professional",
+        "meta_description": "Manage trade documents and shipment-related compliance workflows."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-facilities-manager",
+      "title": "Facilities manager",
+      "sector_id": "business",
+      "what_you_do": "Coordinate buildings, maintenance contracts and workplace services.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Vendor management",
+        "maintenance planning",
+        "safety"
+      ],
+      "scope_today": "Technical and service responsibilities vary; experience with real facilities is valuable.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-management-consultant",
+        "career-operations-manager",
+        "career-procurement-professional"
+      ],
+      "tags": [
+        "business",
+        "Vendor management",
+        "maintenance planning"
+      ],
+      "seo": {
+        "meta_title": "Facilities manager",
+        "meta_description": "Coordinate buildings, maintenance contracts and workplace services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-human-resources-professional",
+      "title": "Human-resources professional",
+      "sector_id": "business",
+      "what_you_do": "Support recruitment, employee processes and organizational development.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Communication",
+        "employment processes",
+        "confidentiality"
+      ],
+      "scope_today": "Different specializations need different skills; sensitive employee data requires care.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-market-research-analyst",
+        "career-recruiter",
+        "career-real-estate-sales-professional"
+      ],
+      "tags": [
+        "business",
+        "Communication",
+        "employment processes"
+      ],
+      "seo": {
+        "meta_title": "Human-resources professional",
+        "meta_description": "Support recruitment, employee processes and organizational development."
+      },
+      "alternative_names": [
+        "HR professional"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-learning-and-development-specialist",
+      "title": "Learning and development specialist",
+      "sector_id": "business",
+      "what_you_do": "Design and coordinate workplace learning programmes.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Training design",
+        "facilitation",
+        "evaluation"
+      ],
+      "scope_today": "Usually benefits from subject or organizational experience; course completion is not proof of teaching effectiveness.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "ncte",
+        "ctet"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-brand-management-professional",
+        "career-business-analyst",
+        "career-business-development-professional"
+      ],
+      "tags": [
+        "business",
+        "Training design",
+        "facilitation"
+      ],
+      "seo": {
+        "meta_title": "Learning and development specialist",
+        "meta_description": "Design and coordinate workplace learning programmes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-management-consultant",
+      "title": "Management consultant",
+      "sector_id": "business",
+      "what_you_do": "Analyse organizational problems and support improvement programmes.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Problem structuring",
+        "analysis",
+        "presentation"
+      ],
+      "scope_today": "Competitive entry and specialization matter; a degree alone does not establish strategic expertise.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-procurement-professional",
+        "career-compensation-and-benefits-analyst",
+        "career-operations-manager"
+      ],
+      "tags": [
+        "business",
+        "Problem structuring",
+        "analysis"
+      ],
+      "seo": {
+        "meta_title": "Management consultant",
+        "meta_description": "Analyse organizational problems and support improvement programmes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-market-research-analyst",
+      "title": "Market research analyst",
+      "sector_id": "business",
+      "what_you_do": "Investigate customer behaviour, competitors and market questions.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Research methods",
+        "survey analysis",
+        "reporting"
+      ],
+      "scope_today": "Good methods and interpretation distinguish research from unsupported market-size estimates.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-human-resources-professional",
+        "career-recruiter",
+        "career-brand-management-professional"
+      ],
+      "tags": [
+        "business",
+        "Research methods",
+        "survey analysis"
+      ],
+      "seo": {
+        "meta_title": "Market research analyst",
+        "meta_description": "Investigate customer behaviour, competitors and market questions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-operations-manager",
+      "title": "Operations manager",
+      "sector_id": "business",
+      "what_you_do": "Coordinate people, processes and resources to deliver services or products.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Process management",
+        "leadership",
+        "analysis"
+      ],
+      "scope_today": "Entry usually begins in operational execution; managerial responsibility depends on demonstrated experience.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-management-consultant",
+        "career-facilities-manager",
+        "career-procurement-professional"
+      ],
+      "tags": [
+        "business",
+        "Process management",
+        "leadership"
+      ],
+      "seo": {
+        "meta_title": "Operations manager",
+        "meta_description": "Coordinate people, processes and resources to deliver services or products."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-procurement-professional",
+      "title": "Procurement professional",
+      "sector_id": "business",
+      "what_you_do": "Source goods or services and manage supplier selection.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Negotiation",
+        "cost analysis",
+        "supplier evaluation"
+      ],
+      "scope_today": "Sector knowledge and ethical purchasing discipline matter; senior purchasing authority needs experience.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-management-consultant",
+        "career-business-analyst",
+        "career-compensation-and-benefits-analyst"
+      ],
+      "tags": [
+        "business",
+        "Negotiation",
+        "cost analysis"
+      ],
+      "seo": {
+        "meta_title": "Procurement professional",
+        "meta_description": "Source goods or services and manage supplier selection."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-product-manager",
+      "title": "Product manager",
+      "sector_id": "business",
+      "what_you_do": "Prioritize product problems and coordinate delivery decisions.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "User research",
+        "prioritisation",
+        "metrics"
+      ],
+      "scope_today": "Usually needs domain or delivery experience; a management certificate is not instant product leadership.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-analyst",
+        "career-customer-success-professional",
+        "career-facilities-manager"
+      ],
+      "tags": [
+        "business",
+        "User research",
+        "prioritisation"
+      ],
+      "seo": {
+        "meta_title": "Product manager",
+        "meta_description": "Prioritize product problems and coordinate delivery decisions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-programme-manager",
+      "title": "Programme manager",
+      "sector_id": "business",
+      "what_you_do": "Coordinate related projects and organizational outcomes.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Governance",
+        "stakeholder management",
+        "planning"
+      ],
+      "scope_today": "Normally an experienced role, not a direct school or fresh-degree appointment.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-facilities-manager",
+        "career-management-consultant",
+        "career-operations-manager"
+      ],
+      "tags": [
+        "business",
+        "Governance",
+        "stakeholder management"
+      ],
+      "seo": {
+        "meta_title": "Programme manager",
+        "meta_description": "Coordinate related projects and organizational outcomes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-project-coordinator",
+      "title": "Project coordinator",
+      "sector_id": "business",
+      "what_you_do": "Track project tasks, records and stakeholder communication.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Planning",
+        "documentation",
+        "coordination"
+      ],
+      "scope_today": "An entry-to-progression role; project-manager responsibility generally grows with experience.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-facilities-manager",
+        "career-management-consultant",
+        "career-operations-manager"
+      ],
+      "tags": [
+        "business",
+        "Planning",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Project coordinator",
+        "meta_description": "Track project tasks, records and stakeholder communication."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-real-estate-sales-professional",
+      "title": "Real-estate sales professional",
+      "sector_id": "business",
+      "what_you_do": "Support lawful property marketing and buyer-seller coordination.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Communication",
+        "property documentation",
+        "negotiation"
+      ],
+      "scope_today": "Required agent registration and local rules apply; commission income can be irregular.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-sales-professional",
+        "career-business-development-professional",
+        "career-company-operations-assistant"
+      ],
+      "tags": [
+        "business",
+        "Communication",
+        "property documentation"
+      ],
+      "seo": {
+        "meta_title": "Real-estate sales professional",
+        "meta_description": "Support lawful property marketing and buyer-seller coordination."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-recruiter",
+      "title": "Recruiter",
+      "sector_id": "business",
+      "what_you_do": "Find and assess candidates for defined employment needs.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Interviewing",
+        "sourcing",
+        "communication"
+      ],
+      "scope_today": "Recruitment demand is cyclical; evaluate job fit and lawful hiring practice rather than placement promises.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-human-resources-professional",
+        "career-market-research-analyst",
+        "career-brand-management-professional"
+      ],
+      "tags": [
+        "business",
+        "Interviewing",
+        "sourcing"
+      ],
+      "seo": {
+        "meta_title": "Recruiter",
+        "meta_description": "Find and assess candidates for defined employment needs."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-retail-manager",
+      "title": "Retail manager",
+      "sector_id": "business",
+      "what_you_do": "Coordinate store teams, stock, service and operating performance.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Inventory",
+        "customer service",
+        "team coordination"
+      ],
+      "scope_today": "Usually develops from store experience; shift patterns and performance targets are common.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-development-professional",
+        "career-company-operations-assistant",
+        "career-e-commerce-operations-specialist"
+      ],
+      "tags": [
+        "business",
+        "Inventory",
+        "customer service"
+      ],
+      "seo": {
+        "meta_title": "Retail manager",
+        "meta_description": "Coordinate store teams, stock, service and operating performance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sales-professional",
+      "title": "Sales professional",
+      "sector_id": "business",
+      "what_you_do": "Understand customer needs and sell appropriate products or services.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Communication",
+        "negotiation",
+        "product knowledge"
+      ],
+      "scope_today": "Accessible across sectors; targets, incentives and employment terms need careful comparison.",
+      "scope_context_id": "business",
+      "future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-real-estate-sales-professional",
+        "career-business-development-professional",
+        "career-company-operations-assistant"
+      ],
+      "tags": [
+        "business",
+        "Communication",
+        "negotiation"
+      ],
+      "seo": {
+        "meta_title": "Sales professional",
+        "meta_description": "Understand customer needs and sell appropriate products or services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

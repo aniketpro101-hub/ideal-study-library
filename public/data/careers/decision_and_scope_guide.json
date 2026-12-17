@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "how_to_read_scope": {
+    "scope_today": "A short role-specific interpretation of where competence is useful and what limits entry.",
+    "future_direction": "Shared sector context, not an occupation-level numerical forecast.",
+    "modern_specialization": "Highlights contemporary technical/transition fields; does not assert a new invention or guaranteed demand.",
+    "source_ids": "Look up inspection scope in source_registry.json; not every linked source independently verifies the full profile."
+  },
+  "decision_steps": [
+    {
+      "step": 1,
+      "question": "What work would I actually do?",
+      "action": "Read the work description, not only the course name or perceived prestige."
+    },
+    {
+      "step": 2,
+      "question": "Do I have the required subjects?",
+      "action": "Check pathway and programme-specific conditions; investigate an accepted bridge only where officially permitted."
+    },
+    {
+      "step": 3,
+      "question": "How long until I can enter the role?",
+      "action": "Separate education, licence, selection, supervised training and experience milestones."
+    },
+    {
+      "step": 4,
+      "question": "Where could I work?",
+      "action": "Check actual employers, locations, work conditions and local opportunities; national policy headlines are not local vacancies."
+    },
+    {
+      "step": 5,
+      "question": "What proof of skill will I need?",
+      "action": "Build supervised practice, projects, a portfolio or occupational competence appropriate to the role."
+    },
+    {
+      "step": 6,
+      "question": "What are the risks?",
+      "action": "Consider competition, automation, physical/medical fit, mobility, training costs and uncertain income."
+    },
+    {
+      "step": 7,
+      "question": "What are my alternatives?",
+      "action": "Compare related careers and retain a realistic education or employment fallback."
+    }
+  ],
+  "avoid_misleading_claims": [
+    "Guaranteed placement or government appointment",
+    "Every role labelled high scope",
+    "Global forecasts presented as Indian hiring counts",
+    "Business turnover described as personal salary",
+    "A short certificate presented as a regulated professional licence",
+    "A senior management title promised immediately after a degree"
+  ],
+  "maharashtra_context": {
+    "language": "Marathi can be practically important and may be prescribed for particular public or customer-facing posts; do not assume identical conditions for every job.",
+    "mobility": "Mumbai, Pune, other cities, industrial areas and rural locations offer different employer mixes; this is context, not a verified local vacancy ranking.",
+    "public_routes": "Use the specific Maharashtra department or MPSC rules, not copied central conditions.",
+    "technical_continuation": "Check the permitted diploma-to-degree route and actual branch/qualification rules."
+  }
+}

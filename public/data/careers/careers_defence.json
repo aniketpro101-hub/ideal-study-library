@@ -1,0 +1,702 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "defence",
+    "title": "Defence, military service and operational careers",
+    "scope_context": "Military entry depends on service-specific selection, physical and medical suitability, training and engagement terms. Armed forces, CAPFs and merchant shipping are different career systems.",
+    "typical_workplaces": [
+      "Army units",
+      "Naval establishments and ships",
+      "Air Force establishments",
+      "CAPFs",
+      "Coast Guard"
+    ],
+    "technology_and_future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+    "source_ids": [
+      "upsc",
+      "defence"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-air-force-officer",
+      "title": "Air Force officer",
+      "sector_id": "defence",
+      "what_you_do": "Lead assigned flying, technical or ground-duty military functions.",
+      "entry_pathway_ids": [
+        "route-miloff",
+        "route-miltech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-miloff",
+          "eligibility": "Entry-specific Class 12 or graduate qualification; Navy/Air Force technical school routes generally require PCM, with service-specific conditions.",
+          "typical_time": "Selection plus years of academy/service training, varying by entry."
+        },
+        {
+          "pathway_id": "route-miltech",
+          "eligibility": "Specified PCM school route or accepted engineering qualification for the particular service/branch.",
+          "typical_time": "Degree/academy route plus service-specific training."
+        }
+      ],
+      "useful_skills": [
+        "Aptitude",
+        "leadership",
+        "service knowledge"
+      ],
+      "scope_today": "Flying and ground branches have different qualifications and medical requirements; branch allocation is not guaranteed.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Army, Navy and Air Force entry conditions differ. Written qualification is followed by prescribed service selection and medical assessment.",
+        "Service selection, medical standards, age and branch rules apply; an engineering degree alone does not confer a commission."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-naval-officer",
+        "career-military-engineering-officer",
+        "career-military-logistics-officer"
+      ],
+      "tags": [
+        "defence",
+        "Aptitude",
+        "leadership"
+      ],
+      "seo": {
+        "meta_title": "Air Force officer",
+        "meta_description": "Lead assigned flying, technical or ground-duty military functions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-army-officer",
+      "title": "Army officer",
+      "sector_id": "defence",
+      "what_you_do": "Lead personnel and carry out assigned military responsibilities.",
+      "entry_pathway_ids": [
+        "route-miloff"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-miloff",
+          "eligibility": "Entry-specific Class 12 or graduate qualification; Navy/Air Force technical school routes generally require PCM, with service-specific conditions.",
+          "typical_time": "Selection plus years of academy/service training, varying by entry."
+        }
+      ],
+      "useful_skills": [
+        "Leadership",
+        "physical readiness",
+        "decision making"
+      ],
+      "scope_today": "Entry is branch- and route-specific; selection, medical fitness and academy training are mandatory conditions.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Army, Navy and Air Force entry conditions differ. Written qualification is followed by prescribed service selection and medical assessment."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-naval-officer",
+        "career-air-force-officer",
+        "career-coast-guard-officer-and-enrolled-route"
+      ],
+      "tags": [
+        "defence",
+        "Leadership",
+        "physical readiness"
+      ],
+      "seo": {
+        "meta_title": "Army officer",
+        "meta_description": "Lead personnel and carry out assigned military responsibilities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-capf-assistant-commandant",
+      "title": "CAPF assistant commandant",
+      "sector_id": "defence",
+      "what_you_do": "Lead assigned central armed police force units and operations.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Leadership",
+        "law",
+        "physical readiness"
+      ],
+      "scope_today": "Separate from military commissioned entry; competitive selection and prescribed physical/medical assessment apply.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence",
+        "ssc",
+        "mpsc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-army-officer",
+        "career-naval-officer",
+        "career-air-force-officer"
+      ],
+      "tags": [
+        "defence",
+        "Leadership",
+        "law"
+      ],
+      "seo": {
+        "meta_title": "CAPF assistant commandant",
+        "meta_description": "Lead assigned central armed police force units and operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-capf-constable-and-operational-support-route",
+      "title": "CAPF constable and operational support route",
+      "sector_id": "defence",
+      "what_you_do": "Perform assigned force duties under the appointed trade or role.",
+      "entry_pathway_ids": [
+        "route-gov10",
+        "route-gov12"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-gov10",
+          "eligibility": "Class 10 or equivalent plus post-specific trade, physical, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-gov12",
+          "eligibility": "Class 12 or equivalent plus any prescribed subjects, typing, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Discipline",
+        "fitness",
+        "teamwork"
+      ],
+      "scope_today": "Force and post rules differ; technical, driver and general-duty routes are not interchangeable.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence",
+        "ssc",
+        "mpsc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-coast-guard-officer-and-enrolled-route",
+        "career-military-general-duty-enlisted-route",
+        "career-naval-officer"
+      ],
+      "tags": [
+        "defence",
+        "Discipline",
+        "fitness"
+      ],
+      "seo": {
+        "meta_title": "CAPF constable and operational support route",
+        "meta_description": "Perform assigned force duties under the appointed trade or role."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-coast-guard-officer-and-enrolled-route",
+      "title": "Coast Guard officer and enrolled route",
+      "sector_id": "defence",
+      "what_you_do": "Support maritime safety, security and related Coast Guard duties.",
+      "entry_pathway_ids": [
+        "route-miloff",
+        "route-milrank"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-miloff",
+          "eligibility": "Entry-specific Class 12 or graduate qualification; Navy/Air Force technical school routes generally require PCM, with service-specific conditions.",
+          "typical_time": "Selection plus years of academy/service training, varying by entry."
+        },
+        {
+          "pathway_id": "route-milrank",
+          "eligibility": "Class 10/12, technical or other qualifications depending on the service and trade.",
+          "typical_time": "Selection and service training; tenure follows the actual engagement terms."
+        }
+      ],
+      "useful_skills": [
+        "Maritime awareness",
+        "fitness",
+        "technical skills"
+      ],
+      "scope_today": "Use Coast Guard-specific rules; Navy or merchant-shipping qualifications do not automatically establish eligibility.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Army, Navy and Air Force entry conditions differ. Written qualification is followed by prescribed service selection and medical assessment.",
+        "Check the exact entry and engagement terms. Do not imply every entry is permanent or all trainees are retained."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-force-officer",
+        "career-army-officer",
+        "career-military-communications-specialist"
+      ],
+      "tags": [
+        "defence",
+        "Maritime awareness",
+        "fitness"
+      ],
+      "seo": {
+        "meta_title": "Coast Guard officer and enrolled route",
+        "meta_description": "Support maritime safety, security and related Coast Guard duties."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-military-communications-specialist",
+      "title": "Military communications specialist",
+      "sector_id": "defence",
+      "what_you_do": "Operate or support secure service communication systems.",
+      "entry_pathway_ids": [
+        "route-milrank",
+        "route-miltech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-milrank",
+          "eligibility": "Class 10/12, technical or other qualifications depending on the service and trade.",
+          "typical_time": "Selection and service training; tenure follows the actual engagement terms."
+        },
+        {
+          "pathway_id": "route-miltech",
+          "eligibility": "Specified PCM school route or accepted engineering qualification for the particular service/branch.",
+          "typical_time": "Degree/academy route plus service-specific training."
+        }
+      ],
+      "useful_skills": [
+        "Communications",
+        "technical discipline",
+        "security"
+      ],
+      "scope_today": "Officer and enlisted routes differ in qualification and responsibility; verify the actual service trade.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Check the exact entry and engagement terms. Do not imply every entry is permanent or all trainees are retained.",
+        "Service selection, medical standards, age and branch rules apply; an engineering degree alone does not confer a commission."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-military-cyber-and-information-systems-route",
+        "career-air-force-officer",
+        "career-coast-guard-officer-and-enrolled-route"
+      ],
+      "tags": [
+        "defence",
+        "Communications",
+        "technical discipline"
+      ],
+      "seo": {
+        "meta_title": "Military communications specialist",
+        "meta_description": "Operate or support secure service communication systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-military-cyber-and-information-systems-route",
+      "title": "Military cyber and information-systems route",
+      "sector_id": "defence",
+      "what_you_do": "Support authorized military computing and cyber responsibilities.",
+      "entry_pathway_ids": [
+        "route-miltech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-miltech",
+          "eligibility": "Specified PCM school route or accepted engineering qualification for the particular service/branch.",
+          "typical_time": "Degree/academy route plus service-specific training."
+        }
+      ],
+      "useful_skills": [
+        "Networks",
+        "security",
+        "software fundamentals"
+      ],
+      "scope_today": "A specialization within service structures, not a guaranteed independent school-leaver cyber entry.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Service selection, medical standards, age and branch rules apply; an engineering degree alone does not confer a commission."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-military-communications-specialist",
+        "career-air-force-officer",
+        "career-military-engineering-officer"
+      ],
+      "tags": [
+        "defence",
+        "Networks",
+        "security"
+      ],
+      "seo": {
+        "meta_title": "Military cyber and information-systems route",
+        "meta_description": "Support authorized military computing and cyber responsibilities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-military-engineering-officer",
+      "title": "Military engineering officer",
+      "sector_id": "defence",
+      "what_you_do": "Manage military engineering systems or technical units.",
+      "entry_pathway_ids": [
+        "route-miltech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-miltech",
+          "eligibility": "Specified PCM school route or accepted engineering qualification for the particular service/branch.",
+          "typical_time": "Degree/academy route plus service-specific training."
+        }
+      ],
+      "useful_skills": [
+        "Engineering",
+        "leadership",
+        "safety"
+      ],
+      "scope_today": "Specified engineering qualifications and service selection apply; civilian engineering admission is not military appointment.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Service selection, medical standards, age and branch rules apply; an engineering degree alone does not confer a commission."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-force-officer",
+        "career-military-communications-specialist",
+        "career-military-cyber-and-information-systems-route"
+      ],
+      "tags": [
+        "defence",
+        "Engineering",
+        "leadership"
+      ],
+      "seo": {
+        "meta_title": "Military engineering officer",
+        "meta_description": "Manage military engineering systems or technical units."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-military-enlisted-technical-trade",
+      "title": "Military enlisted technical trade",
+      "sector_id": "defence",
+      "what_you_do": "Maintain equipment or perform qualified technical service tasks.",
+      "entry_pathway_ids": [
+        "route-milrank",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-milrank",
+          "eligibility": "Class 10/12, technical or other qualifications depending on the service and trade.",
+          "typical_time": "Selection and service training; tenure follows the actual engagement terms."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Technical aptitude",
+        "discipline",
+        "safety"
+      ],
+      "scope_today": "Accepted trade, age and engagement terms vary; training does not imply guaranteed permanent retention.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check the exact entry and engagement terms. Do not imply every entry is permanent or all trainees are retained.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence",
+        "dgt",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-military-general-duty-enlisted-route",
+        "career-coast-guard-officer-and-enrolled-route",
+        "career-military-communications-specialist"
+      ],
+      "tags": [
+        "defence",
+        "Technical aptitude",
+        "discipline"
+      ],
+      "seo": {
+        "meta_title": "Military enlisted technical trade",
+        "meta_description": "Maintain equipment or perform qualified technical service tasks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-military-general-duty-enlisted-route",
+      "title": "Military general-duty enlisted route",
+      "sector_id": "defence",
+      "what_you_do": "Perform assigned operational and support service duties.",
+      "entry_pathway_ids": [
+        "route-milrank"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-milrank",
+          "eligibility": "Class 10/12, technical or other qualifications depending on the service and trade.",
+          "typical_time": "Selection and service training; tenure follows the actual engagement terms."
+        }
+      ],
+      "useful_skills": [
+        "Fitness",
+        "teamwork",
+        "discipline"
+      ],
+      "scope_today": "Read the exact engagement terms, service period and further-selection conditions before committing.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check the exact entry and engagement terms. Do not imply every entry is permanent or all trainees are retained."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-military-enlisted-technical-trade",
+        "career-coast-guard-officer-and-enrolled-route",
+        "career-military-communications-specialist"
+      ],
+      "tags": [
+        "defence",
+        "Fitness",
+        "teamwork"
+      ],
+      "seo": {
+        "meta_title": "Military general-duty enlisted route",
+        "meta_description": "Perform assigned operational and support service duties."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-military-logistics-officer",
+      "title": "Military logistics officer",
+      "sector_id": "defence",
+      "what_you_do": "Coordinate service supplies, movement and operational resources.",
+      "entry_pathway_ids": [
+        "route-miloff"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-miloff",
+          "eligibility": "Entry-specific Class 12 or graduate qualification; Navy/Air Force technical school routes generally require PCM, with service-specific conditions.",
+          "typical_time": "Selection plus years of academy/service training, varying by entry."
+        }
+      ],
+      "useful_skills": [
+        "Logistics",
+        "planning",
+        "leadership"
+      ],
+      "scope_today": "Branch-specific education and entry rules apply; logistics is not simply office administration.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Army, Navy and Air Force entry conditions differ. Written qualification is followed by prescribed service selection and medical assessment."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-force-officer",
+        "career-army-officer",
+        "career-coast-guard-officer-and-enrolled-route"
+      ],
+      "tags": [
+        "defence",
+        "Logistics",
+        "planning"
+      ],
+      "seo": {
+        "meta_title": "Military logistics officer",
+        "meta_description": "Coordinate service supplies, movement and operational resources."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-naval-officer",
+      "title": "Naval officer",
+      "sector_id": "defence",
+      "what_you_do": "Lead assigned maritime military operations or support functions.",
+      "entry_pathway_ids": [
+        "route-miloff",
+        "route-miltech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-miloff",
+          "eligibility": "Entry-specific Class 12 or graduate qualification; Navy/Air Force technical school routes generally require PCM, with service-specific conditions.",
+          "typical_time": "Selection plus years of academy/service training, varying by entry."
+        },
+        {
+          "pathway_id": "route-miltech",
+          "eligibility": "Specified PCM school route or accepted engineering qualification for the particular service/branch.",
+          "typical_time": "Degree/academy route plus service-specific training."
+        }
+      ],
+      "useful_skills": [
+        "Leadership",
+        "technical understanding",
+        "teamwork"
+      ],
+      "scope_today": "Education differs by branch; service at sea and medical conditions can affect personal fit.",
+      "scope_context_id": "defence",
+      "future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Army, Navy and Air Force entry conditions differ. Written qualification is followed by prescribed service selection and medical assessment.",
+        "Service selection, medical standards, age and branch rules apply; an engineering degree alone does not confer a commission."
+      ],
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-air-force-officer",
+        "career-army-officer",
+        "career-coast-guard-officer-and-enrolled-route"
+      ],
+      "tags": [
+        "defence",
+        "Leadership",
+        "technical understanding"
+      ],
+      "seo": {
+        "meta_title": "Naval officer",
+        "meta_description": "Lead assigned maritime military operations or support functions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

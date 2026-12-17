@@ -1,0 +1,543 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "performing_arts",
+    "title": "Performance, music and independent visual arts",
+    "scope_context": "Performance and fine-art careers depend on craft, sustained practice, auditions, portfolios and access to paying work. Qualification alone does not guarantee commercial success.",
+    "typical_workplaces": [
+      "Theatres",
+      "Music and performance productions",
+      "Cultural organizations",
+      "Studios",
+      "Independent practice"
+    ],
+    "technology_and_future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+    "source_ids": [
+      "ncs",
+      "ugc"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-actor",
+      "title": "Actor",
+      "sector_id": "performing_arts",
+      "what_you_do": "Interpret roles and perform for stage, screen or other productions.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Acting",
+        "voice",
+        "collaboration"
+      ],
+      "scope_today": "Auditions and paid opportunities are uncertain; protect contract rights and maintain alternative income plans.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-instrumental-musician",
+        "career-choreographer",
+        "career-independent-visual-artist"
+      ],
+      "tags": [
+        "performing_arts",
+        "Acting",
+        "voice"
+      ],
+      "seo": {
+        "meta_title": "Actor",
+        "meta_description": "Interpret roles and perform for stage, screen or other productions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-choreographer",
+      "title": "Choreographer",
+      "sector_id": "performing_arts",
+      "what_you_do": "Design movement and coordinate dancers for performances or productions.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Choreography",
+        "teaching",
+        "production communication"
+      ],
+      "scope_today": "Usually builds on strong dance and production experience; not an automatic outcome of a short course.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-actor",
+        "career-independent-visual-artist",
+        "career-instrumental-musician"
+      ],
+      "tags": [
+        "performing_arts",
+        "Choreography",
+        "teaching"
+      ],
+      "seo": {
+        "meta_title": "Choreographer",
+        "meta_description": "Design movement and coordinate dancers for performances or productions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-independent-visual-artist",
+      "title": "Independent visual artist",
+      "sector_id": "performing_arts",
+      "what_you_do": "Create and exhibit original visual artwork.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Artistic technique",
+        "portfolio",
+        "rights literacy"
+      ],
+      "scope_today": "Sales and commissions are uncertain; develop a sustainable practice rather than assuming gallery representation.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-sculptor",
+        "career-music-composer",
+        "career-actor"
+      ],
+      "tags": [
+        "performing_arts",
+        "Artistic technique",
+        "portfolio"
+      ],
+      "seo": {
+        "meta_title": "Independent visual artist",
+        "meta_description": "Create and exhibit original visual artwork."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-instrumental-musician",
+      "title": "Instrumental musician",
+      "sector_id": "performing_arts",
+      "what_you_do": "Perform and record music using a developed instrumental specialization.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Technique",
+        "musicianship",
+        "collaboration"
+      ],
+      "scope_today": "Years of practice are usually required; live, teaching and recording work can be combined.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-actor",
+        "career-singer",
+        "career-choreographer"
+      ],
+      "tags": [
+        "performing_arts",
+        "Technique",
+        "musicianship"
+      ],
+      "seo": {
+        "meta_title": "Instrumental musician",
+        "meta_description": "Perform and record music using a developed instrumental specialization."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-music-composer",
+      "title": "Music composer",
+      "sector_id": "performing_arts",
+      "what_you_do": "Create original musical material for productions or independent release.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Composition",
+        "arrangement",
+        "rights literacy"
+      ],
+      "scope_today": "Project fees and royalties differ; clear ownership and contracts are important.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-independent-visual-artist",
+        "career-actor",
+        "career-choreographer"
+      ],
+      "tags": [
+        "performing_arts",
+        "Composition",
+        "arrangement"
+      ],
+      "seo": {
+        "meta_title": "Music composer",
+        "meta_description": "Create original musical material for productions or independent release."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-professional-dancer",
+      "title": "Professional dancer",
+      "sector_id": "performing_arts",
+      "what_you_do": "Perform choreographed or original movement work.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-sport"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        }
+      ],
+      "useful_skills": [
+        "Dance technique",
+        "conditioning",
+        "performance"
+      ],
+      "scope_today": "Audition-based and physically demanding; career longevity and alternative work need planning.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr",
+        "sai"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-singer",
+        "career-actor",
+        "career-choreographer"
+      ],
+      "tags": [
+        "performing_arts",
+        "Dance technique",
+        "conditioning"
+      ],
+      "seo": {
+        "meta_title": "Professional dancer",
+        "meta_description": "Perform choreographed or original movement work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sculptor",
+      "title": "Sculptor",
+      "sector_id": "performing_arts",
+      "what_you_do": "Create three-dimensional artworks or commissioned sculptural work.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Form",
+        "materials",
+        "tool safety"
+      ],
+      "scope_today": "Specialist material practice and commissions shape income; safe fabrication and client contracts matter.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-independent-visual-artist",
+        "career-actor",
+        "career-choreographer"
+      ],
+      "tags": [
+        "performing_arts",
+        "Form",
+        "materials"
+      ],
+      "seo": {
+        "meta_title": "Sculptor",
+        "meta_description": "Create three-dimensional artworks or commissioned sculptural work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-singer",
+      "title": "Singer",
+      "sector_id": "performing_arts",
+      "what_you_do": "Develop and deliver vocal performances or recordings.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Vocal technique",
+        "musicianship",
+        "performance"
+      ],
+      "scope_today": "A training and portfolio route with irregular work; safe vocal practice and rights awareness matter.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-instrumental-musician",
+        "career-professional-dancer",
+        "career-actor"
+      ],
+      "tags": [
+        "performing_arts",
+        "Vocal technique",
+        "musicianship"
+      ],
+      "seo": {
+        "meta_title": "Singer",
+        "meta_description": "Develop and deliver vocal performances or recordings."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-theatre-stage-manager",
+      "title": "Theatre stage manager",
+      "sector_id": "performing_arts",
+      "what_you_do": "Coordinate rehearsals, cues and practical stage-performance delivery.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Scheduling",
+        "technical coordination",
+        "communication"
+      ],
+      "scope_today": "Live production requires calm execution; work is often project-based and irregular.",
+      "scope_context_id": "performing_arts",
+      "future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-actor",
+        "career-choreographer",
+        "career-independent-visual-artist"
+      ],
+      "tags": [
+        "performing_arts",
+        "Scheduling",
+        "technical coordination"
+      ],
+      "seo": {
+        "meta_title": "Theatre stage manager",
+        "meta_description": "Coordinate rehearsals, cues and practical stage-performance delivery."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

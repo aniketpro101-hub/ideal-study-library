@@ -1,0 +1,1199 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "environment_energy",
+    "title": "Environment, clean energy and sustainability",
+    "scope_context": "Environmental and energy careers include engineering, science, operations and reporting. Projects and policy activity do not translate automatically into entry-level vacancies.",
+    "typical_workplaces": [
+      "Energy developers",
+      "Manufacturers",
+      "Utilities",
+      "Environmental consultancies",
+      "Waste and water operators",
+      "Research teams"
+    ],
+    "technology_and_future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+    "source_ids": [
+      "mnre",
+      "nqr",
+      "survey",
+      "wef"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-battery-systems-engineer",
+      "title": "Battery systems engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Design, integrate or validate energy-storage systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Electrochemistry",
+        "controls",
+        "thermal safety"
+      ],
+      "scope_today": "Electrical, mechanical and chemical knowledge can combine; safe validation is a major professional responsibility.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst",
+        "career-climate-risk-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Electrochemistry",
+        "controls"
+      ],
+      "seo": {
+        "meta_title": "Battery systems engineer",
+        "meta_description": "Design, integrate or validate energy-storage systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-battery-testing-technician",
+      "title": "Battery testing technician",
+      "sector_id": "environment_energy",
+      "what_you_do": "Perform controlled battery measurements and test procedures.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Electrical testing",
+        "safety",
+        "data records"
+      ],
+      "scope_today": "Hazard controls and employer authorization are essential; consumer repair training is not equivalent laboratory competence.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-e-waste-recycling-technician",
+        "career-wind-energy-technician",
+        "career-geospatial-survey-professional"
+      ],
+      "tags": [
+        "environment_energy",
+        "Electrical testing",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Battery testing technician",
+        "meta_description": "Perform controlled battery measurements and test procedures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-carbon-accounting-analyst",
+      "title": "Carbon accounting analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Estimate emissions using defensible activity data and methods.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Emissions methods",
+        "data analysis",
+        "documentation"
+      ],
+      "scope_today": "Specialist knowledge is needed; calculations and third-party assurance are different functions.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-climate-risk-analyst",
+        "career-circular-economy-analyst",
+        "career-energy-auditor-progression-route"
+      ],
+      "tags": [
+        "environment_energy",
+        "Emissions methods",
+        "data analysis"
+      ],
+      "seo": {
+        "meta_title": "Carbon accounting analyst",
+        "meta_description": "Estimate emissions using defensible activity data and methods."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-circular-economy-analyst",
+      "title": "Circular-economy analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Evaluate resource use, reuse and product-material flows.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Material flows",
+        "life-cycle thinking",
+        "analysis"
+      ],
+      "scope_today": "A cross-disciplinary specialization; viable projects require technical and commercial evidence.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-energy-auditor-progression-route",
+        "career-sustainability-reporting-analyst",
+        "career-carbon-accounting-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Material flows",
+        "life-cycle thinking"
+      ],
+      "seo": {
+        "meta_title": "Circular-economy analyst",
+        "meta_description": "Evaluate resource use, reuse and product-material flows."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-climate-risk-analyst",
+      "title": "Climate-risk analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Assess potential climate-related physical or transition risks.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-commerce",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Risk analysis",
+        "climate data",
+        "modelling"
+      ],
+      "scope_today": "Often needs advanced quantitative/domain preparation; scenario outputs are not certain forecasts.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst",
+        "career-energy-auditor-progression-route"
+      ],
+      "tags": [
+        "environment_energy",
+        "Risk analysis",
+        "climate data"
+      ],
+      "seo": {
+        "meta_title": "Climate-risk analyst",
+        "meta_description": "Assess potential climate-related physical or transition risks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-e-waste-recycling-technician",
+      "title": "E-waste recycling technician",
+      "sector_id": "environment_energy",
+      "what_you_do": "Support safe collection, sorting and authorized electronics recovery.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Material identification",
+        "safety",
+        "process discipline"
+      ],
+      "scope_today": "Hazardous handling and environmental permissions matter; informal dismantling is not a safe substitute.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-battery-testing-technician",
+        "career-wind-energy-technician",
+        "career-geospatial-survey-professional"
+      ],
+      "tags": [
+        "environment_energy",
+        "Material identification",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "E-waste recycling technician",
+        "meta_description": "Support safe collection, sorting and authorized electronics recovery."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ecologist-and-conservation-scientist",
+      "title": "Ecologist and conservation scientist",
+      "sector_id": "environment_energy",
+      "what_you_do": "Study ecosystems and inform conservation decisions.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Ecology",
+        "field methods",
+        "data analysis"
+      ],
+      "scope_today": "Field and research opportunities can be project-based; advanced training is often useful.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst",
+        "career-climate-risk-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Ecology",
+        "field methods"
+      ],
+      "seo": {
+        "meta_title": "Ecologist and conservation scientist",
+        "meta_description": "Study ecosystems and inform conservation decisions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-energy-auditor-progression-route",
+      "title": "Energy auditor progression route",
+      "sector_id": "environment_energy",
+      "what_you_do": "Assess energy use and recommend justified efficiency improvements.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Energy measurement",
+        "analysis",
+        "reporting"
+      ],
+      "scope_today": "Recognized auditor roles can have specified qualification, experience and certification conditions.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-circular-economy-analyst",
+        "career-carbon-accounting-analyst",
+        "career-climate-risk-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Energy measurement",
+        "analysis"
+      ],
+      "seo": {
+        "meta_title": "Energy auditor progression route",
+        "meta_description": "Assess energy use and recommend justified efficiency improvements."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-environmental-engineer",
+      "title": "Environmental engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Develop engineering solutions for pollution and environmental systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Treatment processes",
+        "design",
+        "compliance"
+      ],
+      "scope_today": "Professional responsibility requires engineering depth; environmental activism is not equivalent qualification.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-battery-systems-engineer",
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Treatment processes",
+        "design"
+      ],
+      "seo": {
+        "meta_title": "Environmental engineer",
+        "meta_description": "Develop engineering solutions for pollution and environmental systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-environmental-scientist",
+      "title": "Environmental scientist",
+      "sector_id": "environment_energy",
+      "what_you_do": "Investigate environmental conditions using scientific evidence.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Sampling",
+        "analysis",
+        "reporting"
+      ],
+      "scope_today": "Research and consultancy appointments need relevant specialization; authority to certify reports is separate.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-energy-auditor-progression-route",
+        "career-circular-economy-analyst",
+        "career-sustainability-reporting-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Sampling",
+        "analysis"
+      ],
+      "seo": {
+        "meta_title": "Environmental scientist",
+        "meta_description": "Investigate environmental conditions using scientific evidence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ev-charging-infrastructure-engineer",
+      "title": "EV charging-infrastructure engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Plan and support electric-vehicle charging installations.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Electrical systems",
+        "standards",
+        "site planning"
+      ],
+      "scope_today": "Work depends on actual deployment and electrical competence, not a generic EV awareness certificate.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-battery-systems-engineer",
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Electrical systems",
+        "standards"
+      ],
+      "seo": {
+        "meta_title": "EV charging-infrastructure engineer",
+        "meta_description": "Plan and support electric-vehicle charging installations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-geospatial-survey-professional",
+      "title": "Geospatial survey professional",
+      "sector_id": "environment_energy",
+      "what_you_do": "Plan or support precise location and terrain measurement.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Surveying",
+        "GIS",
+        "quality control"
+      ],
+      "scope_today": "Professional/signing requirements differ by task; drone operation and licensed survey authority are separate.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-gis-and-remote-sensing-analyst",
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Surveying",
+        "GIS"
+      ],
+      "seo": {
+        "meta_title": "Geospatial survey professional",
+        "meta_description": "Plan or support precise location and terrain measurement."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-gis-and-remote-sensing-analyst",
+      "title": "GIS and remote-sensing analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Analyse spatial and satellite information for defined problems.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-agri"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        }
+      ],
+      "useful_skills": [
+        "GIS",
+        "remote sensing",
+        "spatial analysis"
+      ],
+      "scope_today": "Applicable across environment and infrastructure; a short mapping course needs domain and analytical practice.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc",
+        "icar"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-geospatial-survey-professional",
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "GIS",
+        "remote sensing"
+      ],
+      "seo": {
+        "meta_title": "GIS and remote-sensing analyst",
+        "meta_description": "Analyse spatial and satellite information for defined problems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-green-hydrogen-process-professional",
+      "title": "Green-hydrogen process professional",
+      "sector_id": "environment_energy",
+      "what_you_do": "Support hydrogen production, handling or process development.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Process engineering",
+        "safety",
+        "energy systems"
+      ],
+      "scope_today": "Specialized and location-dependent; policy interest is not proof of large beginner hiring demand.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst",
+        "career-climate-risk-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Process engineering",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Green-hydrogen process professional",
+        "meta_description": "Support hydrogen production, handling or process development."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-renewable-energy-engineer",
+      "title": "Renewable-energy engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Design or support renewable generation and related systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Power systems",
+        "energy assessment",
+        "engineering design"
+      ],
+      "scope_today": "Requires relevant engineering competence; the broad renewable label is not a standalone professional qualification.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-battery-systems-engineer",
+        "career-carbon-accounting-analyst",
+        "career-circular-economy-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Power systems",
+        "energy assessment"
+      ],
+      "seo": {
+        "meta_title": "Renewable-energy engineer",
+        "meta_description": "Design or support renewable generation and related systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-solar-project-engineer",
+      "title": "Solar project engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Support design, execution and commissioning of solar projects.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Electrical design",
+        "project execution",
+        "safety"
+      ],
+      "scope_today": "Different from installation technician work; project quality and electrical responsibilities require appropriate competence.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-green-hydrogen-process-professional",
+        "career-battery-systems-engineer",
+        "career-carbon-accounting-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Electrical design",
+        "project execution"
+      ],
+      "seo": {
+        "meta_title": "Solar project engineer",
+        "meta_description": "Support design, execution and commissioning of solar projects."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sustainability-reporting-analyst",
+      "title": "Sustainability reporting analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Organize and analyse organizational sustainability disclosures.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Data quality",
+        "reporting frameworks",
+        "analysis"
+      ],
+      "scope_today": "Reporting skills need reliable underlying evidence; avoid unsupported environmental claims.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-circular-economy-analyst",
+        "career-carbon-accounting-analyst",
+        "career-climate-risk-analyst"
+      ],
+      "tags": [
+        "environment_energy",
+        "Data quality",
+        "reporting frameworks"
+      ],
+      "seo": {
+        "meta_title": "Sustainability reporting analyst",
+        "meta_description": "Organize and analyse organizational sustainability disclosures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-wildlife-biologist",
+      "title": "Wildlife biologist",
+      "sector_id": "environment_energy",
+      "what_you_do": "Study wild species and their habitats.",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Field sampling",
+        "ecology",
+        "analysis"
+      ],
+      "scope_today": "Separate from zoo veterinary work or forest-service appointment; field permissions and safety matter.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-circular-economy-analyst",
+        "career-energy-auditor-progression-route",
+        "career-environmental-scientist"
+      ],
+      "tags": [
+        "environment_energy",
+        "Field sampling",
+        "ecology"
+      ],
+      "seo": {
+        "meta_title": "Wildlife biologist",
+        "meta_description": "Study wild species and their habitats."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-wind-energy-technician",
+      "title": "Wind-energy technician",
+      "sector_id": "environment_energy",
+      "what_you_do": "Maintain wind-turbine equipment and related systems.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Electromechanical maintenance",
+        "work-at-height safety",
+        "diagnostics"
+      ],
+      "scope_today": "Remote sites, physical conditions and specialist safety training can affect suitability.",
+      "scope_context_id": "environment_energy",
+      "future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-battery-testing-technician",
+        "career-e-waste-recycling-technician",
+        "career-geospatial-survey-professional"
+      ],
+      "tags": [
+        "environment_energy",
+        "Electromechanical maintenance",
+        "work-at-height safety"
+      ],
+      "seo": {
+        "meta_title": "Wind-energy technician",
+        "meta_description": "Maintain wind-turbine equipment and related systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

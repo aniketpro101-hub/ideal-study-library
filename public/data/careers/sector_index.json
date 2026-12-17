@@ -1,0 +1,484 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "entries": [
+    {
+      "id": "technology",
+      "title": "Software, data, AI and cybersecurity",
+      "scope_context": "Digital work spans product companies, service firms and non-technology employers. Demonstrable problem-solving matters; entry-level competition and automation affect routine work.",
+      "typical_workplaces": [
+        "Software companies",
+        "IT services",
+        "Banks and insurers",
+        "Manufacturing and healthcare technology",
+        "Independent contracting"
+      ],
+      "technology_and_future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 38,
+      "file": "careers_technology.json"
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering, manufacturing and the built environment",
+      "scope_context": "Engineering work ranges from design and production to maintenance and field execution. Branch choice matters less than competence and the actual job requirements.",
+      "typical_workplaces": [
+        "Factories",
+        "Engineering consultancies",
+        "Infrastructure projects",
+        "Product development teams",
+        "Testing laboratories"
+      ],
+      "technology_and_future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 39,
+      "file": "careers_engineering.json"
+    },
+    {
+      "id": "healthcare",
+      "title": "Medicine, nursing, allied health and patient care",
+      "scope_context": "Healthcare roles differ sharply in professional rights, education and supervision. Population need is not proof of funded vacancies or permission to practise.",
+      "typical_workplaces": [
+        "Hospitals",
+        "Clinics",
+        "Diagnostic laboratories",
+        "Rehabilitation services",
+        "Community care",
+        "Healthcare companies"
+      ],
+      "technology_and_future_direction": "Digital records, telehealth, diagnostic technology and an ageing population change service delivery. Safe clinical practice and recognized qualifications remain essential.",
+      "source_ids": [
+        "nmc",
+        "inc",
+        "pci",
+        "ncahp",
+        "rci",
+        "survey"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 48,
+      "file": "careers_healthcare.json"
+    },
+    {
+      "id": "science",
+      "title": "Pure science, life science and research",
+      "scope_context": "Science careers include laboratory, analytical, computational and field work. Research appointments generally require specialization and often postgraduate or doctoral training.",
+      "typical_workplaces": [
+        "Research laboratories",
+        "Industrial R&D",
+        "Testing facilities",
+        "Universities",
+        "Biotechnology companies"
+      ],
+      "technology_and_future_direction": "Computation and instrumentation increasingly complement experiments. Reproducibility, quantitative methods and laboratory quality remain essential.",
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 29,
+      "file": "careers_science.json"
+    },
+    {
+      "id": "finance",
+      "title": "Accounting, finance, banking and insurance",
+      "scope_context": "Financial work spans records, analysis, risk, regulation and customer advice. Protected activities require the applicable professional status or authorization.",
+      "typical_workplaces": [
+        "Accounting firms",
+        "Corporate finance teams",
+        "Banks",
+        "Insurers",
+        "Investment firms",
+        "Independent professional practice"
+      ],
+      "technology_and_future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 27,
+      "file": "careers_finance.json"
+    },
+    {
+      "id": "business",
+      "title": "Business, management, sales and commerce",
+      "scope_context": "Business roles exist across sectors and often grow through demonstrated responsibility rather than a degree title. Senior management is progression, not an automatic graduate outcome.",
+      "typical_workplaces": [
+        "Private companies",
+        "Public enterprises",
+        "Professional services",
+        "Retail businesses",
+        "Start-ups"
+      ],
+      "technology_and_future_direction": "Data literacy and automation change coordination work. Negotiation, customer understanding and accountable execution remain useful.",
+      "source_ids": [
+        "ncs",
+        "ugc",
+        "survey"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 22,
+      "file": "careers_business.json"
+    },
+    {
+      "id": "law_policy",
+      "title": "Law, public policy and governance",
+      "scope_context": "Legal practice, compliance, research and policy work are different activities. A law degree does not automatically provide every professional or statutory role.",
+      "typical_workplaces": [
+        "Legal practices",
+        "Corporate legal teams",
+        "Courts and tribunals",
+        "Policy organizations",
+        "Civil-society organizations"
+      ],
+      "technology_and_future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 15,
+      "file": "careers_law_policy.json"
+    },
+    {
+      "id": "government",
+      "title": "Civil services and other public-sector career routes",
+      "scope_context": "Public appointments depend on competitive selection or specified recruitment. Public need, an eligibility certificate or preparation effort does not guarantee a vacancy or appointment.",
+      "typical_workplaces": [
+        "Central departments",
+        "Maharashtra departments",
+        "Local government",
+        "Railways",
+        "Public enterprises",
+        "Regulatory bodies"
+      ],
+      "technology_and_future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 30,
+      "file": "careers_government.json"
+    },
+    {
+      "id": "defence",
+      "title": "Defence, military service and operational careers",
+      "scope_context": "Military entry depends on service-specific selection, physical and medical suitability, training and engagement terms. Armed forces, CAPFs and merchant shipping are different career systems.",
+      "typical_workplaces": [
+        "Army units",
+        "Naval establishments and ships",
+        "Air Force establishments",
+        "CAPFs",
+        "Coast Guard"
+      ],
+      "technology_and_future_direction": "Sensors, cyber systems, unmanned platforms and technical maintenance change military tasks. Discipline, fitness and service obligations remain fundamental.",
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 12,
+      "file": "careers_defence.json"
+    },
+    {
+      "id": "skilled_trades",
+      "title": "Skilled trades, repair, construction and practical services",
+      "scope_context": "Trade competence can support employment, apprenticeship and lawful self-employment. Exact training eligibility, safety authorization and local business conditions matter.",
+      "typical_workplaces": [
+        "Workshops",
+        "Factories",
+        "Construction sites",
+        "Service companies",
+        "Household services",
+        "Small enterprises"
+      ],
+      "technology_and_future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 46,
+      "file": "careers_skilled_trades.json"
+    },
+    {
+      "id": "design",
+      "title": "Design, animation, games and creative technology",
+      "scope_context": "Design work combines a portfolio with an ability to solve practical communication or product problems. Employment and freelance conditions differ materially.",
+      "typical_workplaces": [
+        "Design studios",
+        "Product companies",
+        "Animation and game studios",
+        "Agencies",
+        "Independent practice"
+      ],
+      "technology_and_future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 25,
+      "file": "careers_design.json"
+    },
+    {
+      "id": "media",
+      "title": "Media, communication, film and content",
+      "scope_context": "Media work spans editorial, production and commercial communication. A public platform is a distribution channel, not a guaranteed career or income stream.",
+      "typical_workplaces": [
+        "Newsrooms",
+        "Production companies",
+        "Agencies",
+        "Publishers",
+        "Corporate communication teams",
+        "Independent creators"
+      ],
+      "technology_and_future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "source_ids": [
+        "ncs",
+        "nqr"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 24,
+      "file": "careers_media.json"
+    },
+    {
+      "id": "hospitality",
+      "title": "Hospitality, tourism, food and events",
+      "scope_context": "Hospitality combines service, operational discipline and practical experience. Work can involve shifts, seasonal demand and physical customer-facing tasks.",
+      "typical_workplaces": [
+        "Hotels",
+        "Restaurants",
+        "Catering companies",
+        "Travel services",
+        "Event companies",
+        "Tourism businesses"
+      ],
+      "technology_and_future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 15,
+      "file": "careers_hospitality.json"
+    },
+    {
+      "id": "aviation_maritime",
+      "title": "Civil aviation, merchant shipping and maritime services",
+      "scope_context": "These industries contain both licensed operational professions and unlicensed support roles. Training approval, medical fitness and employer conditions are critical.",
+      "typical_workplaces": [
+        "Airlines",
+        "Airports",
+        "Maintenance organizations",
+        "Shipping companies",
+        "Ports",
+        "Maritime services"
+      ],
+      "technology_and_future_direction": "Automation changes tasks but not accountability. Operational discipline and role-specific certification remain central to safe work.",
+      "source_ids": [
+        "dgca",
+        "shipping"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 16,
+      "file": "careers_aviation_maritime.json"
+    },
+    {
+      "id": "agriculture",
+      "title": "Agriculture, food, animals and rural enterprise",
+      "scope_context": "Agricultural careers include scientific, technical, field-service and enterprise work. Weather, local markets, capital and land access influence livelihoods.",
+      "typical_workplaces": [
+        "Farms",
+        "Food processors",
+        "Agricultural service companies",
+        "Research organizations",
+        "Animal-health services",
+        "Rural enterprises"
+      ],
+      "technology_and_future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 24,
+      "file": "careers_agriculture.json"
+    },
+    {
+      "id": "education",
+      "title": "Teaching, training, libraries and learning technology",
+      "scope_context": "Education roles depend on subject knowledge, recognized professional preparation where required and effective learning practice. Eligibility tests do not themselves appoint teachers.",
+      "typical_workplaces": [
+        "Schools",
+        "Higher education",
+        "Training organizations",
+        "Libraries",
+        "Learning-product companies",
+        "Independent tutoring"
+      ],
+      "technology_and_future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 17,
+      "file": "careers_education.json"
+    },
+    {
+      "id": "social_services",
+      "title": "Social work, community services and human development",
+      "scope_context": "Social-service work includes field support, programme implementation and research. Safeguarding and role boundaries matter; community work is not a substitute for clinical qualification.",
+      "typical_workplaces": [
+        "Non-profit organizations",
+        "Community programmes",
+        "Development agencies",
+        "Public-service contractors",
+        "Research teams"
+      ],
+      "technology_and_future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 11,
+      "file": "careers_social_services.json"
+    },
+    {
+      "id": "sports_wellness",
+      "title": "Sports, physical education and non-clinical wellness",
+      "scope_context": "Athletic performance, coaching, sport operations and fitness are different routes. Professional success depends on competence, selection and sustainable work opportunities.",
+      "typical_workplaces": [
+        "Sports clubs",
+        "Schools",
+        "Fitness facilities",
+        "Sports organizations",
+        "Independent practice"
+      ],
+      "technology_and_future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "source_ids": [
+        "sai",
+        "ugc"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 12,
+      "file": "careers_sports_wellness.json"
+    },
+    {
+      "id": "environment_energy",
+      "title": "Environment, clean energy and sustainability",
+      "scope_context": "Environmental and energy careers include engineering, science, operations and reporting. Projects and policy activity do not translate automatically into entry-level vacancies.",
+      "typical_workplaces": [
+        "Energy developers",
+        "Manufacturers",
+        "Utilities",
+        "Environmental consultancies",
+        "Waste and water operators",
+        "Research teams"
+      ],
+      "technology_and_future_direction": "Electrification, renewable generation, storage and resource efficiency create new combinations of established disciplines. Verify actual local employers and projects.",
+      "source_ids": [
+        "mnre",
+        "nqr",
+        "survey",
+        "wef"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 19,
+      "file": "careers_environment_energy.json"
+    },
+    {
+      "id": "logistics",
+      "title": "Logistics, warehousing and supply-chain operations",
+      "scope_context": "Supply-chain careers connect purchasing, inventory, transport and delivery. Operational work and strategic planning require different levels of responsibility.",
+      "typical_workplaces": [
+        "Warehouses",
+        "Manufacturers",
+        "Retailers",
+        "Transport operators",
+        "Freight forwarders",
+        "Ports"
+      ],
+      "technology_and_future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 12,
+      "file": "careers_logistics.json"
+    },
+    {
+      "id": "languages_culture",
+      "title": "Languages, culture, publishing and heritage",
+      "scope_context": "Language and cultural work combines high proficiency with subject expertise, portfolio evidence or advanced academic preparation. General fluency does not qualify every professional role.",
+      "typical_workplaces": [
+        "Publishers",
+        "Localization companies",
+        "Museums",
+        "Archives",
+        "Cultural organizations",
+        "Independent practice"
+      ],
+      "technology_and_future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "source_ids": [
+        "ugc",
+        "ncs"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 10,
+      "file": "careers_languages_culture.json"
+    },
+    {
+      "id": "performing_arts",
+      "title": "Performance, music and independent visual arts",
+      "scope_context": "Performance and fine-art careers depend on craft, sustained practice, auditions, portfolios and access to paying work. Qualification alone does not guarantee commercial success.",
+      "typical_workplaces": [
+        "Theatres",
+        "Music and performance productions",
+        "Cultural organizations",
+        "Studios",
+        "Independent practice"
+      ],
+      "technology_and_future_direction": "Digital distribution expands access but intensifies competition. Authentic performance, collaboration, rights awareness and audience development remain important.",
+      "source_ids": [
+        "ncs",
+        "ugc"
+      ],
+      "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand.",
+      "career_count": 9,
+      "file": "careers_performing_arts.json"
+    }
+  ]
+}

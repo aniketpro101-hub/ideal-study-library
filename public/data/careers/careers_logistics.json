@@ -1,0 +1,809 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "logistics",
+    "title": "Logistics, warehousing and supply-chain operations",
+    "scope_context": "Supply-chain careers connect purchasing, inventory, transport and delivery. Operational work and strategic planning require different levels of responsibility.",
+    "typical_workplaces": [
+      "Warehouses",
+      "Manufacturers",
+      "Retailers",
+      "Transport operators",
+      "Freight forwarders",
+      "Ports"
+    ],
+    "technology_and_future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+    "source_ids": [
+      "nqr",
+      "ncs",
+      "survey"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-cold-chain-operations-specialist",
+      "title": "Cold-chain operations specialist",
+      "sector_id": "logistics",
+      "what_you_do": "Maintain appropriate conditions for temperature-sensitive goods.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-science",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Temperature control",
+        "quality",
+        "logistics"
+      ],
+      "scope_today": "Food and pharmaceutical chains have different compliance needs; equipment and records must be reliable.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-demand-planner",
+        "career-logistics-optimization-analyst",
+        "career-packaging-operations-technologist"
+      ],
+      "tags": [
+        "logistics",
+        "Temperature control",
+        "quality"
+      ],
+      "seo": {
+        "meta_title": "Cold-chain operations specialist",
+        "meta_description": "Maintain appropriate conditions for temperature-sensitive goods."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-customs-broker-licensing-route",
+      "title": "Customs broker licensing route",
+      "sector_id": "logistics",
+      "what_you_do": "Handle permitted customs clearance work under the licensing framework.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-law",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Customs rules",
+        "documentation",
+        "compliance"
+      ],
+      "scope_today": "Verify licensing, examination and experience conditions; an export-import diploma is not a broker licence.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc",
+        "bci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-demand-planner",
+        "career-freight-forwarding-professional",
+        "career-supply-chain-analyst"
+      ],
+      "tags": [
+        "logistics",
+        "Customs rules",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Customs broker licensing route",
+        "meta_description": "Handle permitted customs clearance work under the licensing framework."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-demand-planner",
+      "title": "Demand planner",
+      "sector_id": "logistics",
+      "what_you_do": "Estimate product demand and coordinate planning assumptions.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Forecasting",
+        "statistics",
+        "commercial understanding"
+      ],
+      "scope_today": "Typically benefits from operational experience; forecasts should express uncertainty rather than promise accuracy.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cold-chain-operations-specialist",
+        "career-customs-broker-licensing-route",
+        "career-freight-forwarding-professional"
+      ],
+      "tags": [
+        "logistics",
+        "Forecasting",
+        "statistics"
+      ],
+      "seo": {
+        "meta_title": "Demand planner",
+        "meta_description": "Estimate product demand and coordinate planning assumptions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fleet-coordinator",
+      "title": "Fleet coordinator",
+      "sector_id": "logistics",
+      "what_you_do": "Plan vehicle schedules and support safe transport operations.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Scheduling",
+        "records",
+        "coordination"
+      ],
+      "scope_today": "Operational shifts and incident handling can be part of the job; driving authorization is separate.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-warehouse-operations-professional",
+        "career-inventory-controller",
+        "career-last-mile-delivery-operations-professional"
+      ],
+      "tags": [
+        "logistics",
+        "Scheduling",
+        "records"
+      ],
+      "seo": {
+        "meta_title": "Fleet coordinator",
+        "meta_description": "Plan vehicle schedules and support safe transport operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-freight-forwarding-professional",
+      "title": "Freight-forwarding professional",
+      "sector_id": "logistics",
+      "what_you_do": "Coordinate shipment arrangements and related trade documentation.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Documentation",
+        "transport coordination",
+        "customer service"
+      ],
+      "scope_today": "Route knowledge and correct paperwork matter; customs representation can require separate authorization.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-customs-broker-licensing-route",
+        "career-demand-planner",
+        "career-supply-chain-analyst"
+      ],
+      "tags": [
+        "logistics",
+        "Documentation",
+        "transport coordination"
+      ],
+      "seo": {
+        "meta_title": "Freight-forwarding professional",
+        "meta_description": "Coordinate shipment arrangements and related trade documentation."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-inventory-controller",
+      "title": "Inventory controller",
+      "sector_id": "logistics",
+      "what_you_do": "Maintain stock accuracy and replenishment records.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Stock records",
+        "systems",
+        "accuracy"
+      ],
+      "scope_today": "Digital tools assist counting; process discipline and physical verification remain necessary.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-fleet-coordinator",
+        "career-last-mile-delivery-operations-professional",
+        "career-warehouse-operations-professional"
+      ],
+      "tags": [
+        "logistics",
+        "Stock records",
+        "systems"
+      ],
+      "seo": {
+        "meta_title": "Inventory controller",
+        "meta_description": "Maintain stock accuracy and replenishment records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-last-mile-delivery-operations-professional",
+      "title": "Last-mile delivery operations professional",
+      "sector_id": "logistics",
+      "what_you_do": "Coordinate final-stage order delivery and service exceptions.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Routing",
+        "communication",
+        "operations"
+      ],
+      "scope_today": "Platform work and salaried coordination differ; costs and employment terms affect net earnings.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-fleet-coordinator",
+        "career-inventory-controller",
+        "career-warehouse-operations-professional"
+      ],
+      "tags": [
+        "logistics",
+        "Routing",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Last-mile delivery operations professional",
+        "meta_description": "Coordinate final-stage order delivery and service exceptions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-logistics-optimization-analyst",
+      "title": "Logistics optimization analyst",
+      "sector_id": "logistics",
+      "what_you_do": "Improve routing, capacity and movement decisions using analysis.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Optimization",
+        "data analysis",
+        "operations"
+      ],
+      "scope_today": "Often needs quantitative depth and real operational constraints, not route-software familiarity alone.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-supply-chain-analyst",
+        "career-cold-chain-operations-specialist",
+        "career-demand-planner"
+      ],
+      "tags": [
+        "logistics",
+        "Optimization",
+        "data analysis"
+      ],
+      "seo": {
+        "meta_title": "Logistics optimization analyst",
+        "meta_description": "Improve routing, capacity and movement decisions using analysis."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-packaging-operations-technologist",
+      "title": "Packaging operations technologist",
+      "sector_id": "logistics",
+      "what_you_do": "Support packaging processes, testing and production quality.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Materials",
+        "testing",
+        "process control"
+      ],
+      "scope_today": "Different from graphic packaging design; technical performance and product protection matter.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cold-chain-operations-specialist",
+        "career-logistics-optimization-analyst",
+        "career-demand-planner"
+      ],
+      "tags": [
+        "logistics",
+        "Materials",
+        "testing"
+      ],
+      "seo": {
+        "meta_title": "Packaging operations technologist",
+        "meta_description": "Support packaging processes, testing and production quality."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-quality-and-traceability-coordinator",
+      "title": "Quality and traceability coordinator",
+      "sector_id": "logistics",
+      "what_you_do": "Maintain product-movement records and investigate traceability gaps.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Documentation",
+        "data quality",
+        "process checks"
+      ],
+      "scope_today": "Useful in regulated supply chains; accuracy and actual controls matter beyond scanning labels.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cold-chain-operations-specialist",
+        "career-demand-planner",
+        "career-logistics-optimization-analyst"
+      ],
+      "tags": [
+        "logistics",
+        "Documentation",
+        "data quality"
+      ],
+      "seo": {
+        "meta_title": "Quality and traceability coordinator",
+        "meta_description": "Maintain product-movement records and investigate traceability gaps."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-supply-chain-analyst",
+      "title": "Supply-chain analyst",
+      "sector_id": "logistics",
+      "what_you_do": "Analyse inventory, demand and supply performance.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Data analysis",
+        "operations",
+        "spreadsheets"
+      ],
+      "scope_today": "Business understanding and reliable data matter more than generic logistics terminology.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-logistics-optimization-analyst",
+        "career-customs-broker-licensing-route",
+        "career-demand-planner"
+      ],
+      "tags": [
+        "logistics",
+        "Data analysis",
+        "operations"
+      ],
+      "seo": {
+        "meta_title": "Supply-chain analyst",
+        "meta_description": "Analyse inventory, demand and supply performance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-warehouse-operations-professional",
+      "title": "Warehouse operations professional",
+      "sector_id": "logistics",
+      "what_you_do": "Coordinate receiving, storage, picking and dispatch activities.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Warehouse systems",
+        "safety",
+        "coordination"
+      ],
+      "scope_today": "Entry education varies; supervisory responsibility usually requires practical operations experience.",
+      "scope_context_id": "logistics",
+      "future_direction": "Tracking, automation and analytics change routine tasks. Reliable physical execution and exception handling remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "survey",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-fleet-coordinator",
+        "career-inventory-controller",
+        "career-last-mile-delivery-operations-professional"
+      ],
+      "tags": [
+        "logistics",
+        "Warehouse systems",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Warehouse operations professional",
+        "meta_description": "Coordinate receiving, storage, picking and dispatch activities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

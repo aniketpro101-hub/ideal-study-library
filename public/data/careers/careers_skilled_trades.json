@@ -1,0 +1,2729 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "skilled_trades",
+    "title": "Skilled trades, repair, construction and practical services",
+    "scope_context": "Trade competence can support employment, apprenticeship and lawful self-employment. Exact training eligibility, safety authorization and local business conditions matter.",
+    "typical_workplaces": [
+      "Workshops",
+      "Factories",
+      "Construction sites",
+      "Service companies",
+      "Household services",
+      "Small enterprises"
+    ],
+    "technology_and_future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+    "source_ids": [
+      "dgt",
+      "nqr",
+      "ncs"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-apparel-tailor-and-pattern-maker",
+      "title": "Apparel tailor and pattern maker",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Cut, fit and construct garments for production or clients.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Pattern cutting",
+        "sewing",
+        "fitting"
+      ],
+      "scope_today": "Self-employment depends on quality, customer access and costing, not the certificate alone.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-body-repair-technician",
+        "career-automotive-paint-technician",
+        "career-beauty-and-skin-care-service-professional"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Pattern cutting",
+        "sewing"
+      ],
+      "seo": {
+        "meta_title": "Apparel tailor and pattern maker",
+        "meta_description": "Cut, fit and construct garments for production or clients."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-automotive-body-repair-technician",
+      "title": "Automotive body-repair technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Repair damaged vehicle body panels and structures.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Panel repair",
+        "measurement",
+        "safety"
+      ],
+      "scope_today": "Repair quality and safe material handling matter; structural tasks require appropriate training.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-carpenter",
+        "career-heavy-equipment-operator",
+        "career-jewellery-craft-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Panel repair",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Automotive body-repair technician",
+        "meta_description": "Repair damaged vehicle body panels and structures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-automotive-paint-technician",
+      "title": "Automotive paint technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Prepare surfaces and apply vehicle coatings.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Surface preparation",
+        "colour matching",
+        "respiratory safety"
+      ],
+      "scope_today": "Chemical exposure and finish quality require professional equipment and safe working systems.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-construction-painter",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Surface preparation",
+        "colour matching"
+      ],
+      "seo": {
+        "meta_title": "Automotive paint technician",
+        "meta_description": "Prepare surfaces and apply vehicle coatings."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-beauty-and-skin-care-service-professional",
+      "title": "Beauty and skin-care service professional",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Provide non-medical beauty services within trained scope.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Hygiene",
+        "service techniques",
+        "client assessment"
+      ],
+      "scope_today": "Do not perform medical dermatology or invasive treatment without the required professional authorization.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician",
+        "career-automotive-paint-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Hygiene",
+        "service techniques"
+      ],
+      "seo": {
+        "meta_title": "Beauty and skin-care service professional",
+        "meta_description": "Provide non-medical beauty services within trained scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cad-drafter",
+      "title": "CAD drafter",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Prepare and revise technical drawings under appropriate supervision.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "CAD",
+        "drawings",
+        "measurement"
+      ],
+      "scope_today": "A drafter is not automatically an architect or engineer; discipline knowledge improves useful output.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cnc-operator-and-setter",
+        "career-land-survey-technician",
+        "career-tool-and-die-maker"
+      ],
+      "tags": [
+        "skilled_trades",
+        "CAD",
+        "drawings"
+      ],
+      "seo": {
+        "meta_title": "CAD drafter",
+        "meta_description": "Prepare and revise technical drawings under appropriate supervision."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-carpenter",
+      "title": "Carpenter",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Build, fit and repair wood-based structures and furniture.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Joinery",
+        "measurement",
+        "tool safety"
+      ],
+      "scope_today": "Machine skills and reliable finish quality support both site work and custom production.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-body-repair-technician",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-paint-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Joinery",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Carpenter",
+        "meta_description": "Build, fit and repair wood-based structures and furniture."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cnc-operator-and-setter",
+      "title": "CNC operator and setter",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Set up and operate computer-controlled machining equipment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "CNC operation",
+        "measurement",
+        "tooling"
+      ],
+      "scope_today": "Programming and process understanding improve progression beyond machine loading.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cad-drafter",
+        "career-land-survey-technician",
+        "career-tool-and-die-maker"
+      ],
+      "tags": [
+        "skilled_trades",
+        "CNC operation",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "CNC operator and setter",
+        "meta_description": "Set up and operate computer-controlled machining equipment."
+      },
+      "alternative_names": [
+        "CNC machinist"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-commercial-driver",
+      "title": "Commercial driver",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Operate the permitted vehicle category professionally.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Driving",
+        "road safety",
+        "vehicle checks"
+      ],
+      "scope_today": "Minimum age, appropriate licence and transport-specific conditions apply; school completion alone is not driving authorization.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician",
+        "career-automotive-paint-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Driving",
+        "road safety"
+      ],
+      "seo": {
+        "meta_title": "Commercial driver",
+        "meta_description": "Operate the permitted vehicle category professionally."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-computer-hardware-technician",
+      "title": "Computer hardware technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Assemble, troubleshoot and repair computing hardware.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Hardware",
+        "diagnostics",
+        "customer service"
+      ],
+      "scope_today": "Practical service competence matters; networking and operating-system skills can widen opportunities.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ev-service-technician",
+        "career-hair-stylist",
+        "career-lift-and-escalator-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Hardware",
+        "diagnostics"
+      ],
+      "seo": {
+        "meta_title": "Computer hardware technician",
+        "meta_description": "Assemble, troubleshoot and repair computing hardware."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-construction-painter",
+      "title": "Construction painter",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Prepare and finish building surfaces safely.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Surface preparation",
+        "coatings",
+        "work-at-height safety"
+      ],
+      "scope_today": "Quality preparation and safe access matter; earnings depend on local contracts and employment conditions.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-paint-technician",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Surface preparation",
+        "coatings"
+      ],
+      "seo": {
+        "meta_title": "Construction painter",
+        "meta_description": "Prepare and finish building surfaces safely."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-diesel-mechanic",
+      "title": "Diesel mechanic",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Maintain diesel engines and associated systems.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Engine diagnosis",
+        "maintenance",
+        "safety"
+      ],
+      "scope_today": "Relevant to existing vehicle and equipment fleets; emissions and electronic controls change the skill mix.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-industrial-machine-mechanic",
+        "career-automotive-body-repair-technician",
+        "career-electrical-maintenance-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Engine diagnosis",
+        "maintenance"
+      ],
+      "seo": {
+        "meta_title": "Diesel mechanic",
+        "meta_description": "Maintain diesel engines and associated systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-electrical-maintenance-technician",
+      "title": "Electrical maintenance technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Troubleshoot and maintain industrial electrical equipment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Fault diagnosis",
+        "motors",
+        "safety"
+      ],
+      "scope_today": "Industrial maintenance adds plant procedures and machinery risks beyond basic household wiring.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-industrial-machine-mechanic",
+        "career-lift-and-escalator-technician",
+        "career-telecom-field-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Fault diagnosis",
+        "motors"
+      ],
+      "seo": {
+        "meta_title": "Electrical maintenance technician",
+        "meta_description": "Troubleshoot and maintain industrial electrical equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-electrician",
+      "title": "Electrician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install, inspect and repair permitted electrical systems.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Wiring",
+        "testing",
+        "safety"
+      ],
+      "scope_today": "Trade training supports entry; contractor or supervisory authorizations are separate where required.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-water-treatment-plant-operator",
+        "career-automotive-body-repair-technician",
+        "career-diesel-mechanic"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Wiring",
+        "testing"
+      ],
+      "seo": {
+        "meta_title": "Electrician",
+        "meta_description": "Install, inspect and repair permitted electrical systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-electronics-service-technician",
+      "title": "Electronics service technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Diagnose and repair electronic equipment and circuits.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Circuit testing",
+        "soldering",
+        "troubleshooting"
+      ],
+      "scope_today": "Increasing product integration can limit repairability; sound diagnosis and safe methods remain useful.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cad-drafter",
+        "career-cnc-operator-and-setter",
+        "career-computer-hardware-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Circuit testing",
+        "soldering"
+      ],
+      "seo": {
+        "meta_title": "Electronics service technician",
+        "meta_description": "Diagnose and repair electronic equipment and circuits."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ev-service-technician",
+      "title": "EV service technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Diagnose and maintain electric-vehicle systems within training and authorization.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Electrical safety",
+        "diagnostics",
+        "battery basics"
+      ],
+      "scope_today": "High-voltage safety is essential; a brief EV course is not permission for every battery repair.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-computer-hardware-technician",
+        "career-lift-and-escalator-technician",
+        "career-solar-installation-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Electrical safety",
+        "diagnostics"
+      ],
+      "seo": {
+        "meta_title": "EV service technician",
+        "meta_description": "Diagnose and maintain electric-vehicle systems within training and authorization."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fibre-optic-technician",
+      "title": "Fibre-optic technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install, splice and test optical-fibre links.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Splicing",
+        "optical testing",
+        "cable handling"
+      ],
+      "scope_today": "Quality testing and field discipline matter more than basic cable-laying experience alone.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician",
+        "career-automotive-paint-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Splicing",
+        "optical testing"
+      ],
+      "seo": {
+        "meta_title": "Fibre-optic technician",
+        "meta_description": "Install, splice and test optical-fibre links."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fitter",
+      "title": "Fitter",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Fit, assemble and maintain mechanical components.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Measurement",
+        "assembly",
+        "drawings"
+      ],
+      "scope_today": "Practical precision supports manufacturing and maintenance; course completion should include real workshop competence.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cad-drafter",
+        "career-machinist",
+        "career-plumber"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Measurement",
+        "assembly"
+      ],
+      "seo": {
+        "meta_title": "Fitter",
+        "meta_description": "Fit, assemble and maintain mechanical components."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-furniture-maker",
+      "title": "Furniture maker",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Produce and assemble furniture from suitable materials.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Fabrication",
+        "finishing",
+        "design reading"
+      ],
+      "scope_today": "Custom work requires costing and customer management as well as craft competence.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-tiling-technician",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Fabrication",
+        "finishing"
+      ],
+      "seo": {
+        "meta_title": "Furniture maker",
+        "meta_description": "Produce and assemble furniture from suitable materials."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-gems-and-diamond-grading-professional",
+      "title": "Gems and diamond grading professional",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Assess and document gemstone characteristics within competence.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Observation",
+        "grading methods",
+        "documentation"
+      ],
+      "scope_today": "Training quality and impartial reporting are important; a short course is not universal valuation authority.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-private-security-professional",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Observation",
+        "grading methods"
+      ],
+      "seo": {
+        "meta_title": "Gems and diamond grading professional",
+        "meta_description": "Assess and document gemstone characteristics within competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-hair-stylist",
+      "title": "Hair stylist",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Provide hair cutting, styling and permitted salon services.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Hair techniques",
+        "hygiene",
+        "customer service"
+      ],
+      "scope_today": "Client trust and safe product use support salon work and lawful self-employment.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-computer-hardware-technician",
+        "career-two-wheeler-service-technician",
+        "career-apparel-tailor-and-pattern-maker"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Hair techniques",
+        "hygiene"
+      ],
+      "seo": {
+        "meta_title": "Hair stylist",
+        "meta_description": "Provide hair cutting, styling and permitted salon services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-heavy-equipment-operator",
+      "title": "Heavy-equipment operator",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Operate designated construction or material-handling equipment.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Equipment operation",
+        "safety",
+        "inspection"
+      ],
+      "scope_today": "Requires proper training and workplace authorization; hazardous-work and age restrictions apply.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-body-repair-technician",
+        "career-jewellery-craft-technician",
+        "career-mason"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Equipment operation",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Heavy-equipment operator",
+        "meta_description": "Operate designated construction or material-handling equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-instrumentation-technician",
+      "title": "Industrial instrumentation technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install, calibrate and maintain process instruments.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Calibration",
+        "sensors",
+        "process safety"
+      ],
+      "scope_today": "Work is industry-specific and may involve plant shifts or hazardous environments.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cad-drafter",
+        "career-cnc-operator-and-setter",
+        "career-computer-hardware-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Calibration",
+        "sensors"
+      ],
+      "seo": {
+        "meta_title": "Industrial instrumentation technician",
+        "meta_description": "Install, calibrate and maintain process instruments."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-machine-mechanic",
+      "title": "Industrial machine mechanic",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Diagnose and repair industrial mechanical equipment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Mechanical diagnosis",
+        "maintenance",
+        "safety"
+      ],
+      "scope_today": "Practical fault-finding and downtime response distinguish competent technicians.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-electrical-maintenance-technician",
+        "career-lift-and-escalator-technician",
+        "career-telecom-field-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Mechanical diagnosis",
+        "maintenance"
+      ],
+      "seo": {
+        "meta_title": "Industrial machine mechanic",
+        "meta_description": "Diagnose and repair industrial mechanical equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-sewing-operator",
+      "title": "Industrial sewing operator",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Operate sewing equipment for apparel or textile production.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Sewing",
+        "quality",
+        "safe machine use"
+      ],
+      "scope_today": "Production work can be target-based; broader machine and quality skills support progression.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician",
+        "career-automotive-paint-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Sewing",
+        "quality"
+      ],
+      "seo": {
+        "meta_title": "Industrial sewing operator",
+        "meta_description": "Operate sewing equipment for apparel or textile production."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-jewellery-craft-technician",
+      "title": "Jewellery craft technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Fabricate, set or finish jewellery using appropriate methods.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Craft precision",
+        "materials",
+        "safety"
+      ],
+      "scope_today": "Specialist craft training and trustworthy handling of valuable materials matter.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-body-repair-technician",
+        "career-heavy-equipment-operator",
+        "career-mason"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Craft precision",
+        "materials"
+      ],
+      "seo": {
+        "meta_title": "Jewellery craft technician",
+        "meta_description": "Fabricate, set or finish jewellery using appropriate methods."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-land-survey-technician",
+      "title": "Land-survey technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Assist field measurement and preparation of survey records.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Survey instruments",
+        "measurement",
+        "mapping"
+      ],
+      "scope_today": "Technical training supports entry; official certification or land-record authority is a separate matter.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cad-drafter",
+        "career-cnc-operator-and-setter",
+        "career-tool-and-die-maker"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Survey instruments",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Land-survey technician",
+        "meta_description": "Assist field measurement and preparation of survey records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-lift-and-escalator-technician",
+      "title": "Lift and escalator technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Maintain and troubleshoot vertical-transport systems.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Electromechanics",
+        "safety",
+        "diagnostics"
+      ],
+      "scope_today": "Safety-critical specialist work needs employer training and controlled maintenance procedures.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-computer-hardware-technician",
+        "career-ev-service-technician",
+        "career-electrical-maintenance-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Electromechanics",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Lift and escalator technician",
+        "meta_description": "Maintain and troubleshoot vertical-transport systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-machinist",
+      "title": "Machinist",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Produce components using machine tools and technical drawings.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Machining",
+        "measurement",
+        "drawings"
+      ],
+      "scope_today": "Precision and safe setup remain important even as equipment becomes increasingly automated.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cad-drafter",
+        "career-automotive-body-repair-technician",
+        "career-cnc-operator-and-setter"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Machining",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Machinist",
+        "meta_description": "Produce components using machine tools and technical drawings."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-make-up-artist",
+      "title": "Make-up artist",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Create make-up looks for clients, events or productions.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Colour application",
+        "hygiene",
+        "portfolio building"
+      ],
+      "scope_today": "Often freelance or project-based; business costs and irregular booking patterns matter.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-hair-stylist",
+        "career-nail-technician",
+        "career-apparel-tailor-and-pattern-maker"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Colour application",
+        "hygiene"
+      ],
+      "seo": {
+        "meta_title": "Make-up artist",
+        "meta_description": "Create make-up looks for clients, events or productions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mason",
+      "title": "Mason",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Construct and repair masonry using appropriate materials and methods.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Setting out",
+        "masonry",
+        "safety"
+      ],
+      "scope_today": "Physical conditions, project continuity and workmanship affect outcomes.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-body-repair-technician",
+        "career-heavy-equipment-operator",
+        "career-jewellery-craft-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Setting out",
+        "masonry"
+      ],
+      "seo": {
+        "meta_title": "Mason",
+        "meta_description": "Construct and repair masonry using appropriate materials and methods."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mobile-device-repair-technician",
+      "title": "Mobile-device repair technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Diagnose and repair phones and related portable devices.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Diagnostics",
+        "micro-soldering",
+        "data privacy"
+      ],
+      "scope_today": "Competition and component availability affect viability; protect customer data and electrical safety.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-two-wheeler-service-technician",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Diagnostics",
+        "micro-soldering"
+      ],
+      "seo": {
+        "meta_title": "Mobile-device repair technician",
+        "meta_description": "Diagnose and repair phones and related portable devices."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-motor-vehicle-mechanic",
+      "title": "Motor-vehicle mechanic",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Diagnose and repair vehicle mechanical systems.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Vehicle systems",
+        "diagnostics",
+        "workshop safety"
+      ],
+      "scope_today": "Electronic diagnostics and changing drivetrains require continuing learning.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-computer-hardware-technician",
+        "career-ev-service-technician",
+        "career-lift-and-escalator-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Vehicle systems",
+        "diagnostics"
+      ],
+      "seo": {
+        "meta_title": "Motor-vehicle mechanic",
+        "meta_description": "Diagnose and repair vehicle mechanical systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-nail-technician",
+      "title": "Nail technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Provide nail grooming and enhancement services safely.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Nail techniques",
+        "hygiene",
+        "client care"
+      ],
+      "scope_today": "Chemical safety and infection prevention are important; steady income depends on local client demand.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-hair-stylist",
+        "career-make-up-artist",
+        "career-apparel-tailor-and-pattern-maker"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Nail techniques",
+        "hygiene"
+      ],
+      "seo": {
+        "meta_title": "Nail technician",
+        "meta_description": "Provide nail grooming and enhancement services safely."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-plumber",
+      "title": "Plumber",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install and repair water, drainage and related piping systems.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Pipe fitting",
+        "leak diagnosis",
+        "drawings"
+      ],
+      "scope_today": "Employment and local service routes exist; plumbing skill does not confer engineering-design authority.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician",
+        "career-automotive-paint-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Pipe fitting",
+        "leak diagnosis"
+      ],
+      "seo": {
+        "meta_title": "Plumber",
+        "meta_description": "Install and repair water, drainage and related piping systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-printing-machine-operator",
+      "title": "Printing machine operator",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Set up and operate printing and finishing equipment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Print processes",
+        "colour control",
+        "machine safety"
+      ],
+      "scope_today": "Digital workflows change production; quality and equipment competence remain important.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician",
+        "career-automotive-paint-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Print processes",
+        "colour control"
+      ],
+      "seo": {
+        "meta_title": "Printing machine operator",
+        "meta_description": "Set up and operate printing and finishing equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-private-security-professional",
+      "title": "Private security professional",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Perform authorized guarding, access-control or security-support duties.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Observation",
+        "communication",
+        "emergency procedures"
+      ],
+      "scope_today": "Age, background, training and employer licensing conditions apply; private security does not confer police powers.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-gems-and-diamond-grading-professional",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Observation",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Private security professional",
+        "meta_description": "Perform authorized guarding, access-control or security-support duties."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-refrigeration-and-air-conditioning-technician",
+      "title": "Refrigeration and air-conditioning technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install and maintain refrigeration and cooling equipment.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Refrigeration",
+        "electrical diagnosis",
+        "safety"
+      ],
+      "scope_today": "Changing refrigerants and efficiency standards require updated safe-handling skills.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-body-repair-technician",
+        "career-diesel-mechanic",
+        "career-electrical-maintenance-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Refrigeration",
+        "electrical diagnosis"
+      ],
+      "seo": {
+        "meta_title": "Refrigeration and air-conditioning technician",
+        "meta_description": "Install and maintain refrigeration and cooling equipment."
+      },
+      "alternative_names": [
+        "AC technician",
+        "HVAC service technician"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-solar-installation-technician",
+      "title": "Solar installation technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install and service permitted solar electrical equipment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Electrical safety",
+        "installation",
+        "testing"
+      ],
+      "scope_today": "Requires proper electrical competence and authorization; project growth is not guaranteed local employment.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ev-service-technician",
+        "career-water-treatment-plant-operator",
+        "career-cad-drafter"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Electrical safety",
+        "installation"
+      ],
+      "seo": {
+        "meta_title": "Solar installation technician",
+        "meta_description": "Install and service permitted solar electrical equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-telecom-field-technician",
+      "title": "Telecom field technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install and maintain telecom cables and field equipment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Cable testing",
+        "safety",
+        "network basics"
+      ],
+      "scope_today": "Field travel and safe work at height may apply; role-specific technical training is necessary.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-electrical-maintenance-technician",
+        "career-industrial-machine-mechanic",
+        "career-lift-and-escalator-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Cable testing",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Telecom field technician",
+        "meta_description": "Install and maintain telecom cables and field equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-tiling-technician",
+      "title": "Tiling technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install and finish floor and wall tiles.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Layout",
+        "levelling",
+        "finishing"
+      ],
+      "scope_today": "Precision, waterproofing awareness and customer trust support repeat work.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-furniture-maker",
+        "career-apparel-tailor-and-pattern-maker",
+        "career-automotive-body-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Layout",
+        "levelling"
+      ],
+      "seo": {
+        "meta_title": "Tiling technician",
+        "meta_description": "Install and finish floor and wall tiles."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-tool-and-die-maker",
+      "title": "Tool and die maker",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Manufacture and maintain precision tooling and dies.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Toolmaking",
+        "tolerancing",
+        "measurement"
+      ],
+      "scope_today": "Specialized workshop practice is central; tooling quality directly affects production outcomes.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cad-drafter",
+        "career-cnc-operator-and-setter",
+        "career-land-survey-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Toolmaking",
+        "tolerancing"
+      ],
+      "seo": {
+        "meta_title": "Tool and die maker",
+        "meta_description": "Manufacture and maintain precision tooling and dies."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-turner",
+      "title": "Turner",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Machine rotating components to specified dimensions.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Lathe operation",
+        "measurement",
+        "safety"
+      ],
+      "scope_today": "Conventional skills remain useful, while CNC competence can broaden work options.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-body-repair-technician",
+        "career-cad-drafter",
+        "career-cnc-operator-and-setter"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Lathe operation",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Turner",
+        "meta_description": "Machine rotating components to specified dimensions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-two-wheeler-service-technician",
+      "title": "Two-wheeler service technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Maintain and repair motorcycles and scooters.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Diagnostics",
+        "mechanical repair",
+        "customer service"
+      ],
+      "scope_today": "Local service demand is context-dependent; EV work needs additional electrical safety competence.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-computer-hardware-technician",
+        "career-hair-stylist",
+        "career-mobile-device-repair-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Diagnostics",
+        "mechanical repair"
+      ],
+      "seo": {
+        "meta_title": "Two-wheeler service technician",
+        "meta_description": "Maintain and repair motorcycles and scooters."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-wastewater-plant-technician",
+      "title": "Wastewater plant technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Maintain equipment and monitor wastewater-treatment operations.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Process control",
+        "maintenance",
+        "biosafety"
+      ],
+      "scope_today": "Environmental services require disciplined operations and safe exposure controls.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-industrial-machine-mechanic",
+        "career-cad-drafter",
+        "career-cnc-operator-and-setter"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Process control",
+        "maintenance"
+      ],
+      "seo": {
+        "meta_title": "Wastewater plant technician",
+        "meta_description": "Maintain equipment and monitor wastewater-treatment operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-water-treatment-plant-operator",
+      "title": "Water-treatment plant operator",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Operate and monitor water-treatment processes.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Process monitoring",
+        "testing",
+        "safety"
+      ],
+      "scope_today": "Entry conditions depend on plant and employer; public-service appointments require separate recruitment.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-electrical-maintenance-technician",
+        "career-industrial-machine-mechanic",
+        "career-lift-and-escalator-technician"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Process monitoring",
+        "testing"
+      ],
+      "seo": {
+        "meta_title": "Water-treatment plant operator",
+        "meta_description": "Operate and monitor water-treatment processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-welder",
+      "title": "Welder",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Join materials using appropriate welding processes.",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Welding",
+        "safety",
+        "inspection"
+      ],
+      "scope_today": "Process-specific competence and certifications may be required; hazardous work requires proper protection and lawful eligibility.",
+      "scope_context_id": "skilled_trades",
+      "future_direction": "Electrification, digital diagnostics and better equipment change trade tasks. Safe practical competence and customer trust remain valuable.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "dgt",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-heavy-equipment-operator",
+        "career-automotive-body-repair-technician",
+        "career-diesel-mechanic"
+      ],
+      "tags": [
+        "skilled_trades",
+        "Welding",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Welder",
+        "meta_description": "Join materials using appropriate welding processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

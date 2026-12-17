@@ -1,0 +1,2450 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "technology",
+    "title": "Software, data, AI and cybersecurity",
+    "scope_context": "Digital work spans product companies, service firms and non-technology employers. Demonstrable problem-solving matters; entry-level competition and automation affect routine work.",
+    "typical_workplaces": [
+      "Software companies",
+      "IT services",
+      "Banks and insurers",
+      "Manufacturing and healthcare technology",
+      "Independent contracting"
+    ],
+    "technology_and_future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+    "source_ids": [
+      "nqr",
+      "survey",
+      "wef"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-accessibility-specialist",
+      "title": "Accessibility specialist",
+      "sector_id": "technology",
+      "what_you_do": "Evaluate and improve digital products for users with diverse access needs.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Accessibility testing",
+        "assistive technology",
+        "interaction design"
+      ],
+      "scope_today": "Useful across public and private products; meaningful audits require real testing, not checklist-only claims.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ar-and-vr-developer",
+        "career-ai-and-machine-learning-engineer",
+        "career-ai-evaluation-and-safety-analyst"
+      ],
+      "tags": [
+        "technology",
+        "Accessibility testing",
+        "assistive technology"
+      ],
+      "seo": {
+        "meta_title": "Accessibility specialist",
+        "meta_description": "Evaluate and improve digital products for users with diverse access needs."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ai-and-machine-learning-engineer",
+      "title": "AI and machine learning engineer",
+      "sector_id": "technology",
+      "what_you_do": "Develop, evaluate and deploy machine-learning systems.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Machine learning",
+        "software engineering",
+        "model evaluation"
+      ],
+      "scope_today": "Roles demand robust deployment and data skills; a prompt-writing certificate is not equivalent preparation.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-computer-vision-engineer",
+        "career-data-scientist",
+        "career-geospatial-software-developer"
+      ],
+      "tags": [
+        "technology",
+        "Machine learning",
+        "software engineering"
+      ],
+      "seo": {
+        "meta_title": "AI and machine learning engineer",
+        "meta_description": "Develop, evaluate and deploy machine-learning systems."
+      },
+      "alternative_names": [
+        "AI engineer",
+        "ML engineer"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ai-evaluation-and-safety-analyst",
+      "title": "AI evaluation and safety analyst",
+      "sector_id": "technology",
+      "what_you_do": "Test model behaviour, identify failure patterns and document risks.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Evaluation design",
+        "reasoning",
+        "documentation"
+      ],
+      "scope_today": "A developing specialization with variable job titles; domain expertise strengthens evaluation work.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-computer-vision-engineer",
+        "career-data-analyst"
+      ],
+      "tags": [
+        "technology",
+        "Evaluation design",
+        "reasoning"
+      ],
+      "seo": {
+        "meta_title": "AI evaluation and safety analyst",
+        "meta_description": "Test model behaviour, identify failure patterns and document risks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-application-security-engineer",
+      "title": "Application security engineer",
+      "sector_id": "technology",
+      "what_you_do": "Review code and development workflows for security weaknesses.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Secure coding",
+        "threat modelling",
+        "code review"
+      ],
+      "scope_today": "Software-development understanding is important; automated scanning does not replace security judgment.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-backend-developer"
+      ],
+      "tags": [
+        "technology",
+        "Secure coding",
+        "threat modelling"
+      ],
+      "seo": {
+        "meta_title": "Application security engineer",
+        "meta_description": "Review code and development workflows for security weaknesses."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ar-and-vr-developer",
+      "title": "AR and VR developer",
+      "sector_id": "technology",
+      "what_you_do": "Build interactive immersive applications and simulations.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "3D engines",
+        "interaction design",
+        "optimisation"
+      ],
+      "scope_today": "Opportunities are specialized and project-based; training simulations can differ from entertainment work.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-accessibility-specialist",
+        "career-ai-and-machine-learning-engineer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "3D engines",
+        "interaction design"
+      ],
+      "seo": {
+        "meta_title": "AR and VR developer",
+        "meta_description": "Build interactive immersive applications and simulations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-backend-developer",
+      "title": "Backend developer",
+      "sector_id": "technology",
+      "what_you_do": "Build server-side services, databases and business logic.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "APIs",
+        "databases",
+        "system design"
+      ],
+      "scope_today": "Employers value secure reliable services, not just familiarity with one programming framework.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-generative-ai-application-developer",
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer"
+      ],
+      "tags": [
+        "technology",
+        "APIs",
+        "databases"
+      ],
+      "seo": {
+        "meta_title": "Backend developer",
+        "meta_description": "Build server-side services, databases and business logic."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-blockchain-application-developer",
+      "title": "Blockchain application developer",
+      "sector_id": "technology",
+      "what_you_do": "Build applications using distributed-ledger platforms where appropriate.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Cryptography basics",
+        "smart contracts",
+        "security"
+      ],
+      "scope_today": "A niche with volatile business demand; distinguish engineering work from speculative trading.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Cryptography basics",
+        "smart contracts"
+      ],
+      "seo": {
+        "meta_title": "Blockchain application developer",
+        "meta_description": "Build applications using distributed-ledger platforms where appropriate."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-business-intelligence-developer",
+      "title": "Business intelligence developer",
+      "sector_id": "technology",
+      "what_you_do": "Build governed reporting models and decision dashboards.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Data modelling",
+        "SQL",
+        "visualisation"
+      ],
+      "scope_today": "Value comes from consistent definitions and trusted reporting, not decorative charts alone.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-data-analyst",
+        "career-erp-functional-consultant",
+        "career-data-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Data modelling",
+        "SQL"
+      ],
+      "seo": {
+        "meta_title": "Business intelligence developer",
+        "meta_description": "Build governed reporting models and decision dashboards."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cloud-engineer",
+      "title": "Cloud engineer",
+      "sector_id": "technology",
+      "what_you_do": "Deploy and manage computing services on cloud platforms.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Networking",
+        "cloud security",
+        "automation"
+      ],
+      "scope_today": "Cloud credentials help demonstrate knowledge; practical troubleshooting and cost control differentiate candidates.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-mlops-engineer",
+        "career-software-test-engineer",
+        "career-ai-and-machine-learning-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Networking",
+        "cloud security"
+      ],
+      "seo": {
+        "meta_title": "Cloud engineer",
+        "meta_description": "Deploy and manage computing services on cloud platforms."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cloud-security-engineer",
+      "title": "Cloud security engineer",
+      "sector_id": "technology",
+      "what_you_do": "Secure cloud identities, configurations and workloads.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Identity management",
+        "network security",
+        "cloud controls"
+      ],
+      "scope_today": "Typically builds on cloud or security experience rather than being a universal beginner role.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Identity management",
+        "network security"
+      ],
+      "seo": {
+        "meta_title": "Cloud security engineer",
+        "meta_description": "Secure cloud identities, configurations and workloads."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-computer-vision-engineer",
+      "title": "Computer vision engineer",
+      "sector_id": "technology",
+      "what_you_do": "Build systems that interpret images and video.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Image processing",
+        "linear algebra",
+        "model testing"
+      ],
+      "scope_today": "Applications include inspection and sensing; reliable field performance requires specialized technical preparation.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-data-scientist",
+        "career-geospatial-software-developer"
+      ],
+      "tags": [
+        "technology",
+        "Image processing",
+        "linear algebra"
+      ],
+      "seo": {
+        "meta_title": "Computer vision engineer",
+        "meta_description": "Build systems that interpret images and video."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-crm-implementation-specialist",
+      "title": "CRM implementation specialist",
+      "sector_id": "technology",
+      "what_you_do": "Configure customer-service and sales platforms for business teams.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Process mapping",
+        "data quality",
+        "configuration"
+      ],
+      "scope_today": "Work combines customer processes and software; vendor-specific tools can change quickly.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-erp-functional-consultant",
+        "career-it-service-management-analyst",
+        "career-privacy-and-data-governance-specialist"
+      ],
+      "tags": [
+        "technology",
+        "Process mapping",
+        "data quality"
+      ],
+      "seo": {
+        "meta_title": "CRM implementation specialist",
+        "meta_description": "Configure customer-service and sales platforms for business teams."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cybersecurity-analyst",
+      "title": "Cybersecurity analyst",
+      "sector_id": "technology",
+      "what_you_do": "Monitor threats, investigate alerts and help protect digital systems.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Networks",
+        "log analysis",
+        "security operations"
+      ],
+      "scope_today": "Security operations offers structured entry routes, but hands-on labs and shift readiness matter.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Networks",
+        "log analysis"
+      ],
+      "seo": {
+        "meta_title": "Cybersecurity analyst",
+        "meta_description": "Monitor threats, investigate alerts and help protect digital systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-data-analyst",
+      "title": "Data analyst",
+      "sector_id": "technology",
+      "what_you_do": "Clean data and answer operational or business questions.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-commerce",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "SQL",
+        "spreadsheets",
+        "statistics"
+      ],
+      "scope_today": "Accessible across disciplines, but generic dashboard portfolios face competition and require business interpretation.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-intelligence-developer",
+        "career-ai-and-machine-learning-engineer",
+        "career-ai-evaluation-and-safety-analyst"
+      ],
+      "tags": [
+        "technology",
+        "SQL",
+        "spreadsheets"
+      ],
+      "seo": {
+        "meta_title": "Data analyst",
+        "meta_description": "Clean data and answer operational or business questions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-data-engineer",
+      "title": "Data engineer",
+      "sector_id": "technology",
+      "what_you_do": "Build reliable pipelines that collect and transform organizational data.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "SQL",
+        "programming",
+        "data pipelines"
+      ],
+      "scope_today": "Analytics and AI depend on usable data; production-quality pipelines need more than dashboard skills.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-data-scientist",
+        "career-database-administrator",
+        "career-geospatial-software-developer"
+      ],
+      "tags": [
+        "technology",
+        "SQL",
+        "programming"
+      ],
+      "seo": {
+        "meta_title": "Data engineer",
+        "meta_description": "Build reliable pipelines that collect and transform organizational data."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-data-scientist",
+      "title": "Data scientist",
+      "sector_id": "technology",
+      "what_you_do": "Develop statistical models and evaluate data-driven predictions.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Statistics",
+        "programming",
+        "experimental design"
+      ],
+      "scope_today": "Specialist entry needs mathematical depth; many employers expect strong projects or postgraduate preparation.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-geospatial-software-developer",
+        "career-ai-and-machine-learning-engineer",
+        "career-computer-vision-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Statistics",
+        "programming"
+      ],
+      "seo": {
+        "meta_title": "Data scientist",
+        "meta_description": "Develop statistical models and evaluate data-driven predictions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-data-centre-operations-technician",
+      "title": "Data-centre operations technician",
+      "sector_id": "technology",
+      "what_you_do": "Maintain data-centre equipment and support reliable physical operations.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-eng",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Hardware",
+        "safety",
+        "incident response"
+      ],
+      "scope_today": "Work can involve shifts and controlled environments; electrical and facility responsibilities require proper authorization.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "dgt",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-it-support-technician",
+        "career-network-engineer",
+        "career-ai-and-machine-learning-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Hardware",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Data-centre operations technician",
+        "meta_description": "Maintain data-centre equipment and support reliable physical operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-database-administrator",
+      "title": "Database administrator",
+      "sector_id": "technology",
+      "what_you_do": "Maintain database performance, availability and access controls.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "SQL",
+        "backup recovery",
+        "performance tuning"
+      ],
+      "scope_today": "Managed cloud services change tasks, but data integrity and recovery remain important responsibilities.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-data-engineer",
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer"
+      ],
+      "tags": [
+        "technology",
+        "SQL",
+        "backup recovery"
+      ],
+      "seo": {
+        "meta_title": "Database administrator",
+        "meta_description": "Maintain database performance, availability and access controls."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-devops-engineer",
+      "title": "DevOps engineer",
+      "sector_id": "technology",
+      "what_you_do": "Automate software builds, releases and infrastructure operations.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Linux",
+        "CI/CD",
+        "scripting"
+      ],
+      "scope_today": "Production responsibility often requires prior development or systems experience, not a short course alone.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Linux",
+        "CI/CD"
+      ],
+      "seo": {
+        "meta_title": "DevOps engineer",
+        "meta_description": "Automate software builds, releases and infrastructure operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-digital-forensics-examiner",
+      "title": "Digital forensics examiner",
+      "sector_id": "technology",
+      "what_you_do": "Preserve and analyse digital evidence for lawful investigations.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Evidence handling",
+        "forensic tools",
+        "reporting"
+      ],
+      "scope_today": "Specialist work requires defensible procedures; certification alone does not grant investigative powers.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ai-evaluation-and-safety-analyst",
+        "career-computer-vision-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Evidence handling",
+        "forensic tools"
+      ],
+      "seo": {
+        "meta_title": "Digital forensics examiner",
+        "meta_description": "Preserve and analyse digital evidence for lawful investigations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-erp-functional-consultant",
+      "title": "ERP functional consultant",
+      "sector_id": "technology",
+      "what_you_do": "Translate business processes into enterprise software configurations.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Business processes",
+        "requirements",
+        "testing"
+      ],
+      "scope_today": "Accounting, supply-chain or HR domain experience can matter as much as software certification.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-business-intelligence-developer",
+        "career-crm-implementation-specialist",
+        "career-data-analyst"
+      ],
+      "tags": [
+        "technology",
+        "Business processes",
+        "requirements"
+      ],
+      "seo": {
+        "meta_title": "ERP functional consultant",
+        "meta_description": "Translate business processes into enterprise software configurations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fintech-software-engineer",
+      "title": "Fintech software engineer",
+      "sector_id": "technology",
+      "what_you_do": "Develop payment, lending or other financial-technology systems.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Secure software",
+        "payment systems",
+        "financial workflows"
+      ],
+      "scope_today": "Financial regulation and transaction reliability make domain knowledge important alongside coding.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Secure software",
+        "payment systems"
+      ],
+      "seo": {
+        "meta_title": "Fintech software engineer",
+        "meta_description": "Develop payment, lending or other financial-technology systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-frontend-web-developer",
+      "title": "Frontend web developer",
+      "sector_id": "technology",
+      "what_you_do": "Create browser interfaces that users can navigate and interact with.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "HTML and CSS",
+        "JavaScript",
+        "accessibility"
+      ],
+      "scope_today": "Interface work remains relevant, but simple page production faces automation and price competition.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-mobile-application-developer",
+        "career-ai-and-machine-learning-engineer",
+        "career-ai-evaluation-and-safety-analyst"
+      ],
+      "tags": [
+        "technology",
+        "HTML and CSS",
+        "JavaScript"
+      ],
+      "seo": {
+        "meta_title": "Frontend web developer",
+        "meta_description": "Create browser interfaces that users can navigate and interact with."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-generative-ai-application-developer",
+      "title": "Generative AI application developer",
+      "sector_id": "technology",
+      "what_you_do": "Integrate language or multimodal models into useful applications.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "APIs",
+        "retrieval",
+        "evaluation"
+      ],
+      "scope_today": "Useful systems require privacy, cost controls and grounding; basic chatbot wrappers are easy to imitate.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-backend-developer",
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer"
+      ],
+      "tags": [
+        "technology",
+        "APIs",
+        "retrieval"
+      ],
+      "seo": {
+        "meta_title": "Generative AI application developer",
+        "meta_description": "Integrate language or multimodal models into useful applications."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-geospatial-software-developer",
+      "title": "Geospatial software developer",
+      "sector_id": "technology",
+      "what_you_do": "Build software that processes maps, coordinates and location data.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "GIS",
+        "spatial databases",
+        "programming"
+      ],
+      "scope_today": "Useful in logistics and mapping; needs geospatial reasoning beyond ordinary web development.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-data-scientist",
+        "career-ai-and-machine-learning-engineer",
+        "career-computer-vision-engineer"
+      ],
+      "tags": [
+        "technology",
+        "GIS",
+        "spatial databases"
+      ],
+      "seo": {
+        "meta_title": "Geospatial software developer",
+        "meta_description": "Build software that processes maps, coordinates and location data."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-it-service-management-analyst",
+      "title": "IT service-management analyst",
+      "sector_id": "technology",
+      "what_you_do": "Coordinate incidents, service requests and operational improvements.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Process tracking",
+        "communication",
+        "service analysis"
+      ],
+      "scope_today": "Entry routes vary; certification is helpful only when combined with practical service discipline.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-crm-implementation-specialist",
+        "career-erp-functional-consultant",
+        "career-privacy-and-data-governance-specialist"
+      ],
+      "tags": [
+        "technology",
+        "Process tracking",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "IT service-management analyst",
+        "meta_description": "Coordinate incidents, service requests and operational improvements."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-it-support-technician",
+      "title": "IT support technician",
+      "sector_id": "technology",
+      "what_you_do": "Diagnose user-device, software and connectivity problems.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Troubleshooting",
+        "customer communication",
+        "operating systems"
+      ],
+      "scope_today": "A practical entry route; progression improves with networking, security and systems competence.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "dgt",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-data-centre-operations-technician",
+        "career-frontend-web-developer",
+        "career-mobile-application-developer"
+      ],
+      "tags": [
+        "technology",
+        "Troubleshooting",
+        "customer communication"
+      ],
+      "seo": {
+        "meta_title": "IT support technician",
+        "meta_description": "Diagnose user-device, software and connectivity problems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mlops-engineer",
+      "title": "MLOps engineer",
+      "sector_id": "technology",
+      "what_you_do": "Manage model deployment, monitoring and repeatable machine-learning workflows.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Containers",
+        "model monitoring",
+        "automation"
+      ],
+      "scope_today": "Often follows software/data experience; managing drift and reliability matters beyond training a model.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cloud-engineer",
+        "career-software-test-engineer",
+        "career-ai-and-machine-learning-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Containers",
+        "model monitoring"
+      ],
+      "seo": {
+        "meta_title": "MLOps engineer",
+        "meta_description": "Manage model deployment, monitoring and repeatable machine-learning workflows."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mobile-application-developer",
+      "title": "Mobile application developer",
+      "sector_id": "technology",
+      "what_you_do": "Develop and maintain applications for mobile devices.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Mobile frameworks",
+        "testing",
+        "user interfaces"
+      ],
+      "scope_today": "Work includes device compatibility, app maintenance and security; publishing an app does not guarantee income.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-frontend-web-developer",
+        "career-erp-functional-consultant",
+        "career-ai-and-machine-learning-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Mobile frameworks",
+        "testing"
+      ],
+      "seo": {
+        "meta_title": "Mobile application developer",
+        "meta_description": "Develop and maintain applications for mobile devices."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-natural-language-processing-engineer",
+      "title": "Natural language processing engineer",
+      "sector_id": "technology",
+      "what_you_do": "Build language-processing, search and text-analysis systems.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Linguistics",
+        "machine learning",
+        "information retrieval"
+      ],
+      "scope_today": "Multilingual and domain-specific work is relevant; titles often overlap broader AI engineering roles.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ai-evaluation-and-safety-analyst",
+        "career-computer-vision-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Linguistics",
+        "machine learning"
+      ],
+      "seo": {
+        "meta_title": "Natural language processing engineer",
+        "meta_description": "Build language-processing, search and text-analysis systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-network-engineer",
+      "title": "Network engineer",
+      "sector_id": "technology",
+      "what_you_do": "Configure and troubleshoot communication networks.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Routing",
+        "switching",
+        "troubleshooting"
+      ],
+      "scope_today": "Enterprise connectivity remains necessary; automation raises expectations beyond basic device configuration.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Routing",
+        "switching"
+      ],
+      "seo": {
+        "meta_title": "Network engineer",
+        "meta_description": "Configure and troubleshoot communication networks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-penetration-tester",
+      "title": "Penetration tester",
+      "sector_id": "technology",
+      "what_you_do": "Assess system weaknesses through explicitly authorized security testing.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Web security",
+        "report writing",
+        "testing methods"
+      ],
+      "scope_today": "Authorization and ethics are essential; finding a vulnerability is not permission to exploit systems.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Web security",
+        "report writing"
+      ],
+      "seo": {
+        "meta_title": "Penetration tester",
+        "meta_description": "Assess system weaknesses through explicitly authorized security testing."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-privacy-and-data-governance-specialist",
+      "title": "Privacy and data-governance specialist",
+      "sector_id": "technology",
+      "what_you_do": "Organize data policies, access controls and privacy processes.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-law",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Data mapping",
+        "policy analysis",
+        "risk assessment"
+      ],
+      "scope_today": "Roles combine technical and legal understanding; not every title is a formally licensed profession.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc",
+        "bci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-crm-implementation-specialist",
+        "career-erp-functional-consultant",
+        "career-it-service-management-analyst"
+      ],
+      "tags": [
+        "technology",
+        "Data mapping",
+        "policy analysis"
+      ],
+      "seo": {
+        "meta_title": "Privacy and data-governance specialist",
+        "meta_description": "Organize data policies, access controls and privacy processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-site-reliability-engineer",
+      "title": "Site reliability engineer",
+      "sector_id": "technology",
+      "what_you_do": "Improve service availability, incident response and production resilience.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Observability",
+        "distributed systems",
+        "incident handling"
+      ],
+      "scope_today": "Usually a progression role requiring operational depth and willingness to handle on-call incidents.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Observability",
+        "distributed systems"
+      ],
+      "seo": {
+        "meta_title": "Site reliability engineer",
+        "meta_description": "Improve service availability, incident response and production resilience."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-software-application-developer",
+      "title": "Software application developer",
+      "sector_id": "technology",
+      "what_you_do": "Build and maintain usable business or consumer software.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Programming",
+        "debugging",
+        "version control"
+      ],
+      "scope_today": "Applications need ongoing maintenance; a working portfolio is stronger than tutorial certificates alone.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ar-and-vr-developer",
+        "career-application-security-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Programming",
+        "debugging"
+      ],
+      "seo": {
+        "meta_title": "Software application developer",
+        "meta_description": "Build and maintain usable business or consumer software."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-software-test-engineer",
+      "title": "Software test engineer",
+      "sector_id": "technology",
+      "what_you_do": "Design tests and find defects before and after software release.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Test design",
+        "automation",
+        "defect analysis"
+      ],
+      "scope_today": "Automation reduces repetitive manual checking; exploratory testing and domain understanding remain useful.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cloud-engineer",
+        "career-mlops-engineer",
+        "career-ai-and-machine-learning-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Test design",
+        "automation"
+      ],
+      "seo": {
+        "meta_title": "Software test engineer",
+        "meta_description": "Design tests and find defects before and after software release."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-systems-administrator",
+      "title": "Systems administrator",
+      "sector_id": "technology",
+      "what_you_do": "Maintain servers, user access and organizational computing systems.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Operating systems",
+        "backups",
+        "scripting"
+      ],
+      "scope_today": "Routine tasks are increasingly automated; security and recovery competence strengthen employability.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-network-engineer",
+        "career-devops-engineer",
+        "career-ai-and-machine-learning-engineer"
+      ],
+      "tags": [
+        "technology",
+        "Operating systems",
+        "backups"
+      ],
+      "seo": {
+        "meta_title": "Systems administrator",
+        "meta_description": "Maintain servers, user access and organizational computing systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-technical-writer",
+      "title": "Technical writer",
+      "sector_id": "technology",
+      "what_you_do": "Explain products, APIs or technical procedures clearly.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "structured documentation",
+        "technical understanding"
+      ],
+      "scope_today": "AI can draft text; accurate testing and audience understanding remain distinguishing skills.",
+      "scope_context_id": "technology",
+      "future_direction": "AI-assisted development increases the value of testing, security, domain knowledge and reliable system integration. Fundamentals remain more durable than one tool.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "survey",
+        "wef",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ai-and-machine-learning-engineer",
+        "career-ai-evaluation-and-safety-analyst",
+        "career-ar-and-vr-developer"
+      ],
+      "tags": [
+        "technology",
+        "Writing",
+        "structured documentation"
+      ],
+      "seo": {
+        "meta_title": "Technical writer",
+        "meta_description": "Explain products, APIs or technical procedures clearly."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

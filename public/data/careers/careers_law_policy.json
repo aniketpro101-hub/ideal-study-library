@@ -1,0 +1,902 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "law_policy",
+    "title": "Law, public policy and governance",
+    "scope_context": "Legal practice, compliance, research and policy work are different activities. A law degree does not automatically provide every professional or statutory role.",
+    "typical_workplaces": [
+      "Legal practices",
+      "Corporate legal teams",
+      "Courts and tribunals",
+      "Policy organizations",
+      "Civil-society organizations"
+    ],
+    "technology_and_future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+    "source_ids": [
+      "bci",
+      "ugc"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-advocate",
+      "title": "Advocate",
+      "sector_id": "law_policy",
+      "what_you_do": "Represent and advise clients within authorized legal practice.",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Legal reasoning",
+        "drafting",
+        "advocacy"
+      ],
+      "scope_today": "Recognized law education and applicable enrolment/practice conditions are necessary; early practice income can be uncertain.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-intellectual-property-professional",
+        "career-judicial-services-candidate-and-officer-route",
+        "career-public-prosecutor-route"
+      ],
+      "tags": [
+        "law_policy",
+        "Legal reasoning",
+        "drafting"
+      ],
+      "seo": {
+        "meta_title": "Advocate",
+        "meta_description": "Represent and advise clients within authorized legal practice."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-corporate-legal-counsel",
+      "title": "Corporate legal counsel",
+      "sector_id": "law_policy",
+      "what_you_do": "Advise an organization on contracts, legal risk and compliance.",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Contracts",
+        "legal analysis",
+        "negotiation"
+      ],
+      "scope_today": "Often develops through legal experience; industry knowledge and drafting quality matter.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-advocate",
+        "career-cyber-law-support-analyst",
+        "career-intellectual-property-professional"
+      ],
+      "tags": [
+        "law_policy",
+        "Contracts",
+        "legal analysis"
+      ],
+      "seo": {
+        "meta_title": "Corporate legal counsel",
+        "meta_description": "Advise an organization on contracts, legal risk and compliance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cyber-law-support-analyst",
+      "title": "Cyber-law support analyst",
+      "sector_id": "law_policy",
+      "what_you_do": "Research digital legal issues and support incident/compliance teams.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Legal research",
+        "technical literacy",
+        "documentation"
+      ],
+      "scope_today": "Technical expertise does not confer advocate status; role boundaries depend on qualifications.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-regulatory-compliance-professional",
+        "career-advocate",
+        "career-corporate-legal-counsel"
+      ],
+      "tags": [
+        "law_policy",
+        "Legal research",
+        "technical literacy"
+      ],
+      "seo": {
+        "meta_title": "Cyber-law support analyst",
+        "meta_description": "Research digital legal issues and support incident/compliance teams."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-development-economist",
+      "title": "Development economist",
+      "sector_id": "law_policy",
+      "what_you_do": "Analyse economic problems affecting development and public programmes.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Econometrics",
+        "economics",
+        "research"
+      ],
+      "scope_today": "Usually requires economics and quantitative postgraduate preparation, not any general arts degree alone.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-public-policy-analyst",
+        "career-intellectual-property-professional",
+        "career-legislative-research-professional"
+      ],
+      "tags": [
+        "law_policy",
+        "Econometrics",
+        "economics"
+      ],
+      "seo": {
+        "meta_title": "Development economist",
+        "meta_description": "Analyse economic problems affecting development and public programmes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-intellectual-property-professional",
+      "title": "Intellectual-property professional",
+      "sector_id": "law_policy",
+      "what_you_do": "Support protection and management of intellectual property.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Patent or trademark concepts",
+        "research",
+        "drafting"
+      ],
+      "scope_today": "Patent-agent registration has distinct eligibility/examination rules; legal and technical roles are not interchangeable.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-public-policy-analyst",
+        "career-advocate",
+        "career-development-economist"
+      ],
+      "tags": [
+        "law_policy",
+        "Patent or trademark concepts",
+        "research"
+      ],
+      "seo": {
+        "meta_title": "Intellectual-property professional",
+        "meta_description": "Support protection and management of intellectual property."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-judicial-services-candidate-and-officer-route",
+      "title": "Judicial services candidate and officer route",
+      "sector_id": "law_policy",
+      "what_you_do": "Pursue judicial appointment through the applicable state/high-court process.",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Legal reasoning",
+        "judgment writing",
+        "language"
+      ],
+      "scope_today": "Law qualification, experience and selection rules must be checked; do not assume fresh LLB eligibility is universal.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-advocate",
+        "career-corporate-legal-counsel",
+        "career-cyber-law-support-analyst"
+      ],
+      "tags": [
+        "law_policy",
+        "Legal reasoning",
+        "judgment writing"
+      ],
+      "seo": {
+        "meta_title": "Judicial services candidate and officer route",
+        "meta_description": "Pursue judicial appointment through the applicable state/high-court process."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-legal-researcher",
+      "title": "Legal researcher",
+      "sector_id": "law_policy",
+      "what_you_do": "Analyse legislation, judgments and legal questions.",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Research",
+        "citation",
+        "legal writing"
+      ],
+      "scope_today": "Academic, institutional and professional routes differ; automated summaries still require verification.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-advocate",
+        "career-corporate-legal-counsel",
+        "career-cyber-law-support-analyst"
+      ],
+      "tags": [
+        "law_policy",
+        "Research",
+        "citation"
+      ],
+      "seo": {
+        "meta_title": "Legal researcher",
+        "meta_description": "Analyse legislation, judgments and legal questions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-legislative-research-professional",
+      "title": "Legislative research professional",
+      "sector_id": "law_policy",
+      "what_you_do": "Prepare research and briefing support for legislative work.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Legislative reading",
+        "writing",
+        "research"
+      ],
+      "scope_today": "Often competitive and project-based; strong evidence and concise communication are important.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-litigation-support-professional",
+        "career-mediator",
+        "career-public-affairs-professional"
+      ],
+      "tags": [
+        "law_policy",
+        "Legislative reading",
+        "writing"
+      ],
+      "seo": {
+        "meta_title": "Legislative research professional",
+        "meta_description": "Prepare research and briefing support for legislative work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-litigation-support-professional",
+      "title": "Litigation support professional",
+      "sector_id": "law_policy",
+      "what_you_do": "Organize case materials and support legal teams.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Document review",
+        "research",
+        "organization"
+      ],
+      "scope_today": "Support work does not confer advocate rights; confidentiality and accuracy are essential.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-legislative-research-professional",
+        "career-mediator",
+        "career-public-affairs-professional"
+      ],
+      "tags": [
+        "law_policy",
+        "Document review",
+        "research"
+      ],
+      "seo": {
+        "meta_title": "Litigation support professional",
+        "meta_description": "Organize case materials and support legal teams."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mediator",
+      "title": "Mediator",
+      "sector_id": "law_policy",
+      "what_you_do": "Help parties explore consensual dispute resolution.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Facilitation",
+        "neutrality",
+        "communication"
+      ],
+      "scope_today": "Training, panel rules and statutory requirements vary; mediation is not a judicial appointment.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-public-affairs-professional",
+        "career-legislative-research-professional",
+        "career-litigation-support-professional"
+      ],
+      "tags": [
+        "law_policy",
+        "Facilitation",
+        "neutrality"
+      ],
+      "seo": {
+        "meta_title": "Mediator",
+        "meta_description": "Help parties explore consensual dispute resolution."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-public-affairs-professional",
+      "title": "Public affairs professional",
+      "sector_id": "law_policy",
+      "what_you_do": "Coordinate an organization's engagement with policy stakeholders.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-law",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Policy understanding",
+        "communication",
+        "ethics"
+      ],
+      "scope_today": "Experience and transparent engagement matter; influence should not be confused with official decision-making power.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-mediator",
+        "career-legislative-research-professional",
+        "career-litigation-support-professional"
+      ],
+      "tags": [
+        "law_policy",
+        "Policy understanding",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Public affairs professional",
+        "meta_description": "Coordinate an organization's engagement with policy stakeholders."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-public-policy-analyst",
+      "title": "Public policy analyst",
+      "sector_id": "law_policy",
+      "what_you_do": "Research policy options and evaluate likely trade-offs.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science",
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Research methods",
+        "data analysis",
+        "policy writing"
+      ],
+      "scope_today": "Methods and subject expertise matter; policy degrees do not guarantee government employment.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-development-economist",
+        "career-intellectual-property-professional",
+        "career-legislative-research-professional"
+      ],
+      "tags": [
+        "law_policy",
+        "Research methods",
+        "data analysis"
+      ],
+      "seo": {
+        "meta_title": "Public policy analyst",
+        "meta_description": "Research policy options and evaluate likely trade-offs."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-public-prosecutor-route",
+      "title": "Public prosecutor route",
+      "sector_id": "law_policy",
+      "what_you_do": "Conduct prosecution work under the applicable appointment framework.",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Criminal law",
+        "advocacy",
+        "evidence analysis"
+      ],
+      "scope_today": "Experience and recruitment conditions vary; an LLB alone is not appointment as a prosecutor.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-advocate",
+        "career-corporate-legal-counsel",
+        "career-cyber-law-support-analyst"
+      ],
+      "tags": [
+        "law_policy",
+        "Criminal law",
+        "advocacy"
+      ],
+      "seo": {
+        "meta_title": "Public prosecutor route",
+        "meta_description": "Conduct prosecution work under the applicable appointment framework."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-regulatory-compliance-professional",
+      "title": "Regulatory compliance professional",
+      "sector_id": "law_policy",
+      "what_you_do": "Translate applicable rules into organizational controls and records.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-business",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Regulatory reading",
+        "process design",
+        "documentation"
+      ],
+      "scope_today": "Requirements are sector-specific; generic compliance training is not universal authorization.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-public-affairs-professional",
+        "career-cyber-law-support-analyst",
+        "career-advocate"
+      ],
+      "tags": [
+        "law_policy",
+        "Regulatory reading",
+        "process design"
+      ],
+      "seo": {
+        "meta_title": "Regulatory compliance professional",
+        "meta_description": "Translate applicable rules into organizational controls and records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-technology-and-privacy-lawyer",
+      "title": "Technology and privacy lawyer",
+      "sector_id": "law_policy",
+      "what_you_do": "Advise on technology contracts, privacy and digital legal risks.",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Technology law",
+        "contracts",
+        "risk analysis"
+      ],
+      "scope_today": "A legal specialization requiring substantive legal preparation, not a short privacy badge alone.",
+      "scope_context_id": "law_policy",
+      "future_direction": "Technology assists research and document review. Careful reasoning, confidentiality and accountable professional judgment remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "bci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-advocate",
+        "career-corporate-legal-counsel",
+        "career-cyber-law-support-analyst"
+      ],
+      "tags": [
+        "law_policy",
+        "Technology law",
+        "contracts"
+      ],
+      "seo": {
+        "meta_title": "Technology and privacy lawyer",
+        "meta_description": "Advise on technology contracts, privacy and digital legal risks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

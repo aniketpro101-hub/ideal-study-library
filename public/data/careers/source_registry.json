@@ -1,0 +1,235 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "source_usage": "These are scoped source records and authority discovery references, not a claim that all profile statements were independently corroborated. Read status is stated for each source. No raw source-page news or personal data is reproduced.",
+  "entries": [
+    {
+      "id": "ncs",
+      "name": "National Career Service",
+      "url": "https://ncs.gov.in/",
+      "inspection_and_evidence_scope": "Portal inspected in this revision; general employment/career resource, not proof of individual role demand."
+    },
+    {
+      "id": "nqr",
+      "name": "National Qualification Register",
+      "url": "https://www.nqr.gov.in/",
+      "inspection_and_evidence_scope": "Register inspected; migration to Kaushalverse and examples of technical, digital, sustainability and vocational qualifications visible. Individual qualification admission and licensing rules are not inferred from a listing."
+    },
+    {
+      "id": "kaushalverse",
+      "name": "NCVET qualification repository",
+      "url": "https://kaushalverse.ncvet.gov.in/homepage/repository",
+      "inspection_and_evidence_scope": "Migration destination linked by NQR; detailed entries not independently inspected."
+    },
+    {
+      "id": "dgt",
+      "name": "DGT Craftsmen Training Scheme",
+      "url": "https://dgt.gov.in/en/cts-details",
+      "inspection_and_evidence_scope": "CTS list inspected, including trade-specific entry qualifications and six-month, one-year and two-year durations. Course completion does not override occupational age or licence rules."
+    },
+    {
+      "id": "survey",
+      "name": "Economic Survey: employment and skill development",
+      "url": "https://www.indiabudget.gov.in/economicsurvey/doc/eschapter/echap12.pdf",
+      "inspection_and_evidence_scope": "Opening chapter sections inspected: digitalisation, green transition, gig work and skill mismatch. No role-specific vacancy count or salary is derived."
+    },
+    {
+      "id": "wef",
+      "name": "Future of Jobs report: key findings",
+      "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/digest/",
+      "inspection_and_evidence_scope": "Global employer expectations inspected for technology, energy and care work. Global forecasts are not India-specific measured hiring outcomes."
+    },
+    {
+      "id": "ism",
+      "name": "India Semiconductor Mission",
+      "url": "https://www.ism.gov.in/",
+      "inspection_and_evidence_scope": "Mission ecosystem description inspected: design, manufacturing and related capabilities. No guaranteed employment or hiring-volume claim."
+    },
+    {
+      "id": "mnre",
+      "name": "Ministry of New and Renewable Energy",
+      "url": "https://mnre.gov.in/",
+      "inspection_and_evidence_scope": "Portal inspected for renewable-energy and hydrogen activity; not a role-by-role labour-market survey."
+    },
+    {
+      "id": "dgca",
+      "name": "Directorate General of Civil Aviation",
+      "url": "https://www.dgca.gov.in/digigov-portal/",
+      "inspection_and_evidence_scope": "Portal inspected: separate pilot, maintenance, air-traffic and dispatcher personnel/training categories. Detailed licence eligibility must be checked separately."
+    },
+    {
+      "id": "nmc",
+      "name": "National Medical Commission",
+      "url": "https://www.nmc.org.in/",
+      "inspection_and_evidence_scope": "Medical regulations inspected in earlier project work; individual current registration conditions require confirmation."
+    },
+    {
+      "id": "inc",
+      "name": "Indian Nursing Council",
+      "url": "https://www.indiannursingcouncil.org/",
+      "inspection_and_evidence_scope": "Nursing qualification context reviewed in earlier project work; verify accepted programme and state registration."
+    },
+    {
+      "id": "pci",
+      "name": "Pharmacy Council of India",
+      "url": "https://www.pci.nic.in/",
+      "inspection_and_evidence_scope": "Pharmacy education/regulation context reviewed in earlier project work; check current registration and practical requirements."
+    },
+    {
+      "id": "ncahp",
+      "name": "National Commission for Allied and Healthcare Professions",
+      "url": "https://ncahp.abdm.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference for applicable allied-health standards; course recognition and implementation are profession-specific."
+    },
+    {
+      "id": "ayush",
+      "name": "Ministry of Ayush",
+      "url": "https://ayush.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference for Indian-system medicine pathways; title and scope are system-specific."
+    },
+    {
+      "id": "vci",
+      "name": "Veterinary Council of India",
+      "url": "https://vci.dahd.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference for veterinary qualifications and registration; detailed current conditions require confirmation."
+    },
+    {
+      "id": "icai",
+      "name": "Institute of Chartered Accountants of India",
+      "url": "https://www.icai.org/post/new-scheme-of-education-and-training",
+      "inspection_and_evidence_scope": "Scheme and FAQ inspected in earlier project work; exams, training, membership and practice rights are separate."
+    },
+    {
+      "id": "icsi",
+      "name": "Institute of Company Secretaries of India",
+      "url": "https://www.icsi.edu/students/restructured-cseet",
+      "inspection_and_evidence_scope": "Restructured entry syllabus inspected in earlier work; verify subsequent professional training and membership rules."
+    },
+    {
+      "id": "icmai",
+      "name": "Institute of Cost Accountants of India",
+      "url": "https://icmai.co.in/",
+      "inspection_and_evidence_scope": "Curriculum inspected in earlier project work; verify applicable training and membership conditions."
+    },
+    {
+      "id": "bci",
+      "name": "Bar Council of India",
+      "url": "https://www.barcouncilofindia.org/",
+      "inspection_and_evidence_scope": "Authority reference; verify recognized legal qualification, enrolment and applicable practice requirements."
+    },
+    {
+      "id": "ncte",
+      "name": "National Council for Teacher Education",
+      "url": "https://ncte.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference; teaching qualifications and permitted class levels differ by programme."
+    },
+    {
+      "id": "ctet",
+      "name": "Central Teacher Eligibility Test",
+      "url": "https://ctet.nic.in/",
+      "inspection_and_evidence_scope": "Authority reference; teacher eligibility assessment is not itself a job appointment."
+    },
+    {
+      "id": "ugc",
+      "name": "University Grants Commission",
+      "url": "https://www.ugc.gov.in/",
+      "inspection_and_evidence_scope": "Academic qualification reference, not a blanket endorsement of every programme or job route."
+    },
+    {
+      "id": "coa",
+      "name": "Council of Architecture",
+      "url": "https://www.coa.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference; accepted subject combinations, admission and registration rules require checking."
+    },
+    {
+      "id": "upsc",
+      "name": "Union Public Service Commission",
+      "url": "https://www.upsc.gov.in/",
+      "inspection_and_evidence_scope": "Selected Civil Services scheme inspected in earlier project work; other post conditions vary."
+    },
+    {
+      "id": "ssc",
+      "name": "Staff Selection Commission",
+      "url": "https://ssc.gov.in/",
+      "inspection_and_evidence_scope": "Selected CGL scheme inspected in earlier project work; conditions vary by post and recruitment."
+    },
+    {
+      "id": "ibps",
+      "name": "Institute of Banking Personnel Selection",
+      "url": "https://www.ibps.in/",
+      "inspection_and_evidence_scope": "PO scheme inspected in earlier work; commercial banks, RBI and rural banks are different employers/routes."
+    },
+    {
+      "id": "mpsc",
+      "name": "Maharashtra Public Service Commission",
+      "url": "https://mpsc.gov.in/home",
+      "inspection_and_evidence_scope": "Homepage and revised-instruction references inspected; detailed rules not fully verified."
+    },
+    {
+      "id": "police",
+      "name": "Maharashtra Police",
+      "url": "https://www.mahapolice.gov.in/join-mpd/",
+      "inspection_and_evidence_scope": "Entry-route page inspected. Legacy pay and numeric conditions on that page are not copied."
+    },
+    {
+      "id": "defence",
+      "name": "Indian Armed Forces recruitment references",
+      "url": "https://www.joinindiannavy.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference only; service-, branch- and entry-specific age, education, physical and medical conditions apply."
+    },
+    {
+      "id": "shipping",
+      "name": "Directorate General of Shipping",
+      "url": "https://www.dgshipping.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference; detailed maritime training/licensing page could not be retrieved in this revision."
+    },
+    {
+      "id": "icar",
+      "name": "Indian Council of Agricultural Research",
+      "url": "https://icar.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference for agricultural education and research; individual course eligibility differs."
+    },
+    {
+      "id": "sebi",
+      "name": "Securities and Exchange Board of India",
+      "url": "https://www.sebi.gov.in/",
+      "inspection_and_evidence_scope": "Regulatory reference; professional certificates do not replace mandatory registration for regulated activities."
+    },
+    {
+      "id": "sai",
+      "name": "Sports Authority of India",
+      "url": "https://sportsauthorityofindia.nic.in/",
+      "inspection_and_evidence_scope": "Authority reference for sports context; sport-specific accreditation and selection differ."
+    },
+    {
+      "id": "rci",
+      "name": "Rehabilitation Council of India",
+      "url": "https://rehabcouncil.nic.in/",
+      "inspection_and_evidence_scope": "Regulatory reference; check profession- and programme-specific recognized qualification and registration."
+    },
+    {
+      "id": "dental",
+      "name": "Dental regulatory authority reference",
+      "url": "https://dciindia.gov.in/",
+      "inspection_and_evidence_scope": "Dental authority reference; verify the applicable regulator, recognized qualification and registration rules. No current institutional approval claim is made."
+    },
+    {
+      "id": "aerb",
+      "name": "Atomic Energy Regulatory Board",
+      "url": "https://www.aerb.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference for applicable radiation-safety and medical-physics requirements; detailed eligibility not inspected in this revision."
+    },
+    {
+      "id": "irdai",
+      "name": "Insurance Regulatory and Development Authority of India",
+      "url": "https://irdai.gov.in/",
+      "inspection_and_evidence_scope": "Authority reference for insurance distribution and other regulated insurance functions; exact role conditions require checking."
+    }
+  ]
+}

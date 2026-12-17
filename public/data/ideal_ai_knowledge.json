@@ -1,0 +1,120 @@
+{
+  "intents": [
+    {
+      "id": "greeting",
+      "triggers": [
+        "hi",
+        "hello",
+        "namaste",
+        "hey",
+        "good morning",
+        "good evening",
+        "namaskar",
+        "kasa ahes"
+      ],
+      "response": "Namaste! 🙏 Welcome to Ideal Study Library, Nerul West. How can I help your study journey today? You can ask about our 9 study batches, amenities, fees, location from station, or explore 500+ careers!"
+    },
+    {
+      "id": "location_station",
+      "triggers": [
+        "location",
+        "address",
+        "station",
+        "nerul",
+        "kaha hai",
+        "distance",
+        "walking",
+        "reach",
+        "kute ahe",
+        "map"
+      ],
+      "response": "📍 **Exact Location**: Office No. 204, 2nd Floor, Chandrai Arcade CHS, Sector-20, Nerul West, Navi Mumbai.\n\n🚶 **Just 120 Seconds Walk** from Nerul Railway Station West. Walk 40m past Apollo Pharmacy into Chandrai Arcade! Zero auto required."
+    },
+    {
+      "id": "batches_pricing",
+      "triggers": [
+        "batch",
+        "timing",
+        "hours",
+        "price",
+        "fee",
+        "cost",
+        "charges",
+        "slot",
+        "kitna paisa",
+        "fees"
+      ],
+      "response": "⏰ **9 Study Batches Available**:\n- **Batch A**: 6:00 AM – 12:00 PM (Morning)\n- **Batch B**: 12:00 PM – 6:00 PM (Afternoon)\n- **Batch C**: 6:00 PM – 12:00 AM (Evening)\n- **Batch D**: 12:00 AM – 6:00 AM (Night Owl)\n- **Batch E**: 24/7 Round-the-Clock (⭐ Dedicated Fixed Desk!)\n- Plus 12-Hour Combos (A+B, B+C, C+D) & Special Flexi Batches!\n\n💬 [Chat on WhatsApp](https://wa.me/918452098352) for today's discount seat rates!"
+    },
+    {
+      "id": "amenities_query",
+      "triggers": [
+        "amenity",
+        "facilities",
+        "ac",
+        "wifi",
+        "charging",
+        "water",
+        "light",
+        "washroom",
+        "chair",
+        "cctv"
+      ],
+      "response": "✨ **16 Premium Amenities Included**:\n• Fully Air-Conditioned Silent Study Halls\n• Ultra High-Speed Optical Fiber WiFi\n• Private Study Cubicle with LED Lamp & 3-Pin Charging Point\n• RO Cold, Warm & Normal Drinking Water\n• Ergonomic 360° Swivel Cushion Chairs\n• 24/7 CCTV Security Surveillance & Clean Restrooms\n• Daily Marathi/English Newspapers & Refreshment Pantry."
+    },
+    {
+      "id": "founder_story",
+      "triggers": [
+        "founder",
+        "owner",
+        "vijaya",
+        "rakshe",
+        "management",
+        "who runs"
+      ],
+      "response": "👩‍💼 **Founder Spotlight**: Ideal Study Library was founded in 2018 by **Mrs. Vijaya Rakshe**, an inspiring woman entrepreneur dedicated to providing a safe, disciplined, and empowering study environment for thousands of competitive aspirants across Navi Mumbai."
+    },
+    {
+      "id": "career_guidance",
+      "triggers": [
+        "career",
+        "upsc",
+        "neet",
+        "jee",
+        "mpsc",
+        "ca",
+        "pathway",
+        "after 10th",
+        "after 12th",
+        "compass",
+        "roadmap"
+      ],
+      "response": "🧭 **IDEAL CAREER 360 Universe**: We have an interactive explorer covering **500+ Career Pathways** across 24 sectors with entry routes after 10th, 12th, and graduation! Tap the top **[ 🗺️ IDEAL CAREER 360 ]** navigation button or visit `/career-360.html` to explore the decision tree!"
+    },
+    {
+      "id": "parent_safety",
+      "triggers": [
+        "parent",
+        "safety",
+        "girl",
+        "night",
+        "safe",
+        "security",
+        "cctv"
+      ],
+      "response": "🛡️ **Parent Peace of Mind**: Safety is our utmost priority. The library is equipped with 24/7 CCTV coverage, strict biometric/register decorum, well-lit main road access, and is situated just 120m from Nerul West station. Many female students study here safely during late evening and night shifts."
+    },
+    {
+      "id": "contact_phone",
+      "triggers": [
+        "contact",
+        "phone",
+        "call",
+        "whatsapp",
+        "number",
+        "mobile"
+      ],
+      "response": "📞 **Call Reception**: [080838 59535](tel:+918083859535)\n📱 **WhatsApp Direct**: [+91 84520 98352](https://wa.me/918452098352)\nWe are ready to welcome you for a free study hall walkthrough!"
+    }
+  ]
+}

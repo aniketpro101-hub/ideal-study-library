@@ -1,0 +1,50 @@
+{
+  "affirmations": [
+    "Your hard work today is building the foundation of tomorrow's victory.",
+    "You didn't come this far to only come this far. Keep showing up.",
+    "Every single hour of silent focus at your desk is an investment in your dream rank.",
+    "The pain of discipline is temporary. The regret of quitting lasts forever.",
+    "You are capable of doing tough, uncomfortable things. Take a breath and dive in.",
+    "Nerul West's quietest desks are holding tomorrow's greatest officers and doctors."
+  ],
+  "recovery_stats": [
+    {
+      "stat": "98%",
+      "label": "of students report deep focus return after a 60-second breathing pause"
+    },
+    {
+      "stat": "8+ Years",
+      "label": "of student success stories nurtured at Chandrai Arcade"
+    },
+    {
+      "stat": "422+",
+      "label": "Top reviews praising the quiet, focused study environment"
+    }
+  ],
+  "breathing_ritual": {
+    "duration_seconds": 60,
+    "stages": [
+      {
+        "name": "Inhale deeply",
+        "seconds": 4,
+        "text": "Fill your lungs with fresh calmness and clarity"
+      },
+      {
+        "name": "Hold",
+        "seconds": 4,
+        "text": "Feel stillness centering your mind"
+      },
+      {
+        "name": "Exhale slowly",
+        "seconds": 4,
+        "text": "Release all academic stress and pressure"
+      },
+      {
+        "name": "Hold empty",
+        "seconds": 4,
+        "text": "Enjoy the peaceful reset"
+      }
+    ],
+    "chime_frequency_hz": 432
+  }
+}

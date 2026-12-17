@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "counting_note": "Ways of working are not added to the career-option count. A career can support more than one work model.",
+  "entries": [
+    {
+      "id": "salaried",
+      "model": "Salaried employment",
+      "consider": [
+        "Qualification and employer selection",
+        "Job duties and location",
+        "Written pay and employment terms",
+        "Probation and progression conditions"
+      ]
+    },
+    {
+      "id": "apprenticeship",
+      "model": "Apprenticeship or supervised training",
+      "consider": [
+        "Accepted qualification and age",
+        "Training agreement and actual learning",
+        "Stipend versus employee salary",
+        "No automatic permanent appointment"
+      ]
+    },
+    {
+      "id": "freelance",
+      "model": "Freelance or project work",
+      "consider": [
+        "Portfolio and client acquisition",
+        "Written scope and payment terms",
+        "Irregular work and unpaid business time",
+        "Tax and professional obligations"
+      ]
+    },
+    {
+      "id": "practice",
+      "model": "Independent professional practice",
+      "consider": [
+        "Required recognized qualification and licence/membership",
+        "Activity-specific practice rights",
+        "Client service and quality controls",
+        "Liability and business costs"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "model": "Small business or enterprise",
+      "consider": [
+        "Real customer demand",
+        "Skills and required registrations",
+        "Cash flow and working capital",
+        "Revenue minus costs, not revenue alone"
+      ]
+    },
+    {
+      "id": "platform",
+      "model": "Platform or gig work",
+      "consider": [
+        "Actual engagement status",
+        "Equipment and travel expenses",
+        "Safety and platform rules",
+        "Net earnings after operating costs"
+      ]
+    }
+  ]
+}

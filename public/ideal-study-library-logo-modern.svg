@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="100%" height="100%">
+  <defs>
+    <!-- Primary Brand Gradient (Royal Purple to Vivid Magenta) -->
+    <linearGradient id="idealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A148C" />
+      <stop offset="50%" stop-color="#7B1FA2" />
+      <stop offset="100%" stop-color="#D81B60" />
+    </linearGradient>
+
+    <!-- Warm Flame & Wisdom Accent Gradient -->
+    <linearGradient id="wisdomFlame" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#E91E63" />
+      <stop offset="60%" stop-color="#FF6F00" />
+      <stop offset="100%" stop-color="#FFD54F" />
+    </linearGradient>
+
+    <!-- Golden Edge Glow -->
+    <linearGradient id="goldEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C2185B" />
+      <stop offset="50%" stop-color="#FFA000" />
+      <stop offset="100%" stop-color="#7B1FA2" />
+    </linearGradient>
+
+    <filter id="subtleGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#7B1FA2" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Left Side: Symmetrical Open Book & Blooming Lotus of Wisdom Icon -->
+  <g transform="translate(15, 12)" filter="url(#subtleGlow)">
+    <!-- Base Open Book Pages -->
+    <path d="M 75 125 C 50 120, 25 125, 8 135 C 5 137, 2 135, 2 130 C 2 110, 25 105, 75 110 Z" fill="url(#idealGrad)" />
+    <path d="M 75 125 C 100 120, 125 125, 142 135 C 145 137, 148 135, 148 130 C 148 110, 125 105, 75 110 Z" fill="url(#idealGrad)" />
+    
+    <!-- Open Book Spine & Lower Foundation -->
+    <path d="M 75 138 C 55 134, 30 138, 12 148 C 8 150, 4 147, 4 142 C 4 125, 28 120, 75 125 C 122 120, 146 125, 146 142 C 146 147, 142 150, 138 148 C 120 138, 95 134, 75 138 Z" fill="url(#goldEdge)" opacity="0.9" />
+    <circle cx="75" cy="138" r="4.5" fill="#FFD54F" />
+
+    <!-- Center Sprouting Lotus Petals (Rising Knowledge) -->
+    <!-- Center Core Leaf -->
+    <path d="M 75 108 C 70 80, 65 50, 75 24 C 85 50, 80 80, 75 108 Z" fill="url(#idealGrad)" />
+    
+    <!-- Inner Left Petal -->
+    <path d="M 73 108 C 60 85, 38 65, 48 38 C 65 58, 72 88, 73 108 Z" fill="url(#idealGrad)" />
+    <!-- Inner Right Petal -->
+    <path d="M 77 108 C 90 85, 112 65, 102 38 C 85 58, 78 88, 77 108 Z" fill="url(#idealGrad)" />
+
+    <!-- Mid Left Petal -->
+    <path d="M 71 112 C 50 95, 20 85, 24 58 C 46 72, 65 96, 71 112 Z" fill="url(#idealGrad)" />
+    <!-- Mid Right Petal -->
+    <path d="M 79 112 C 100 95, 130 85, 126 58 C 104 72, 85 96, 79 112 Z" fill="url(#idealGrad)" />
+
+    <!-- Outer Lower Left Petal -->
+    <path d="M 68 118 C 42 108, 10 105, 8 82 C 32 90, 56 108, 68 118 Z" fill="url(#idealGrad)" />
+    <!-- Outer Lower Right Petal -->
+    <path d="M 82 118 C 108 108, 140 105, 142 82 C 118 90, 94 108, 82 118 Z" fill="url(#idealGrad)" />
+
+    <!-- Pinnacle Flame of Awakening / Wisdom -->
+    <path d="M 75 22 C 71 14, 73 6, 75 2 C 77 6, 79 14, 75 22 Z" fill="url(#wisdomFlame)" />
+    <circle cx="75" cy="14" r="2.5" fill="#FFF9C4" />
+  </g>
+
+  <!-- Right Side: Clean Modern Typography -->
+  <g transform="translate(185, 0)">
+    <!-- Wordmark "IDEAL" -->
+    <text x="0" y="98" font-family="'Outfit', 'Inter', 'Montserrat', 'Helvetica Neue', sans-serif" font-size="86" font-weight="900" fill="url(#idealGrad)" letter-spacing="1">IDEAL</text>
+
+    <!-- Subtitle "STUDY LIBRARY" -->
+    <text x="4" y="132" font-family="'Inter', 'Montserrat', 'Segoe UI', sans-serif" font-size="21" font-weight="800" fill="#2E1065" letter-spacing="8">STUDY LIBRARY</text>
+
+    <!-- Decorative Accent Line -->
+    <rect x="4" y="144" width="375" height="3" rx="1.5" fill="url(#goldEdge)" />
+
+    <!-- Brand Tagline & Location -->
+    <text x="4" y="164" font-family="'Inter', sans-serif" font-size="11" font-weight="600" fill="#6B21A8" letter-spacing="3.5">24/7 OPEN • NERUL (W), NAVI MUMBAI</text>
+  </g>
+</svg>

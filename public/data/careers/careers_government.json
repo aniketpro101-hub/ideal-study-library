@@ -1,0 +1,1772 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "government",
+    "title": "Civil services and other public-sector career routes",
+    "scope_context": "Public appointments depend on competitive selection or specified recruitment. Public need, an eligibility certificate or preparation effort does not guarantee a vacancy or appointment.",
+    "typical_workplaces": [
+      "Central departments",
+      "Maharashtra departments",
+      "Local government",
+      "Railways",
+      "Public enterprises",
+      "Regulatory bodies"
+    ],
+    "technology_and_future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+    "source_ids": [
+      "upsc",
+      "ssc",
+      "mpsc",
+      "ibps",
+      "police"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-administrative-civil-service-officer",
+      "title": "Administrative civil-service officer",
+      "sector_id": "government",
+      "what_you_do": "Coordinate public administration and policy implementation in assigned posts.",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-upsc",
+          "eligibility": "Recognized degree and service-specific nationality, age, attempt, medical and other conditions.",
+          "typical_time": "Degree first, then competitive selection; preparation time is variable."
+        }
+      ],
+      "useful_skills": [
+        "Governance",
+        "communication",
+        "decision making"
+      ],
+      "scope_today": "Selection and allocation determine entry; no guaranteed district, cadre or automatic top-post progression.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Selection does not guarantee the preferred service, cadre or posting. This is not direct employment after Class 12."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-diplomatic-service-officer",
+        "career-government-information-service-officer",
+        "career-government-audit-and-accounts-officer-route"
+      ],
+      "tags": [
+        "government",
+        "Governance",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Administrative civil-service officer",
+        "meta_description": "Coordinate public administration and policy implementation in assigned posts."
+      },
+      "alternative_names": [
+        "IAS route"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-assistant-section-officer",
+      "title": "Assistant section officer",
+      "sector_id": "government",
+      "what_you_do": "Process government files, draft notes and coordinate office work.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Noting and drafting",
+        "language",
+        "procedure"
+      ],
+      "scope_today": "Recruitment can be central or state-specific; department, classification and pay are not identical everywhere.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-local-government-administrative-employee",
+        "career-central-bank-and-regulatory-officer-route",
+        "career-government-auditor"
+      ],
+      "tags": [
+        "government",
+        "Noting and drafting",
+        "language"
+      ],
+      "seo": {
+        "meta_title": "Assistant section officer",
+        "meta_description": "Process government files, draft notes and coordinate office work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-central-bank-and-regulatory-officer-route",
+      "title": "Central-bank and regulatory officer route",
+      "sector_id": "government",
+      "what_you_do": "Perform the assigned financial-policy, supervisory or regulatory work.",
+      "entry_pathway_ids": [
+        "route-govgrad",
+        "route-govscience"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-govscience",
+          "eligibility": "Specified science, mathematics, economics, statistics or other subject qualification, often postgraduate.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Economics",
+        "analysis",
+        "regulatory reading"
+      ],
+      "scope_today": "Stream-specific degree or postgraduate requirements apply; it is different from ordinary commercial branch banking.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-government-economic-service-professional",
+        "career-assistant-section-officer",
+        "career-forest-service-officer"
+      ],
+      "tags": [
+        "government",
+        "Economics",
+        "analysis"
+      ],
+      "seo": {
+        "meta_title": "Central-bank and regulatory officer route",
+        "meta_description": "Perform the assigned financial-policy, supervisory or regulatory work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-diplomatic-service-officer",
+      "title": "Diplomatic service officer",
+      "sector_id": "government",
+      "what_you_do": "Represent India and handle diplomatic or consular responsibilities.",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-upsc",
+          "eligibility": "Recognized degree and service-specific nationality, age, attempt, medical and other conditions.",
+          "typical_time": "Degree first, then competitive selection; preparation time is variable."
+        }
+      ],
+      "useful_skills": [
+        "International relations",
+        "languages",
+        "communication"
+      ],
+      "scope_today": "A distinct service allocation with training and mobility demands, not any international-relations degree job.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Selection does not guarantee the preferred service, cadre or posting. This is not direct employment after Class 12."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-administrative-civil-service-officer",
+        "career-government-information-service-officer",
+        "career-government-audit-and-accounts-officer-route"
+      ],
+      "tags": [
+        "government",
+        "International relations",
+        "languages"
+      ],
+      "seo": {
+        "meta_title": "Diplomatic service officer",
+        "meta_description": "Represent India and handle diplomatic or consular responsibilities."
+      },
+      "alternative_names": [
+        "Indian Foreign Service"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-forest-guard-and-field-support-route",
+      "title": "Forest guard and field-support route",
+      "sector_id": "government",
+      "what_you_do": "Support protection and monitoring of forest resources.",
+      "entry_pathway_ids": [
+        "route-gov12"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-gov12",
+          "eligibility": "Class 12 or equivalent plus any prescribed subjects, typing, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Field observation",
+        "physical readiness",
+        "records"
+      ],
+      "scope_today": "Education, physical requirements and selection differ by state and exact post.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-government-clerical-and-data-entry-employee",
+        "career-local-government-administrative-employee",
+        "career-postal-operations-employee"
+      ],
+      "tags": [
+        "government",
+        "Field observation",
+        "physical readiness"
+      ],
+      "seo": {
+        "meta_title": "Forest guard and field-support route",
+        "meta_description": "Support protection and monitoring of forest resources."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-forest-service-officer",
+      "title": "Forest-service officer",
+      "sector_id": "government",
+      "what_you_do": "Manage forest, wildlife and related public responsibilities.",
+      "entry_pathway_ids": [
+        "route-govscience"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govscience",
+          "eligibility": "Specified science, mathematics, economics, statistics or other subject qualification, often postgraduate.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Ecology",
+        "administration",
+        "field judgment"
+      ],
+      "scope_today": "Indian Forest Service and state forest routes have their own subject eligibility and medical requirements.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-central-bank-and-regulatory-officer-route",
+        "career-government-economic-service-professional",
+        "career-government-scientific-and-technical-assistant"
+      ],
+      "tags": [
+        "government",
+        "Ecology",
+        "administration"
+      ],
+      "seo": {
+        "meta_title": "Forest-service officer",
+        "meta_description": "Manage forest, wildlife and related public responsibilities."
+      },
+      "alternative_names": [
+        "Indian Forest Service",
+        "IFoS route"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-government-audit-and-accounts-officer-route",
+      "title": "Government audit and accounts officer route",
+      "sector_id": "government",
+      "what_you_do": "Support public audit or government accounting in the allocated service.",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-upsc",
+          "eligibility": "Recognized degree and service-specific nationality, age, attempt, medical and other conditions.",
+          "typical_time": "Degree first, then competitive selection; preparation time is variable."
+        }
+      ],
+      "useful_skills": [
+        "Public finance",
+        "audit reasoning",
+        "documentation"
+      ],
+      "scope_today": "Audit and civil accounts are distinct services; do not assume one universal job or promotion ladder.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Selection does not guarantee the preferred service, cadre or posting. This is not direct employment after Class 12."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-administrative-civil-service-officer",
+        "career-diplomatic-service-officer",
+        "career-government-information-service-officer"
+      ],
+      "tags": [
+        "government",
+        "Public finance",
+        "audit reasoning"
+      ],
+      "seo": {
+        "meta_title": "Government audit and accounts officer route",
+        "meta_description": "Support public audit or government accounting in the allocated service."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-government-auditor",
+      "title": "Government auditor",
+      "sector_id": "government",
+      "what_you_do": "Check public transactions and maintain audit working records.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Accounting",
+        "evidence",
+        "reporting"
+      ],
+      "scope_today": "Recruitment qualification and departmental rules apply; not the same as statutory private audit practice.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-assistant-section-officer",
+        "career-central-bank-and-regulatory-officer-route",
+        "career-labour-and-social-security-administration-route"
+      ],
+      "tags": [
+        "government",
+        "Accounting",
+        "evidence"
+      ],
+      "seo": {
+        "meta_title": "Government auditor",
+        "meta_description": "Check public transactions and maintain audit working records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-government-clerical-and-data-entry-employee",
+      "title": "Government clerical and data-entry employee",
+      "sector_id": "government",
+      "what_you_do": "Maintain official records, correspondence and computer-based transactions.",
+      "entry_pathway_ids": [
+        "route-gov12"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-gov12",
+          "eligibility": "Class 12 or equivalent plus any prescribed subjects, typing, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Typing",
+        "office software",
+        "accuracy"
+      ],
+      "scope_today": "Post-specific typing/data-entry conditions apply; routine work faces increasing digital automation.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-railway-commercial-and-ticketing-professional",
+        "career-forest-guard-and-field-support-route",
+        "career-local-government-administrative-employee"
+      ],
+      "tags": [
+        "government",
+        "Typing",
+        "office software"
+      ],
+      "seo": {
+        "meta_title": "Government clerical and data-entry employee",
+        "meta_description": "Maintain official records, correspondence and computer-based transactions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-government-economic-service-professional",
+      "title": "Government economic-service professional",
+      "sector_id": "government",
+      "what_you_do": "Analyse economic policy and public economic information.",
+      "entry_pathway_ids": [
+        "route-govscience"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govscience",
+          "eligibility": "Specified science, mathematics, economics, statistics or other subject qualification, often postgraduate.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Economics",
+        "econometrics",
+        "writing"
+      ],
+      "scope_today": "Entry often requires specified postgraduate economics education and a separate selection route.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-central-bank-and-regulatory-officer-route",
+        "career-forest-service-officer",
+        "career-government-scientific-and-technical-assistant"
+      ],
+      "tags": [
+        "government",
+        "Economics",
+        "econometrics"
+      ],
+      "seo": {
+        "meta_title": "Government economic-service professional",
+        "meta_description": "Analyse economic policy and public economic information."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-government-engineering-services-officer",
+      "title": "Government engineering-services officer",
+      "sector_id": "government",
+      "what_you_do": "Manage technical public works or systems in the appointed service.",
+      "entry_pathway_ids": [
+        "route-govtech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govtech",
+          "eligibility": "The prescribed engineering diploma or degree in an accepted branch; experience may also be required.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Engineering",
+        "technical writing",
+        "public accountability"
+      ],
+      "scope_today": "Specified engineering branch and selection conditions apply; not every diploma qualifies for officer-level entry.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-public-sector-enterprise-engineer",
+        "career-government-scientific-and-technical-assistant",
+        "career-railway-locomotive-pilot-progression-route"
+      ],
+      "tags": [
+        "government",
+        "Engineering",
+        "technical writing"
+      ],
+      "seo": {
+        "meta_title": "Government engineering-services officer",
+        "meta_description": "Manage technical public works or systems in the appointed service."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-government-information-service-officer",
+      "title": "Government information-service officer",
+      "sector_id": "government",
+      "what_you_do": "Manage assigned government communication and public-information work.",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-upsc",
+          "eligibility": "Recognized degree and service-specific nationality, age, attempt, medical and other conditions.",
+          "typical_time": "Degree first, then competitive selection; preparation time is variable."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "media understanding",
+        "communication"
+      ],
+      "scope_today": "Different from independent journalism; service allocation and departmental duties govern the role.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Selection does not guarantee the preferred service, cadre or posting. This is not direct employment after Class 12."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-administrative-civil-service-officer",
+        "career-diplomatic-service-officer",
+        "career-government-audit-and-accounts-officer-route"
+      ],
+      "tags": [
+        "government",
+        "Writing",
+        "media understanding"
+      ],
+      "seo": {
+        "meta_title": "Government information-service officer",
+        "meta_description": "Manage assigned government communication and public-information work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-government-scientific-and-technical-assistant",
+      "title": "Government scientific and technical assistant",
+      "sector_id": "government",
+      "what_you_do": "Support laboratory, survey or scientific departmental work.",
+      "entry_pathway_ids": [
+        "route-govscience",
+        "route-govtech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govscience",
+          "eligibility": "Specified science, mathematics, economics, statistics or other subject qualification, often postgraduate.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-govtech",
+          "eligibility": "The prescribed engineering diploma or degree in an accepted branch; experience may also be required.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Measurement",
+        "technical methods",
+        "documentation"
+      ],
+      "scope_today": "Qualifications are discipline-specific; a generic science label is not enough for every appointment.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-central-bank-and-regulatory-officer-route",
+        "career-forest-service-officer",
+        "career-government-economic-service-professional"
+      ],
+      "tags": [
+        "government",
+        "Measurement",
+        "technical methods"
+      ],
+      "seo": {
+        "meta_title": "Government scientific and technical assistant",
+        "meta_description": "Support laboratory, survey or scientific departmental work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ips-officer",
+      "title": "IPS officer",
+      "sector_id": "government",
+      "what_you_do": "Lead assigned police and security responsibilities.",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-upsc",
+          "eligibility": "Recognized degree and service-specific nationality, age, attempt, medical and other conditions.",
+          "typical_time": "Degree first, then competitive selection; preparation time is variable."
+        }
+      ],
+      "useful_skills": [
+        "Leadership",
+        "law",
+        "operational judgment"
+      ],
+      "scope_today": "Service allocation and medical suitability apply; preferred state cadre is not guaranteed.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Selection does not guarantee the preferred service, cadre or posting. This is not direct employment after Class 12."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-administrative-civil-service-officer",
+        "career-diplomatic-service-officer",
+        "career-government-audit-and-accounts-officer-route"
+      ],
+      "tags": [
+        "government",
+        "Leadership",
+        "law"
+      ],
+      "seo": {
+        "meta_title": "IPS officer",
+        "meta_description": "Lead assigned police and security responsibilities."
+      },
+      "alternative_names": [
+        "Indian Police Service"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-labour-and-social-security-administration-route",
+      "title": "Labour and social-security administration route",
+      "sector_id": "government",
+      "what_you_do": "Support administration of employment or social-security legislation.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Legal reading",
+        "accounts",
+        "communication"
+      ],
+      "scope_today": "Recruitment and experience conditions vary; do not assume one permanent annual examination.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-police-sub-inspector",
+        "career-railway-station-master",
+        "career-assistant-section-officer"
+      ],
+      "tags": [
+        "government",
+        "Legal reading",
+        "accounts"
+      ],
+      "seo": {
+        "meta_title": "Labour and social-security administration route",
+        "meta_description": "Support administration of employment or social-security legislation."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-local-government-administrative-employee",
+      "title": "Local-government administrative employee",
+      "sector_id": "government",
+      "what_you_do": "Support municipal or district administration and public services.",
+      "entry_pathway_ids": [
+        "route-govgrad",
+        "route-gov12"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-gov12",
+          "eligibility": "Class 12 or equivalent plus any prescribed subjects, typing, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Records",
+        "language",
+        "public communication"
+      ],
+      "scope_today": "Qualification and duties differ by post; local-body service rules need separate checking.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-postal-operations-employee",
+        "career-railway-commercial-and-ticketing-professional",
+        "career-assistant-section-officer"
+      ],
+      "tags": [
+        "government",
+        "Records",
+        "language"
+      ],
+      "seo": {
+        "meta_title": "Local-government administrative employee",
+        "meta_description": "Support municipal or district administration and public services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-maharashtra-state-service-officer",
+      "title": "Maharashtra state-service officer",
+      "sector_id": "government",
+      "what_you_do": "Work in an allocated Maharashtra administrative or allied state-service post.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Marathi",
+        "governance",
+        "answer writing"
+      ],
+      "scope_today": "MPSC route and post-specific conditions apply; the included post list and examination scheme can change.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-assistant-section-officer",
+        "career-central-bank-and-regulatory-officer-route",
+        "career-government-auditor"
+      ],
+      "tags": [
+        "government",
+        "Marathi",
+        "governance"
+      ],
+      "seo": {
+        "meta_title": "Maharashtra state-service officer",
+        "meta_description": "Work in an allocated Maharashtra administrative or allied state-service post."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-police-constable",
+      "title": "Police constable",
+      "sector_id": "government",
+      "what_you_do": "Perform assigned policing, patrol and public-safety duties.",
+      "entry_pathway_ids": [
+        "route-police"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-police",
+          "eligibility": "School or graduate qualification depending on constable, sub-inspector or officer route; prescribed physical/medical conditions.",
+          "typical_time": "Qualifying education plus selection, training and probation."
+        }
+      ],
+      "useful_skills": [
+        "Discipline",
+        "communication",
+        "physical readiness"
+      ],
+      "scope_today": "School qualification and fitness requirements vary by force and post; use the applicable rules.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Rank-specific rules apply. No numeric physical standard is assumed universal across services or entry routes."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-police-sub-inspector",
+        "career-administrative-civil-service-officer",
+        "career-diplomatic-service-officer"
+      ],
+      "tags": [
+        "government",
+        "Discipline",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Police constable",
+        "meta_description": "Perform assigned policing, patrol and public-safety duties."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-police-sub-inspector",
+      "title": "Police sub-inspector",
+      "sector_id": "government",
+      "what_you_do": "Carry out assigned supervisory policing and investigation responsibilities.",
+      "entry_pathway_ids": [
+        "route-govgrad",
+        "route-police"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-police",
+          "eligibility": "School or graduate qualification depending on constable, sub-inspector or officer route; prescribed physical/medical conditions.",
+          "typical_time": "Qualifying education plus selection, training and probation."
+        }
+      ],
+      "useful_skills": [
+        "Law",
+        "communication",
+        "physical readiness"
+      ],
+      "scope_today": "Graduate entry and role-specific physical/medical selection must be verified; broad police-route school eligibility is not sufficient.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+        "Rank-specific rules apply. No numeric physical standard is assumed universal across services or entry routes."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-police-constable",
+        "career-labour-and-social-security-administration-route",
+        "career-railway-station-master"
+      ],
+      "tags": [
+        "government",
+        "Law",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Police sub-inspector",
+        "meta_description": "Carry out assigned supervisory policing and investigation responsibilities."
+      },
+      "alternative_names": [
+        "PSI",
+        "SI"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-postal-operations-employee",
+      "title": "Postal operations employee",
+      "sector_id": "government",
+      "what_you_do": "Handle mail processing, delivery or postal customer-service tasks.",
+      "entry_pathway_ids": [
+        "route-gov10",
+        "route-gov12",
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-gov10",
+          "eligibility": "Class 10 or equivalent plus post-specific trade, physical, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-gov12",
+          "eligibility": "Class 12 or equivalent plus any prescribed subjects, typing, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Accuracy",
+        "customer service",
+        "operations"
+      ],
+      "scope_today": "Different postal roles use different education, selection and engagement arrangements; not all are equivalent regular posts.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-local-government-administrative-employee",
+        "career-railway-commercial-and-ticketing-professional",
+        "career-assistant-section-officer"
+      ],
+      "tags": [
+        "government",
+        "Accuracy",
+        "customer service"
+      ],
+      "seo": {
+        "meta_title": "Postal operations employee",
+        "meta_description": "Handle mail processing, delivery or postal customer-service tasks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-public-sector-banking-officer",
+      "title": "Public-sector banking officer",
+      "sector_id": "government",
+      "what_you_do": "Undertake officer responsibilities in the appointed bank.",
+      "entry_pathway_ids": [
+        "route-bank"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-bank",
+          "eligibility": "Degree for many officer/customer-service routes; specialists need the specified education and sometimes experience.",
+          "typical_time": "Degree plus recruitment/training; specialist progression can take longer."
+        }
+      ],
+      "useful_skills": [
+        "Banking",
+        "customer communication",
+        "credit basics"
+      ],
+      "scope_today": "The employer's selection and appointment terms govern; this is not the central civilian pay system.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "IBPS, SBI, RBI and development-finance employers have separate processes; allotment is not final appointment."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-administrative-civil-service-officer",
+        "career-assistant-section-officer",
+        "career-central-bank-and-regulatory-officer-route"
+      ],
+      "tags": [
+        "government",
+        "Banking",
+        "customer communication"
+      ],
+      "seo": {
+        "meta_title": "Public-sector banking officer",
+        "meta_description": "Undertake officer responsibilities in the appointed bank."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-public-sector-enterprise-engineer",
+      "title": "Public-sector enterprise engineer",
+      "sector_id": "government",
+      "what_you_do": "Work in a public enterprise's technical operations or projects.",
+      "entry_pathway_ids": [
+        "route-govtech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govtech",
+          "eligibility": "The prescribed engineering diploma or degree in an accepted branch; experience may also be required.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Engineering",
+        "safety",
+        "project work"
+      ],
+      "scope_today": "GATE is used by some employers, not all; a GATE score is not an appointment guarantee.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-government-engineering-services-officer",
+        "career-railway-locomotive-pilot-progression-route",
+        "career-railway-technician"
+      ],
+      "tags": [
+        "government",
+        "Engineering",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Public-sector enterprise engineer",
+        "meta_description": "Work in a public enterprise's technical operations or projects."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-railway-commercial-and-ticketing-professional",
+      "title": "Railway commercial and ticketing professional",
+      "sector_id": "government",
+      "what_you_do": "Handle passenger, freight or commercial-service processes.",
+      "entry_pathway_ids": [
+        "route-gov12",
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-gov12",
+          "eligibility": "Class 12 or equivalent plus any prescribed subjects, typing, skill or other conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Customer service",
+        "accuracy",
+        "computer systems"
+      ],
+      "scope_today": "School and graduate posts have different titles and rules; verify the exact post qualification.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-local-government-administrative-employee",
+        "career-postal-operations-employee",
+        "career-government-clerical-and-data-entry-employee"
+      ],
+      "tags": [
+        "government",
+        "Customer service",
+        "accuracy"
+      ],
+      "seo": {
+        "meta_title": "Railway commercial and ticketing professional",
+        "meta_description": "Handle passenger, freight or commercial-service processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-railway-locomotive-pilot-progression-route",
+      "title": "Railway locomotive pilot progression route",
+      "sector_id": "government",
+      "what_you_do": "Train for locomotive operation through the applicable technical entry route.",
+      "entry_pathway_ids": [
+        "route-govtech",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govtech",
+          "eligibility": "The prescribed engineering diploma or degree in an accepted branch; experience may also be required.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Technical aptitude",
+        "safety",
+        "attention"
+      ],
+      "scope_today": "Assistant-level recruitment can require specified trade/diploma qualifications and strict medical standards; progression is conditional.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc",
+        "dgt",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-railway-technician",
+        "career-public-sector-enterprise-engineer",
+        "career-government-engineering-services-officer"
+      ],
+      "tags": [
+        "government",
+        "Technical aptitude",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Railway locomotive pilot progression route",
+        "meta_description": "Train for locomotive operation through the applicable technical entry route."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-railway-station-master",
+      "title": "Railway station master",
+      "sector_id": "government",
+      "what_you_do": "Coordinate safe station operations within railway rules.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Operational discipline",
+        "communication",
+        "attention"
+      ],
+      "scope_today": "Check the actual recruitment route, aptitude and medical standards rather than assuming an old NTPC pattern.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-labour-and-social-security-administration-route",
+        "career-police-sub-inspector",
+        "career-assistant-section-officer"
+      ],
+      "tags": [
+        "government",
+        "Operational discipline",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Railway station master",
+        "meta_description": "Coordinate safe station operations within railway rules."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-railway-technician",
+      "title": "Railway technician",
+      "sector_id": "government",
+      "what_you_do": "Maintain specified railway equipment and systems.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-govtech"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-govtech",
+          "eligibility": "The prescribed engineering diploma or degree in an accepted branch; experience may also be required.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Technical maintenance",
+        "safety",
+        "troubleshooting"
+      ],
+      "scope_today": "Accepted trade and equipment category matter; one ITI certificate does not cover all technician posts.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "dgt",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-railway-locomotive-pilot-progression-route",
+        "career-public-sector-enterprise-engineer",
+        "career-government-engineering-services-officer"
+      ],
+      "tags": [
+        "government",
+        "Technical maintenance",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Railway technician",
+        "meta_description": "Maintain specified railway equipment and systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-railway-train-manager",
+      "title": "Railway train manager",
+      "sector_id": "government",
+      "what_you_do": "Perform assigned operational and train-running responsibilities.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Safety",
+        "coordination",
+        "records"
+      ],
+      "scope_today": "Shift work, mobility and safety-critical medical requirements can shape suitability.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-assistant-section-officer",
+        "career-central-bank-and-regulatory-officer-route",
+        "career-government-auditor"
+      ],
+      "tags": [
+        "government",
+        "Safety",
+        "coordination"
+      ],
+      "seo": {
+        "meta_title": "Railway train manager",
+        "meta_description": "Perform assigned operational and train-running responsibilities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-revenue-service-officer",
+      "title": "Revenue service officer",
+      "sector_id": "government",
+      "what_you_do": "Administer direct or indirect tax under the allocated service.",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-upsc",
+          "eligibility": "Recognized degree and service-specific nationality, age, attempt, medical and other conditions.",
+          "typical_time": "Degree first, then competitive selection; preparation time is variable."
+        }
+      ],
+      "useful_skills": [
+        "Tax administration",
+        "analysis",
+        "integrity"
+      ],
+      "scope_today": "Officer entry differs from inspector recruitment; powers and duties attach to the actual post.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Selection does not guarantee the preferred service, cadre or posting. This is not direct employment after Class 12."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-administrative-civil-service-officer",
+        "career-diplomatic-service-officer",
+        "career-government-audit-and-accounts-officer-route"
+      ],
+      "tags": [
+        "government",
+        "Tax administration",
+        "analysis"
+      ],
+      "seo": {
+        "meta_title": "Revenue service officer",
+        "meta_description": "Administer direct or indirect tax under the allocated service."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-statistical-officer-and-investigator-route",
+      "title": "Statistical officer and investigator route",
+      "sector_id": "government",
+      "what_you_do": "Collect, analyse and interpret government statistical information.",
+      "entry_pathway_ids": [
+        "route-govscience"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govscience",
+          "eligibility": "Specified science, mathematics, economics, statistics or other subject qualification, often postgraduate.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Statistics",
+        "data analysis",
+        "survey methods"
+      ],
+      "scope_today": "Specified statistics/mathematics qualifications matter; ordinary graduation is not sufficient for every post.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-central-bank-and-regulatory-officer-route",
+        "career-forest-service-officer",
+        "career-government-economic-service-professional"
+      ],
+      "tags": [
+        "government",
+        "Statistics",
+        "data analysis"
+      ],
+      "seo": {
+        "meta_title": "Statistical officer and investigator route",
+        "meta_description": "Collect, analyse and interpret government statistical information."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-tax-inspector",
+      "title": "Tax inspector",
+      "sector_id": "government",
+      "what_you_do": "Perform assigned tax-administration and verification work.",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-govgrad",
+          "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+          "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration."
+        }
+      ],
+      "useful_skills": [
+        "Numerical analysis",
+        "documentation",
+        "legal reading"
+      ],
+      "scope_today": "Central and state routes differ; field, physical and post-specific requirements must be checked.",
+      "scope_context_id": "government",
+      "future_direction": "Digital administration changes routine processing. Clear writing, technical competence, integrity and public-service judgment remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route."
+      ],
+      "source_ids": [
+        "upsc",
+        "ssc",
+        "mpsc",
+        "ibps",
+        "police"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-assistant-section-officer",
+        "career-central-bank-and-regulatory-officer-route",
+        "career-government-auditor"
+      ],
+      "tags": [
+        "government",
+        "Numerical analysis",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Tax inspector",
+        "meta_description": "Perform assigned tax-administration and verification work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

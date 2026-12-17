@@ -1,0 +1,2243 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "engineering",
+    "title": "Engineering, manufacturing and the built environment",
+    "scope_context": "Engineering work ranges from design and production to maintenance and field execution. Branch choice matters less than competence and the actual job requirements.",
+    "typical_workplaces": [
+      "Factories",
+      "Engineering consultancies",
+      "Infrastructure projects",
+      "Product development teams",
+      "Testing laboratories"
+    ],
+    "technology_and_future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+    "source_ids": [
+      "ncs",
+      "ism",
+      "nqr"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-aerospace-engineer",
+      "title": "Aerospace engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Analyse and develop aircraft or spacecraft structures and systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Aerodynamics",
+        "structures",
+        "simulation"
+      ],
+      "scope_today": "Aerospace is specialized; a degree does not provide pilot or aircraft-maintenance licensing.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-rf-and-antenna-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Aerodynamics",
+        "structures"
+      ],
+      "seo": {
+        "meta_title": "Aerospace engineer",
+        "meta_description": "Analyse and develop aircraft or spacecraft structures and systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-architect",
+      "title": "Architect",
+      "sector_id": "engineering",
+      "what_you_do": "Design buildings and coordinate spatial, technical and regulatory requirements.",
+      "entry_pathway_ids": [
+        "route-architecture"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-architecture",
+          "eligibility": "Accepted school/diploma subject combination and applicable aptitude/admission requirements.",
+          "typical_time": "BArch normally 5 years, followed by applicable registration."
+        }
+      ],
+      "useful_skills": [
+        "Design",
+        "building technology",
+        "communication"
+      ],
+      "scope_today": "Professional registration is important; a design portfolio does not replace recognized architectural education.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check current COA subject rules, aptitude requirements and registration; an interior-design certificate does not authorize use of architect title."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "coa"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bim-coordinator",
+        "career-aerospace-engineer",
+        "career-automotive-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Design",
+        "building technology"
+      ],
+      "seo": {
+        "meta_title": "Architect",
+        "meta_description": "Design buildings and coordinate spatial, technical and regulatory requirements."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-automotive-engineer",
+      "title": "Automotive engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop and validate vehicle structures, systems or powertrains.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Vehicle dynamics",
+        "design",
+        "testing"
+      ],
+      "scope_today": "Electrification changes the skill mix; automotive engineering differs from vehicle-repair trade training.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-polymer-and-plastics-engineer",
+        "career-power-electronics-engineer",
+        "career-water-resources-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Vehicle dynamics",
+        "design"
+      ],
+      "seo": {
+        "meta_title": "Automotive engineer",
+        "meta_description": "Develop and validate vehicle structures, systems or powertrains."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-bim-coordinator",
+      "title": "BIM coordinator",
+      "sector_id": "engineering",
+      "what_you_do": "Coordinate building models and detect design-interface conflicts.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-architecture",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-architecture",
+          "eligibility": "Accepted school/diploma subject combination and applicable aptitude/admission requirements.",
+          "typical_time": "BArch normally 5 years, followed by applicable registration."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "BIM tools",
+        "coordination",
+        "construction drawings"
+      ],
+      "scope_today": "Usually strengthens an existing building discipline; software training alone is not full engineering qualification.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Check current COA subject rules, aptitude requirements and registration; an interior-design certificate does not authorize use of architect title.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc",
+        "coa",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-construction-site-engineer",
+        "career-industrial-automation-engineer",
+        "career-industrial-quality-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "BIM tools",
+        "coordination"
+      ],
+      "seo": {
+        "meta_title": "BIM coordinator",
+        "meta_description": "Coordinate building models and detect design-interface conflicts."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-biomedical-engineer",
+      "title": "Biomedical engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop, test or support medical devices and equipment.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Electronics",
+        "biomechanics",
+        "device safety"
+      ],
+      "scope_today": "Clinical context and compliance matter; this engineering route does not confer medical-practice rights.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-chip-packaging-and-test-engineer",
+        "career-vlsi-design-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Electronics",
+        "biomechanics"
+      ],
+      "seo": {
+        "meta_title": "Biomedical engineer",
+        "meta_description": "Develop, test or support medical devices and equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ceramics-and-glass-technologist",
+      "title": "Ceramics and glass technologist",
+      "sector_id": "engineering",
+      "what_you_do": "Develop and control ceramic or glass products and processes.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Materials chemistry",
+        "furnaces",
+        "quality"
+      ],
+      "scope_today": "Specialized manufacturing work; practical process experience strengthens a science or engineering foundation.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-industrial-safety-professional",
+        "career-materials-and-metallurgical-engineer",
+        "career-polymer-and-plastics-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Materials chemistry",
+        "furnaces"
+      ],
+      "seo": {
+        "meta_title": "Ceramics and glass technologist",
+        "meta_description": "Develop and control ceramic or glass products and processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-chemical-process-engineer",
+      "title": "Chemical process engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design and improve chemical manufacturing processes.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Thermodynamics",
+        "process simulation",
+        "safety"
+      ],
+      "scope_today": "Plant safety and operating knowledge matter; roles are concentrated in relevant industries.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-electrical-power-engineer",
+        "career-mining-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Thermodynamics",
+        "process simulation"
+      ],
+      "seo": {
+        "meta_title": "Chemical process engineer",
+        "meta_description": "Design and improve chemical manufacturing processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-chip-packaging-and-test-engineer",
+      "title": "Chip packaging and test engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop chip packaging, assembly or electrical test processes.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Electronics",
+        "thermal analysis",
+        "test engineering"
+      ],
+      "scope_today": "Relevant across semiconductor assembly/testing; plant quality and yield responsibilities require practical preparation.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biomedical-engineer",
+        "career-vlsi-design-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Electronics",
+        "thermal analysis"
+      ],
+      "seo": {
+        "meta_title": "Chip packaging and test engineer",
+        "meta_description": "Develop chip packaging, assembly or electrical test processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-civil-structural-engineer",
+      "title": "Civil structural engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Analyse and design safe load-bearing structures.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Structural analysis",
+        "design codes",
+        "detailing"
+      ],
+      "scope_today": "Professional responsibility and competence matter; advanced design often needs experience or postgraduate study.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Structural analysis",
+        "design codes"
+      ],
+      "seo": {
+        "meta_title": "Civil structural engineer",
+        "meta_description": "Analyse and design safe load-bearing structures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-construction-site-engineer",
+      "title": "Construction site engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Coordinate execution, measurements and quality at construction sites.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Drawings",
+        "site planning",
+        "quality checks"
+      ],
+      "scope_today": "Diploma and degree responsibilities differ; field mobility and contractor coordination are common.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bim-coordinator",
+        "career-industrial-automation-engineer",
+        "career-industrial-quality-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Drawings",
+        "site planning"
+      ],
+      "seo": {
+        "meta_title": "Construction site engineer",
+        "meta_description": "Coordinate execution, measurements and quality at construction sites."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-electrical-power-engineer",
+      "title": "Electrical power engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design and maintain electrical generation, distribution or utilization systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Power systems",
+        "protection",
+        "safety"
+      ],
+      "scope_today": "Utilities and industry need reliable power; sanctioned duties and electrical authorizations are role-specific.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-chemical-process-engineer",
+        "career-mining-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Power systems",
+        "protection"
+      ],
+      "seo": {
+        "meta_title": "Electrical power engineer",
+        "meta_description": "Design and maintain electrical generation, distribution or utilization systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-electronics-design-engineer",
+      "title": "Electronics design engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design electronic circuits and validate their operation.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Analog electronics",
+        "PCB design",
+        "measurement"
+      ],
+      "scope_today": "Practical laboratory skills and debug ability matter; simulations alone rarely establish production readiness.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-quantity-surveyor",
+        "career-aerospace-engineer",
+        "career-automotive-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Analog electronics",
+        "PCB design"
+      ],
+      "seo": {
+        "meta_title": "Electronics design engineer",
+        "meta_description": "Design electronic circuits and validate their operation."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-embedded-systems-engineer",
+      "title": "Embedded systems engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop software and electronics inside physical products.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "C/C++",
+        "microcontrollers",
+        "debugging"
+      ],
+      "scope_today": "Connected devices need reliable low-level systems; hardware interaction distinguishes this from ordinary app coding.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-semiconductor-verification-engineer",
+        "career-aerospace-engineer",
+        "career-automotive-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "C/C++",
+        "microcontrollers"
+      ],
+      "seo": {
+        "meta_title": "Embedded systems engineer",
+        "meta_description": "Develop software and electronics inside physical products."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-geotechnical-engineer",
+      "title": "Geotechnical engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Investigate ground conditions and design foundation solutions.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Soil mechanics",
+        "field investigation",
+        "analysis"
+      ],
+      "scope_today": "Usually benefits from civil-engineering specialization; site data quality directly affects design decisions.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Soil mechanics",
+        "field investigation"
+      ],
+      "seo": {
+        "meta_title": "Geotechnical engineer",
+        "meta_description": "Investigate ground conditions and design foundation solutions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-automation-engineer",
+      "title": "Industrial automation engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Configure control systems for manufacturing and process plants.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "PLC",
+        "SCADA",
+        "instrumentation"
+      ],
+      "scope_today": "Commissioning and maintenance can require travel, plant safety and hands-on troubleshooting.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bim-coordinator",
+        "career-construction-site-engineer",
+        "career-industrial-quality-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "PLC",
+        "SCADA"
+      ],
+      "seo": {
+        "meta_title": "Industrial automation engineer",
+        "meta_description": "Configure control systems for manufacturing and process plants."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-engineer",
+      "title": "Industrial engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Improve workflow, capacity and resource use in operations.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Operations research",
+        "work study",
+        "data analysis"
+      ],
+      "scope_today": "Applicable across manufacturing and services; real process improvements matter more than generic efficiency claims.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Operations research",
+        "work study"
+      ],
+      "seo": {
+        "meta_title": "Industrial engineer",
+        "meta_description": "Improve workflow, capacity and resource use in operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-quality-engineer",
+      "title": "Industrial quality engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Investigate defects and improve process/product quality.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Metrology",
+        "statistics",
+        "root-cause analysis"
+      ],
+      "scope_today": "Quality work needs evidence and process understanding, not only audit terminology.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bim-coordinator",
+        "career-construction-site-engineer",
+        "career-industrial-automation-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Metrology",
+        "statistics"
+      ],
+      "seo": {
+        "meta_title": "Industrial quality engineer",
+        "meta_description": "Investigate defects and improve process/product quality."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-safety-professional",
+      "title": "Industrial safety professional",
+      "sector_id": "engineering",
+      "what_you_do": "Assess industrial hazards and support safe working systems.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Risk assessment",
+        "incident analysis",
+        "safety procedures"
+      ],
+      "scope_today": "Statutory safety-officer posts can require specified qualifications and experience beyond a short certificate.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ceramics-and-glass-technologist",
+        "career-materials-and-metallurgical-engineer",
+        "career-polymer-and-plastics-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Risk assessment",
+        "incident analysis"
+      ],
+      "seo": {
+        "meta_title": "Industrial safety professional",
+        "meta_description": "Assess industrial hazards and support safe working systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-instrumentation-engineer",
+      "title": "Instrumentation engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Measure and control physical variables in industrial systems.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Sensors",
+        "calibration",
+        "process control"
+      ],
+      "scope_today": "Applicable to process plants and laboratories; safety and calibration traceability are important.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bim-coordinator",
+        "career-construction-site-engineer",
+        "career-industrial-automation-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Sensors",
+        "calibration"
+      ],
+      "seo": {
+        "meta_title": "Instrumentation engineer",
+        "meta_description": "Measure and control physical variables in industrial systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-materials-and-metallurgical-engineer",
+      "title": "Materials and metallurgical engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Select and improve metals, polymers or other engineering materials.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Materials testing",
+        "processing",
+        "failure analysis"
+      ],
+      "scope_today": "Materials expertise supports manufacturing; specialized testing experience can be important for entry.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ceramics-and-glass-technologist",
+        "career-industrial-safety-professional",
+        "career-polymer-and-plastics-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Materials testing",
+        "processing"
+      ],
+      "seo": {
+        "meta_title": "Materials and metallurgical engineer",
+        "meta_description": "Select and improve metals, polymers or other engineering materials."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mechanical-design-engineer",
+      "title": "Mechanical design engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design components and assemblies for machines and products.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "CAD",
+        "mechanics",
+        "tolerancing"
+      ],
+      "scope_today": "Design roles require manufacturable solutions and technical calculations, not CAD commands alone.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-robotics-engineer",
+        "career-aerospace-engineer",
+        "career-automotive-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "CAD",
+        "mechanics"
+      ],
+      "seo": {
+        "meta_title": "Mechanical design engineer",
+        "meta_description": "Design components and assemblies for machines and products."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mechatronics-engineer",
+      "title": "Mechatronics engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Integrate mechanical systems, electronics and control software.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Mechanisms",
+        "sensors",
+        "control systems"
+      ],
+      "scope_today": "Automation creates cross-disciplinary work; competence in integration is more important than a fashionable degree name.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Mechanisms",
+        "sensors"
+      ],
+      "seo": {
+        "meta_title": "Mechatronics engineer",
+        "meta_description": "Integrate mechanical systems, electronics and control software."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-mining-engineer",
+      "title": "Mining engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Plan safe extraction and operation of mineral resources.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Mining methods",
+        "safety",
+        "planning"
+      ],
+      "scope_today": "Remote-site work and statutory competency requirements can apply; examine actual role conditions.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-chemical-process-engineer",
+        "career-electrical-power-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Mining methods",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Mining engineer",
+        "meta_description": "Plan safe extraction and operation of mineral resources."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-petroleum-engineer",
+      "title": "Petroleum engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Support exploration, drilling or production of hydrocarbons.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Reservoir concepts",
+        "fluids",
+        "operations"
+      ],
+      "scope_today": "A geographically concentrated and cyclical industry; energy transition does not eliminate operating responsibilities.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Reservoir concepts",
+        "fluids"
+      ],
+      "seo": {
+        "meta_title": "Petroleum engineer",
+        "meta_description": "Support exploration, drilling or production of hydrocarbons."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-polymer-and-plastics-engineer",
+      "title": "Polymer and plastics engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop polymer products and processing methods.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Polymer science",
+        "moulding",
+        "testing"
+      ],
+      "scope_today": "Material performance and environmental compliance increasingly shape product and process decisions.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ceramics-and-glass-technologist",
+        "career-industrial-safety-professional",
+        "career-materials-and-metallurgical-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Polymer science",
+        "moulding"
+      ],
+      "seo": {
+        "meta_title": "Polymer and plastics engineer",
+        "meta_description": "Develop polymer products and processing methods."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-power-electronics-engineer",
+      "title": "Power electronics engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop converters, drives and electronic power-control systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Circuit design",
+        "control",
+        "testing"
+      ],
+      "scope_today": "Relevant to energy and electrified products; hardware validation is a major entry barrier.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-engineer",
+        "career-polymer-and-plastics-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Circuit design",
+        "control"
+      ],
+      "seo": {
+        "meta_title": "Power electronics engineer",
+        "meta_description": "Develop converters, drives and electronic power-control systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-production-engineer",
+      "title": "Production engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Plan and improve manufacturing processes and shop-floor output.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Process planning",
+        "quality",
+        "problem solving"
+      ],
+      "scope_today": "Factory exposure and production discipline are valuable; work can involve shifts and plant locations.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ceramics-and-glass-technologist",
+        "career-textile-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Process planning",
+        "quality"
+      ],
+      "seo": {
+        "meta_title": "Production engineer",
+        "meta_description": "Plan and improve manufacturing processes and shop-floor output."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-quantity-surveyor",
+      "title": "Quantity surveyor",
+      "sector_id": "engineering",
+      "what_you_do": "Measure construction quantities and manage cost documentation.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Estimation",
+        "contracts",
+        "measurement"
+      ],
+      "scope_today": "Practical construction knowledge and contract literacy distinguish reliable cost work.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bim-coordinator",
+        "career-construction-site-engineer",
+        "career-industrial-automation-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Estimation",
+        "contracts"
+      ],
+      "seo": {
+        "meta_title": "Quantity surveyor",
+        "meta_description": "Measure construction quantities and manage cost documentation."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-reliability-and-maintenance-engineer",
+      "title": "Reliability and maintenance engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Reduce equipment failures and plan dependable plant maintenance.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Diagnostics",
+        "maintenance planning",
+        "reliability"
+      ],
+      "scope_today": "Relevant wherever downtime is costly; operational experience and safe practice are valuable.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bim-coordinator",
+        "career-construction-site-engineer",
+        "career-industrial-automation-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Diagnostics",
+        "maintenance planning"
+      ],
+      "seo": {
+        "meta_title": "Reliability and maintenance engineer",
+        "meta_description": "Reduce equipment failures and plan dependable plant maintenance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-rf-and-antenna-engineer",
+      "title": "RF and antenna engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design radio-frequency circuits, antennas and wireless links.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Electromagnetics",
+        "RF measurement",
+        "simulation"
+      ],
+      "scope_today": "A specialist engineering field with demanding laboratory and mathematical requirements.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Electromagnetics",
+        "RF measurement"
+      ],
+      "seo": {
+        "meta_title": "RF and antenna engineer",
+        "meta_description": "Design radio-frequency circuits, antennas and wireless links."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-robotics-engineer",
+      "title": "Robotics engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop and integrate robots for practical tasks.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Controls",
+        "programming",
+        "mechanics"
+      ],
+      "scope_today": "Specialized roles are concentrated in relevant employers; strong hardware and software foundations are needed.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-mechanical-design-engineer",
+        "career-aerospace-engineer",
+        "career-automotive-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Controls",
+        "programming"
+      ],
+      "seo": {
+        "meta_title": "Robotics engineer",
+        "meta_description": "Develop and integrate robots for practical tasks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-semiconductor-process-engineer",
+      "title": "Semiconductor process engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop or control fabrication and materials-processing steps.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Materials",
+        "process control",
+        "cleanroom discipline"
+      ],
+      "scope_today": "Jobs depend on actual facilities and specialized training; announcements are not guaranteed local vacancies.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ceramics-and-glass-technologist",
+        "career-industrial-safety-professional",
+        "career-materials-and-metallurgical-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Materials",
+        "process control"
+      ],
+      "seo": {
+        "meta_title": "Semiconductor process engineer",
+        "meta_description": "Develop or control fabrication and materials-processing steps."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-semiconductor-verification-engineer",
+      "title": "Semiconductor verification engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Check chip designs against specifications before fabrication.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "SystemVerilog",
+        "verification methods",
+        "debugging"
+      ],
+      "scope_today": "Distinct from fabrication work; employers assess verification depth rather than a brief chip-design certificate.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-embedded-systems-engineer",
+        "career-aerospace-engineer",
+        "career-automotive-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "SystemVerilog",
+        "verification methods"
+      ],
+      "seo": {
+        "meta_title": "Semiconductor verification engineer",
+        "meta_description": "Check chip designs against specifications before fabrication."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-telecommunications-engineer",
+      "title": "Telecommunications engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design and operate communication networks and radio systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Signals",
+        "RF",
+        "network planning"
+      ],
+      "scope_today": "Network evolution changes tools; field work, measurement and operations competence remain useful.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Signals",
+        "RF"
+      ],
+      "seo": {
+        "meta_title": "Telecommunications engineer",
+        "meta_description": "Design and operate communication networks and radio systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-textile-engineer",
+      "title": "Textile engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Improve textile materials, processing and manufacturing quality.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Fibres",
+        "process control",
+        "quality"
+      ],
+      "scope_today": "Technical textiles and automation change work; manufacturing knowledge remains important.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-ceramics-and-glass-technologist",
+        "career-instrumentation-engineer",
+        "career-production-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Fibres",
+        "process control"
+      ],
+      "seo": {
+        "meta_title": "Textile engineer",
+        "meta_description": "Improve textile materials, processing and manufacturing quality."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-transportation-engineer",
+      "title": "Transportation engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Plan and design transport infrastructure and movement systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Traffic analysis",
+        "transport planning",
+        "modelling"
+      ],
+      "scope_today": "Public projects and consultancies offer routes; local design standards and data skills matter.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-automotive-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Traffic analysis",
+        "transport planning"
+      ],
+      "seo": {
+        "meta_title": "Transportation engineer",
+        "meta_description": "Plan and design transport infrastructure and movement systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-urban-and-regional-planner",
+      "title": "Urban and regional planner",
+      "sector_id": "engineering",
+      "what_you_do": "Plan land use, transport and settlement development.",
+      "entry_pathway_ids": [
+        "route-planning"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-planning",
+          "eligibility": "Class 12 with accepted subject conditions for BPlan, or relevant degree plus planning specialization.",
+          "typical_time": "BPlan commonly 4 years; postgraduate routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Spatial analysis",
+        "policy",
+        "GIS"
+      ],
+      "scope_today": "Planning combines public policy and technical analysis; statutory and employer requirements vary.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check programme subjects and employer requirements; planning and architecture are distinct qualifications."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-aerospace-engineer",
+        "career-architect",
+        "career-automotive-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Spatial analysis",
+        "policy"
+      ],
+      "seo": {
+        "meta_title": "Urban and regional planner",
+        "meta_description": "Plan land use, transport and settlement development."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-vlsi-design-engineer",
+      "title": "VLSI design engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design digital or analog integrated-circuit functions.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Electronics",
+        "HDL",
+        "verification"
+      ],
+      "scope_today": "A specialized semiconductor route; rigorous fundamentals and substantial design practice are needed.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-biomedical-engineer",
+        "career-chip-packaging-and-test-engineer",
+        "career-aerospace-engineer"
+      ],
+      "tags": [
+        "engineering",
+        "Electronics",
+        "HDL"
+      ],
+      "seo": {
+        "meta_title": "VLSI design engineer",
+        "meta_description": "Design digital or analog integrated-circuit functions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-water-resources-engineer",
+      "title": "Water-resources engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Plan and design water supply, drainage and hydraulic systems.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Hydraulics",
+        "hydrology",
+        "design"
+      ],
+      "scope_today": "Useful across water infrastructure; field conditions and public-service constraints shape work.",
+      "scope_context_id": "engineering",
+      "future_direction": "Automation, simulation, electronics and resource efficiency are changing engineering tasks. Safety, measurement and applied fundamentals remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "ism",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-automotive-engineer",
+        "career-aerospace-engineer",
+        "career-bim-coordinator"
+      ],
+      "tags": [
+        "engineering",
+        "Hydraulics",
+        "hydrology"
+      ],
+      "seo": {
+        "meta_title": "Water-resources engineer",
+        "meta_description": "Plan and design water supply, drainage and hydraulic systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

@@ -1,0 +1,1503 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "media",
+    "title": "Media, communication, film and content",
+    "scope_context": "Media work spans editorial, production and commercial communication. A public platform is a distribution channel, not a guaranteed career or income stream.",
+    "typical_workplaces": [
+      "Newsrooms",
+      "Production companies",
+      "Agencies",
+      "Publishers",
+      "Corporate communication teams",
+      "Independent creators"
+    ],
+    "technology_and_future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+    "source_ids": [
+      "ncs",
+      "nqr"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-advertising-account-professional",
+      "title": "Advertising account professional",
+      "sector_id": "media",
+      "what_you_do": "Coordinate client needs and agency delivery.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Client communication",
+        "planning",
+        "commercial understanding"
+      ],
+      "scope_today": "Progression depends on execution and relationships; account work differs from creative design.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-corporate-communications-professional",
+        "career-public-relations-professional",
+        "career-broadcast-presenter"
+      ],
+      "tags": [
+        "media",
+        "Client communication",
+        "planning"
+      ],
+      "seo": {
+        "meta_title": "Advertising account professional",
+        "meta_description": "Coordinate client needs and agency delivery."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-broadcast-presenter",
+      "title": "Broadcast presenter",
+      "sector_id": "media",
+      "what_you_do": "Present programmes and communicate clearly to audiences.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Speaking",
+        "research",
+        "interviewing"
+      ],
+      "scope_today": "A strong demo and subject understanding help; presentation ability does not substitute for verification.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-podcast-producer",
+        "career-content-editor",
+        "career-copywriter"
+      ],
+      "tags": [
+        "media",
+        "Speaking",
+        "research"
+      ],
+      "seo": {
+        "meta_title": "Broadcast presenter",
+        "meta_description": "Present programmes and communicate clearly to audiences."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cinematographer",
+      "title": "Cinematographer",
+      "sector_id": "media",
+      "what_you_do": "Create a production's visual capture and lighting approach.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Camera operation",
+        "lighting",
+        "visual storytelling"
+      ],
+      "scope_today": "A craft progression route requiring practical production experience and safe equipment handling.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-photographer",
+        "career-film-and-television-director",
+        "career-music-producer"
+      ],
+      "tags": [
+        "media",
+        "Camera operation",
+        "lighting"
+      ],
+      "seo": {
+        "meta_title": "Cinematographer",
+        "meta_description": "Create a production's visual capture and lighting approach."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-content-editor",
+      "title": "Content editor",
+      "sector_id": "media",
+      "what_you_do": "Improve the clarity, consistency and accuracy of published material.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Editing",
+        "verification",
+        "language"
+      ],
+      "scope_today": "AI drafting increases the need for accountable review, but also pressure on routine content budgets.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-journalist-and-reporter",
+        "career-broadcast-presenter",
+        "career-copywriter"
+      ],
+      "tags": [
+        "media",
+        "Editing",
+        "verification"
+      ],
+      "seo": {
+        "meta_title": "Content editor",
+        "meta_description": "Improve the clarity, consistency and accuracy of published material."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-copywriter",
+      "title": "Copywriter",
+      "sector_id": "media",
+      "what_you_do": "Create persuasive written communication for commercial purposes.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "audience understanding",
+        "editing"
+      ],
+      "scope_today": "Routine copy faces automation; strategy, originality and factual discipline improve professional value.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-broadcast-presenter",
+        "career-content-editor",
+        "career-film-and-television-director"
+      ],
+      "tags": [
+        "media",
+        "Writing",
+        "audience understanding"
+      ],
+      "seo": {
+        "meta_title": "Copywriter",
+        "meta_description": "Create persuasive written communication for commercial purposes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-corporate-communications-professional",
+      "title": "Corporate communications professional",
+      "sector_id": "media",
+      "what_you_do": "Coordinate internal and external organizational messaging.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "planning",
+        "stakeholder communication"
+      ],
+      "scope_today": "Often grows through communication experience; judgment and confidentiality matter.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-advertising-account-professional",
+        "career-public-relations-professional",
+        "career-copywriter"
+      ],
+      "tags": [
+        "media",
+        "Writing",
+        "planning"
+      ],
+      "seo": {
+        "meta_title": "Corporate communications professional",
+        "meta_description": "Coordinate internal and external organizational messaging."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-data-journalist",
+      "title": "Data journalist",
+      "sector_id": "media",
+      "what_you_do": "Use data analysis and reporting to explain public-interest questions.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Data analysis",
+        "reporting",
+        "visualisation"
+      ],
+      "scope_today": "Combines journalism and quantitative skill; correlation should not be presented as proof of causation.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-technical-and-educational-content-developer",
+        "career-advertising-account-professional",
+        "career-broadcast-presenter"
+      ],
+      "tags": [
+        "media",
+        "Data analysis",
+        "reporting"
+      ],
+      "seo": {
+        "meta_title": "Data journalist",
+        "meta_description": "Use data analysis and reporting to explain public-interest questions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-digital-marketing-specialist",
+      "title": "Digital marketing specialist",
+      "sector_id": "media",
+      "what_you_do": "Plan and evaluate online marketing activity.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Analytics",
+        "campaign planning",
+        "communication"
+      ],
+      "scope_today": "Tools change quickly; customer economics and measurement matter more than platform badges.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-performance-marketing-analyst",
+        "career-production-coordinator",
+        "career-social-media-manager"
+      ],
+      "tags": [
+        "media",
+        "Analytics",
+        "campaign planning"
+      ],
+      "seo": {
+        "meta_title": "Digital marketing specialist",
+        "meta_description": "Plan and evaluate online marketing activity."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-film-and-television-director",
+      "title": "Film and television director",
+      "sector_id": "media",
+      "what_you_do": "Guide storytelling, performances and production decisions.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Visual storytelling",
+        "leadership",
+        "production"
+      ],
+      "scope_today": "Usually develops through projects and assisting; training does not guarantee financed productions.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-broadcast-presenter",
+        "career-cinematographer",
+        "career-content-editor"
+      ],
+      "tags": [
+        "media",
+        "Visual storytelling",
+        "leadership"
+      ],
+      "seo": {
+        "meta_title": "Film and television director",
+        "meta_description": "Guide storytelling, performances and production decisions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-independent-digital-creator",
+      "title": "Independent digital creator",
+      "sector_id": "media",
+      "what_you_do": "Publish original material and build a lawful audience-based business.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-enterprise"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-enterprise",
+          "eligibility": "Practical domain competence, lawful capacity to contract and activity-specific registrations/permits.",
+          "typical_time": "Variable; test demand and build skills before committing capital."
+        }
+      ],
+      "useful_skills": [
+        "Original content",
+        "editing",
+        "business literacy"
+      ],
+      "scope_today": "Treat as self-employment with uncertain revenue; follower counts are not dependable income.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Business revenue is not salary or profit. Age, safety, tax, consumer and professional rules apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-copywriter",
+        "career-photographer",
+        "career-broadcast-presenter"
+      ],
+      "tags": [
+        "media",
+        "Original content",
+        "editing"
+      ],
+      "seo": {
+        "meta_title": "Independent digital creator",
+        "meta_description": "Publish original material and build a lawful audience-based business."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-investigative-researcher",
+      "title": "Investigative researcher",
+      "sector_id": "media",
+      "what_you_do": "Develop evidence and background for in-depth reporting.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Research",
+        "verification",
+        "documentation"
+      ],
+      "scope_today": "Usually builds on reporting or domain competence; lawful methods and source safety are essential.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc",
+        "bci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-content-editor",
+        "career-journalist-and-reporter",
+        "career-podcast-producer"
+      ],
+      "tags": [
+        "media",
+        "Research",
+        "verification"
+      ],
+      "seo": {
+        "meta_title": "Investigative researcher",
+        "meta_description": "Develop evidence and background for in-depth reporting."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-journalist-and-reporter",
+      "title": "Journalist and reporter",
+      "sector_id": "media",
+      "what_you_do": "Research and report verified information in the public interest.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Reporting",
+        "verification",
+        "writing"
+      ],
+      "scope_today": "Newsroom and independent routes are competitive; safety, evidence and editorial ethics matter.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-content-editor",
+        "career-broadcast-presenter",
+        "career-copywriter"
+      ],
+      "tags": [
+        "media",
+        "Reporting",
+        "verification"
+      ],
+      "seo": {
+        "meta_title": "Journalist and reporter",
+        "meta_description": "Research and report verified information in the public interest."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-music-producer",
+      "title": "Music producer",
+      "sector_id": "media",
+      "what_you_do": "Develop and coordinate recorded musical material.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Music theory",
+        "audio production",
+        "collaboration"
+      ],
+      "scope_today": "Income is project-dependent; copyright and business terms are as important as software skills.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cinematographer",
+        "career-film-and-television-director",
+        "career-photographer"
+      ],
+      "tags": [
+        "media",
+        "Music theory",
+        "audio production"
+      ],
+      "seo": {
+        "meta_title": "Music producer",
+        "meta_description": "Develop and coordinate recorded musical material."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-performance-marketing-analyst",
+      "title": "Performance marketing analyst",
+      "sector_id": "media",
+      "what_you_do": "Measure and improve paid advertising results.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Experimentation",
+        "analytics",
+        "budget control"
+      ],
+      "scope_today": "Client value depends on unit economics and attribution quality, not advertising spend alone.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-social-media-manager",
+        "career-digital-marketing-specialist",
+        "career-production-coordinator"
+      ],
+      "tags": [
+        "media",
+        "Experimentation",
+        "analytics"
+      ],
+      "seo": {
+        "meta_title": "Performance marketing analyst",
+        "meta_description": "Measure and improve paid advertising results."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-photographer",
+      "title": "Photographer",
+      "sector_id": "media",
+      "what_you_do": "Create photographs for commercial, editorial or personal clients.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Composition",
+        "lighting",
+        "editing"
+      ],
+      "scope_today": "Competition is substantial; niche competence, client service and equipment costs affect viability.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cinematographer",
+        "career-film-and-television-director",
+        "career-music-producer"
+      ],
+      "tags": [
+        "media",
+        "Composition",
+        "lighting"
+      ],
+      "seo": {
+        "meta_title": "Photographer",
+        "meta_description": "Create photographs for commercial, editorial or personal clients."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-podcast-producer",
+      "title": "Podcast producer",
+      "sector_id": "media",
+      "what_you_do": "Research, record and edit spoken-word programmes.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Research",
+        "audio editing",
+        "interviewing"
+      ],
+      "scope_today": "A format-based specialization; audience size and monetization are uncertain.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-broadcast-presenter",
+        "career-content-editor",
+        "career-copywriter"
+      ],
+      "tags": [
+        "media",
+        "Research",
+        "audio editing"
+      ],
+      "seo": {
+        "meta_title": "Podcast producer",
+        "meta_description": "Research, record and edit spoken-word programmes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-production-coordinator",
+      "title": "Production coordinator",
+      "sector_id": "media",
+      "what_you_do": "Manage practical scheduling, records and logistics for productions.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Scheduling",
+        "coordination",
+        "budget tracking"
+      ],
+      "scope_today": "Useful entry into production operations; long hours and temporary contracts are common considerations.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-digital-marketing-specialist",
+        "career-performance-marketing-analyst",
+        "career-social-media-manager"
+      ],
+      "tags": [
+        "media",
+        "Scheduling",
+        "coordination"
+      ],
+      "seo": {
+        "meta_title": "Production coordinator",
+        "meta_description": "Manage practical scheduling, records and logistics for productions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-public-relations-professional",
+      "title": "Public relations professional",
+      "sector_id": "media",
+      "what_you_do": "Manage organizational communication and media relationships.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "relationship management",
+        "issue analysis"
+      ],
+      "scope_today": "Corporate and agency roles differ; credible communication should not involve misleading public claims.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-corporate-communications-professional",
+        "career-advertising-account-professional",
+        "career-copywriter"
+      ],
+      "tags": [
+        "media",
+        "Writing",
+        "relationship management"
+      ],
+      "seo": {
+        "meta_title": "Public relations professional",
+        "meta_description": "Manage organizational communication and media relationships."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-screenwriter",
+      "title": "Screenwriter",
+      "sector_id": "media",
+      "what_you_do": "Develop scripts and narrative structures for screen productions.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Storytelling",
+        "dialogue",
+        "rewriting"
+      ],
+      "scope_today": "Project-based and competitive; protect rights and distinguish speculative work from paid assignments.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-broadcast-presenter",
+        "career-content-editor",
+        "career-copywriter"
+      ],
+      "tags": [
+        "media",
+        "Storytelling",
+        "dialogue"
+      ],
+      "seo": {
+        "meta_title": "Screenwriter",
+        "meta_description": "Develop scripts and narrative structures for screen productions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-search-engine-optimization-specialist",
+      "title": "Search engine optimization specialist",
+      "sector_id": "media",
+      "what_you_do": "Improve useful search visibility and site discoverability.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Search analysis",
+        "technical basics",
+        "content quality"
+      ],
+      "scope_today": "Search and AI interfaces are changing; no ethical provider can guarantee rankings.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-broadcast-presenter",
+        "career-cinematographer",
+        "career-content-editor"
+      ],
+      "tags": [
+        "media",
+        "Search analysis",
+        "technical basics"
+      ],
+      "seo": {
+        "meta_title": "Search engine optimization specialist",
+        "meta_description": "Improve useful search visibility and site discoverability."
+      },
+      "alternative_names": [
+        "SEO specialist"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-social-media-manager",
+      "title": "Social-media manager",
+      "sector_id": "media",
+      "what_you_do": "Plan, publish and assess an organization's social communication.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "community management",
+        "analytics"
+      ],
+      "scope_today": "A common entry route with competition; platform changes and reputational risk affect work.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-performance-marketing-analyst",
+        "career-digital-marketing-specialist",
+        "career-production-coordinator"
+      ],
+      "tags": [
+        "media",
+        "Writing",
+        "community management"
+      ],
+      "seo": {
+        "meta_title": "Social-media manager",
+        "meta_description": "Plan, publish and assess an organization's social communication."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sound-recordist-and-audio-engineer",
+      "title": "Sound recordist and audio engineer",
+      "sector_id": "media",
+      "what_you_do": "Capture, edit or mix sound for productions and events.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Acoustics",
+        "recording",
+        "signal flow"
+      ],
+      "scope_today": "Distinct from hearing-care professions; practical recording competence and safe levels matter.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-broadcast-presenter",
+        "career-cinematographer",
+        "career-content-editor"
+      ],
+      "tags": [
+        "media",
+        "Acoustics",
+        "recording"
+      ],
+      "seo": {
+        "meta_title": "Sound recordist and audio engineer",
+        "meta_description": "Capture, edit or mix sound for productions and events."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-technical-and-educational-content-developer",
+      "title": "Technical and educational content developer",
+      "sector_id": "media",
+      "what_you_do": "Create instructional material that explains defined subjects accurately.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-humanities",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Subject knowledge",
+        "writing",
+        "instructional structure"
+      ],
+      "scope_today": "Strong domain knowledge is important; generic content volume is not a measure of educational quality.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-data-journalist",
+        "career-journalist-and-reporter",
+        "career-advertising-account-professional"
+      ],
+      "tags": [
+        "media",
+        "Subject knowledge",
+        "writing"
+      ],
+      "seo": {
+        "meta_title": "Technical and educational content developer",
+        "meta_description": "Create instructional material that explains defined subjects accurately."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-video-editor",
+      "title": "Video editor",
+      "sector_id": "media",
+      "what_you_do": "Assemble and refine footage into coherent finished material.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Editing",
+        "story structure",
+        "sound awareness"
+      ],
+      "scope_today": "Template editing is competitive; narrative judgment and reliable delivery support professional work.",
+      "scope_context_id": "media",
+      "future_direction": "AI lowers basic production barriers while increasing the value of verification, original reporting, audience understanding and intellectual-property discipline.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncs",
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-cinematographer",
+        "career-film-and-television-director",
+        "career-music-producer"
+      ],
+      "tags": [
+        "media",
+        "Editing",
+        "story structure"
+      ],
+      "seo": {
+        "meta_title": "Video editor",
+        "meta_description": "Assemble and refine footage into coherent finished material."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

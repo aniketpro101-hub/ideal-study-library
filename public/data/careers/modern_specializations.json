@@ -1,0 +1,1169 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "count": 103,
+  "label_definition": "Technology- or transition-focused work that updates the older career charts. Modern does not mean newly invented, easy entry, superior scope or guaranteed growth.",
+  "entries": [
+    {
+      "career_id": "career-agricultural-drone-services-professional",
+      "title": "Agricultural drone-services professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Coordinate permitted drone applications or surveys for agriculture.",
+      "scope_today": "Drone and chemical-application rules both matter; an agriculture degree alone is not operating authorization.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-precision-agriculture-specialist",
+      "title": "Precision agriculture specialist",
+      "sector_id": "agriculture",
+      "what_you_do": "Use location, sensor and field data to improve farm decisions.",
+      "scope_today": "A cross-disciplinary specialization; technology must produce affordable and useful field outcomes.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-eng",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-drone-remote-pilot",
+      "title": "Drone remote pilot",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Operate unmanned aircraft within permitted certification and operational rules.",
+      "scope_today": "School-level training is not universal operating permission; check age, certification, aircraft and activity conditions.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-drone-systems-technician",
+      "title": "Drone systems technician",
+      "sector_id": "aviation_maritime",
+      "what_you_do": "Assemble, test or maintain unmanned-aircraft components.",
+      "scope_today": "Technical maintenance and remote-pilot certification are different competencies.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-eng",
+        "route-trade"
+      ]
+    },
+    {
+      "career_id": "career-e-commerce-operations-specialist",
+      "title": "E-commerce operations specialist",
+      "sector_id": "business",
+      "what_you_do": "Manage listings, orders and operational quality for online commerce.",
+      "scope_today": "Work extends beyond posting products; returns, service costs and platform dependence affect results.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-product-manager",
+      "title": "Product manager",
+      "sector_id": "business",
+      "what_you_do": "Prioritize product problems and coordinate delivery decisions.",
+      "scope_today": "Usually needs domain or delivery experience; a management certificate is not instant product leadership.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-military-communications-specialist",
+      "title": "Military communications specialist",
+      "sector_id": "defence",
+      "what_you_do": "Operate or support secure service communication systems.",
+      "scope_today": "Officer and enlisted routes differ in qualification and responsibility; verify the actual service trade.",
+      "entry_pathway_ids": [
+        "route-milrank",
+        "route-miltech"
+      ]
+    },
+    {
+      "career_id": "career-military-cyber-and-information-systems-route",
+      "title": "Military cyber and information-systems route",
+      "sector_id": "defence",
+      "what_you_do": "Support authorized military computing and cyber responsibilities.",
+      "scope_today": "A specialization within service structures, not a guaranteed independent school-leaver cyber entry.",
+      "entry_pathway_ids": [
+        "route-miltech"
+      ]
+    },
+    {
+      "career_id": "career-3d-artist",
+      "title": "3D artist",
+      "sector_id": "design",
+      "what_you_do": "Create digital models, materials and scenes.",
+      "scope_today": "Role specialization and production-ready assets matter more than software familiarity alone.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-game-designer",
+      "title": "Game designer",
+      "sector_id": "design",
+      "what_you_do": "Design game rules, systems and player experiences.",
+      "scope_today": "Playing games is not preparation by itself; demonstrate playable experiments and design reasoning.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-game-developer",
+      "title": "Game developer",
+      "sector_id": "design",
+      "what_you_do": "Program interactive game systems and tools.",
+      "scope_today": "Engineering competence and completed projects matter; commercial games face competitive funding and sales.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-level-designer",
+      "title": "Level designer",
+      "sector_id": "design",
+      "what_you_do": "Create and test interactive spaces for games.",
+      "scope_today": "A specialized portfolio should show playable spaces and iteration, not only attractive environments.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-service-designer",
+      "title": "Service designer",
+      "sector_id": "design",
+      "what_you_do": "Improve end-to-end service experiences and operational touchpoints.",
+      "scope_today": "Often a progression specialization requiring understanding of real operations and implementation constraints.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-business"
+      ]
+    },
+    {
+      "career_id": "career-technical-artist",
+      "title": "Technical artist",
+      "sector_id": "design",
+      "what_you_do": "Bridge visual-art production and real-time technical systems.",
+      "scope_today": "Usually combines art with technical experience; a specialized route rather than a generic beginner title.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-ui-designer",
+      "title": "UI designer",
+      "sector_id": "design",
+      "what_you_do": "Design clear interface layouts and visual components.",
+      "scope_today": "Automated tools increase competition in routine screens; strong interaction awareness improves value.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-ux-and-interaction-designer",
+      "title": "UX and interaction designer",
+      "sector_id": "design",
+      "what_you_do": "Design task flows and usable interactions for products.",
+      "scope_today": "Portfolios should explain decisions and evidence; attractive screens alone are weak proof of competence.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-ux-researcher",
+      "title": "UX researcher",
+      "sector_id": "design",
+      "what_you_do": "Investigate user needs and evaluate product experiences.",
+      "scope_today": "Research quality and ethical participant handling matter; not interchangeable with screen styling.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-humanities"
+      ]
+    },
+    {
+      "career_id": "career-vfx-compositor",
+      "title": "VFX compositor",
+      "sector_id": "design",
+      "what_you_do": "Combine visual elements into convincing finished shots.",
+      "scope_today": "Production quality and pipeline discipline matter; entertainment project cycles affect employment continuity.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-educational-technology-specialist",
+      "title": "Educational technology specialist",
+      "sector_id": "education",
+      "what_you_do": "Support appropriate technology use in teaching and learning.",
+      "scope_today": "Useful implementation combines technical competence with classroom needs, not tool promotion alone.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-teacher"
+      ]
+    },
+    {
+      "career_id": "career-instructional-designer",
+      "title": "Instructional designer",
+      "sector_id": "education",
+      "what_you_do": "Design learning experiences, activities and assessments.",
+      "scope_today": "Combine pedagogy with usable production skills; attractive slides do not guarantee effective learning.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-design"
+      ]
+    },
+    {
+      "career_id": "career-learning-experience-designer",
+      "title": "Learning-experience designer",
+      "sector_id": "education",
+      "what_you_do": "Develop learner-centred digital or blended education experiences.",
+      "scope_today": "A specialization overlapping instructional design; titles vary and should not imply a separate mandatory degree.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-teacher"
+      ]
+    },
+    {
+      "career_id": "career-automotive-engineer",
+      "title": "Automotive engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop and validate vehicle structures, systems or powertrains.",
+      "scope_today": "Electrification changes the skill mix; automotive engineering differs from vehicle-repair trade training.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-bim-coordinator",
+      "title": "BIM coordinator",
+      "sector_id": "engineering",
+      "what_you_do": "Coordinate building models and detect design-interface conflicts.",
+      "scope_today": "Usually strengthens an existing building discipline; software training alone is not full engineering qualification.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-architecture",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-chip-packaging-and-test-engineer",
+      "title": "Chip packaging and test engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop chip packaging, assembly or electrical test processes.",
+      "scope_today": "Relevant across semiconductor assembly/testing; plant quality and yield responsibilities require practical preparation.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-embedded-systems-engineer",
+      "title": "Embedded systems engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop software and electronics inside physical products.",
+      "scope_today": "Connected devices need reliable low-level systems; hardware interaction distinguishes this from ordinary app coding.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-industrial-automation-engineer",
+      "title": "Industrial automation engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Configure control systems for manufacturing and process plants.",
+      "scope_today": "Commissioning and maintenance can require travel, plant safety and hands-on troubleshooting.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-mechatronics-engineer",
+      "title": "Mechatronics engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Integrate mechanical systems, electronics and control software.",
+      "scope_today": "Automation creates cross-disciplinary work; competence in integration is more important than a fashionable degree name.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-power-electronics-engineer",
+      "title": "Power electronics engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop converters, drives and electronic power-control systems.",
+      "scope_today": "Relevant to energy and electrified products; hardware validation is a major entry barrier.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-robotics-engineer",
+      "title": "Robotics engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop and integrate robots for practical tasks.",
+      "scope_today": "Specialized roles are concentrated in relevant employers; strong hardware and software foundations are needed.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-semiconductor-process-engineer",
+      "title": "Semiconductor process engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Develop or control fabrication and materials-processing steps.",
+      "scope_today": "Jobs depend on actual facilities and specialized training; announcements are not guaranteed local vacancies.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-semiconductor-verification-engineer",
+      "title": "Semiconductor verification engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Check chip designs against specifications before fabrication.",
+      "scope_today": "Distinct from fabrication work; employers assess verification depth rather than a brief chip-design certificate.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-vlsi-design-engineer",
+      "title": "VLSI design engineer",
+      "sector_id": "engineering",
+      "what_you_do": "Design digital or analog integrated-circuit functions.",
+      "scope_today": "A specialized semiconductor route; rigorous fundamentals and substantial design practice are needed.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-battery-systems-engineer",
+      "title": "Battery systems engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Design, integrate or validate energy-storage systems.",
+      "scope_today": "Electrical, mechanical and chemical knowledge can combine; safe validation is a major professional responsibility.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-battery-testing-technician",
+      "title": "Battery testing technician",
+      "sector_id": "environment_energy",
+      "what_you_do": "Perform controlled battery measurements and test procedures.",
+      "scope_today": "Hazard controls and employer authorization are essential; consumer repair training is not equivalent laboratory competence.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade"
+      ]
+    },
+    {
+      "career_id": "career-carbon-accounting-analyst",
+      "title": "Carbon accounting analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Estimate emissions using defensible activity data and methods.",
+      "scope_today": "Specialist knowledge is needed; calculations and third-party assurance are different functions.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-commerce"
+      ]
+    },
+    {
+      "career_id": "career-circular-economy-analyst",
+      "title": "Circular-economy analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Evaluate resource use, reuse and product-material flows.",
+      "scope_today": "A cross-disciplinary specialization; viable projects require technical and commercial evidence.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-business"
+      ]
+    },
+    {
+      "career_id": "career-climate-risk-analyst",
+      "title": "Climate-risk analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Assess potential climate-related physical or transition risks.",
+      "scope_today": "Often needs advanced quantitative/domain preparation; scenario outputs are not certain forecasts.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-commerce",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-e-waste-recycling-technician",
+      "title": "E-waste recycling technician",
+      "sector_id": "environment_energy",
+      "what_you_do": "Support safe collection, sorting and authorized electronics recovery.",
+      "scope_today": "Hazardous handling and environmental permissions matter; informal dismantling is not a safe substitute.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-energy-auditor-progression-route",
+      "title": "Energy auditor progression route",
+      "sector_id": "environment_energy",
+      "what_you_do": "Assess energy use and recommend justified efficiency improvements.",
+      "scope_today": "Recognized auditor roles can have specified qualification, experience and certification conditions.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-ev-charging-infrastructure-engineer",
+      "title": "EV charging-infrastructure engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Plan and support electric-vehicle charging installations.",
+      "scope_today": "Work depends on actual deployment and electrical competence, not a generic EV awareness certificate.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-geospatial-survey-professional",
+      "title": "Geospatial survey professional",
+      "sector_id": "environment_energy",
+      "what_you_do": "Plan or support precise location and terrain measurement.",
+      "scope_today": "Professional/signing requirements differ by task; drone operation and licensed survey authority are separate.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-gis-and-remote-sensing-analyst",
+      "title": "GIS and remote-sensing analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Analyse spatial and satellite information for defined problems.",
+      "scope_today": "Applicable across environment and infrastructure; a short mapping course needs domain and analytical practice.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-agri"
+      ]
+    },
+    {
+      "career_id": "career-green-hydrogen-process-professional",
+      "title": "Green-hydrogen process professional",
+      "sector_id": "environment_energy",
+      "what_you_do": "Support hydrogen production, handling or process development.",
+      "scope_today": "Specialized and location-dependent; policy interest is not proof of large beginner hiring demand.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-renewable-energy-engineer",
+      "title": "Renewable-energy engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Design or support renewable generation and related systems.",
+      "scope_today": "Requires relevant engineering competence; the broad renewable label is not a standalone professional qualification.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-solar-project-engineer",
+      "title": "Solar project engineer",
+      "sector_id": "environment_energy",
+      "what_you_do": "Support design, execution and commissioning of solar projects.",
+      "scope_today": "Different from installation technician work; project quality and electrical responsibilities require appropriate competence.",
+      "entry_pathway_ids": [
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-sustainability-reporting-analyst",
+      "title": "Sustainability reporting analyst",
+      "sector_id": "environment_energy",
+      "what_you_do": "Organize and analyse organizational sustainability disclosures.",
+      "scope_today": "Reporting skills need reliable underlying evidence; avoid unsupported environmental claims.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-wind-energy-technician",
+      "title": "Wind-energy technician",
+      "sector_id": "environment_energy",
+      "what_you_do": "Maintain wind-turbine equipment and related systems.",
+      "scope_today": "Remote sites, physical conditions and specialist safety training can affect suitability.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-financial-risk-analyst",
+      "title": "Financial risk analyst",
+      "sector_id": "finance",
+      "what_you_do": "Assess market, credit, liquidity or operational financial risk.",
+      "scope_today": "Quantitative and domain depth matter; certification is not a substitute for understanding the actual risk.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-fintech-product-analyst",
+      "title": "Fintech product analyst",
+      "sector_id": "finance",
+      "what_you_do": "Analyse digital financial-product usage and business performance.",
+      "scope_today": "Bridges finance and technology; product understanding and regulatory awareness distinguish useful analysis.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-it",
+        "route-business"
+      ]
+    },
+    {
+      "career_id": "career-fraud-risk-analyst",
+      "title": "Fraud risk analyst",
+      "sector_id": "finance",
+      "what_you_do": "Identify suspicious financial behaviour and improve preventive controls.",
+      "scope_today": "Automation assists detection; lawful evidence handling and human review remain important.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-quantitative-finance-analyst",
+      "title": "Quantitative finance analyst",
+      "sector_id": "finance",
+      "what_you_do": "Develop mathematical models for financial problems.",
+      "scope_today": "Specialized and competitive; often requires advanced mathematics and relevant postgraduate preparation.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-health-information-manager",
+      "title": "Health information manager",
+      "sector_id": "healthcare",
+      "what_you_do": "Organize health records, coding workflows and information quality.",
+      "scope_today": "Digitization increases information-management needs; privacy and clinical terminology are key differentiators.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-allied"
+      ]
+    },
+    {
+      "career_id": "career-hotel-revenue-analyst",
+      "title": "Hotel revenue analyst",
+      "sector_id": "hospitality",
+      "what_you_do": "Analyse pricing, occupancy and booking patterns.",
+      "scope_today": "A specialization combining hospitality and data; projections depend on real market conditions.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-commerce"
+      ]
+    },
+    {
+      "career_id": "career-localization-professional",
+      "title": "Localization professional",
+      "sector_id": "languages_culture",
+      "what_you_do": "Adapt products and content to a language and cultural context.",
+      "scope_today": "Combines language and product workflows; automated text still requires careful quality review.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-cyber-law-support-analyst",
+      "title": "Cyber-law support analyst",
+      "sector_id": "law_policy",
+      "what_you_do": "Research digital legal issues and support incident/compliance teams.",
+      "scope_today": "Technical expertise does not confer advocate status; role boundaries depend on qualifications.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-intellectual-property-professional",
+      "title": "Intellectual-property professional",
+      "sector_id": "law_policy",
+      "what_you_do": "Support protection and management of intellectual property.",
+      "scope_today": "Patent-agent registration has distinct eligibility/examination rules; legal and technical roles are not interchangeable.",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-science",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-technology-and-privacy-lawyer",
+      "title": "Technology and privacy lawyer",
+      "sector_id": "law_policy",
+      "what_you_do": "Advise on technology contracts, privacy and digital legal risks.",
+      "scope_today": "A legal specialization requiring substantive legal preparation, not a short privacy badge alone.",
+      "entry_pathway_ids": [
+        "route-law"
+      ]
+    },
+    {
+      "career_id": "career-cold-chain-operations-specialist",
+      "title": "Cold-chain operations specialist",
+      "sector_id": "logistics",
+      "what_you_do": "Maintain appropriate conditions for temperature-sensitive goods.",
+      "scope_today": "Food and pharmaceutical chains have different compliance needs; equipment and records must be reliable.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-science",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-last-mile-delivery-operations-professional",
+      "title": "Last-mile delivery operations professional",
+      "sector_id": "logistics",
+      "what_you_do": "Coordinate final-stage order delivery and service exceptions.",
+      "scope_today": "Platform work and salaried coordination differ; costs and employment terms affect net earnings.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ]
+    },
+    {
+      "career_id": "career-logistics-optimization-analyst",
+      "title": "Logistics optimization analyst",
+      "sector_id": "logistics",
+      "what_you_do": "Improve routing, capacity and movement decisions using analysis.",
+      "scope_today": "Often needs quantitative depth and real operational constraints, not route-software familiarity alone.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-business"
+      ]
+    },
+    {
+      "career_id": "career-quality-and-traceability-coordinator",
+      "title": "Quality and traceability coordinator",
+      "sector_id": "logistics",
+      "what_you_do": "Maintain product-movement records and investigate traceability gaps.",
+      "scope_today": "Useful in regulated supply chains; accuracy and actual controls matter beyond scanning labels.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-supply-chain-analyst",
+      "title": "Supply-chain analyst",
+      "sector_id": "logistics",
+      "what_you_do": "Analyse inventory, demand and supply performance.",
+      "scope_today": "Business understanding and reliable data matter more than generic logistics terminology.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng",
+        "route-commerce"
+      ]
+    },
+    {
+      "career_id": "career-data-journalist",
+      "title": "Data journalist",
+      "sector_id": "media",
+      "what_you_do": "Use data analysis and reporting to explain public-interest questions.",
+      "scope_today": "Combines journalism and quantitative skill; correlation should not be presented as proof of causation.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-digital-marketing-specialist",
+      "title": "Digital marketing specialist",
+      "sector_id": "media",
+      "what_you_do": "Plan and evaluate online marketing activity.",
+      "scope_today": "Tools change quickly; customer economics and measurement matter more than platform badges.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-independent-digital-creator",
+      "title": "Independent digital creator",
+      "sector_id": "media",
+      "what_you_do": "Publish original material and build a lawful audience-based business.",
+      "scope_today": "Treat as self-employment with uncertain revenue; follower counts are not dependable income.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-enterprise"
+      ]
+    },
+    {
+      "career_id": "career-performance-marketing-analyst",
+      "title": "Performance marketing analyst",
+      "sector_id": "media",
+      "what_you_do": "Measure and improve paid advertising results.",
+      "scope_today": "Client value depends on unit economics and attribution quality, not advertising spend alone.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-podcast-producer",
+      "title": "Podcast producer",
+      "sector_id": "media",
+      "what_you_do": "Research, record and edit spoken-word programmes.",
+      "scope_today": "A format-based specialization; audience size and monetization are uncertain.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-search-engine-optimization-specialist",
+      "title": "Search engine optimization specialist",
+      "sector_id": "media",
+      "what_you_do": "Improve useful search visibility and site discoverability.",
+      "scope_today": "Search and AI interfaces are changing; no ethical provider can guarantee rankings.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-social-media-manager",
+      "title": "Social-media manager",
+      "sector_id": "media",
+      "what_you_do": "Plan, publish and assess an organization's social communication.",
+      "scope_today": "A common entry route with competition; platform changes and reputational risk affect work.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-bioinformatics-analyst",
+      "title": "Bioinformatics analyst",
+      "sector_id": "science",
+      "what_you_do": "Develop or use computational methods for biological data.",
+      "scope_today": "Works across research and life sciences; biology-only or coding-only preparation can leave important gaps.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-clinical-data-manager",
+      "title": "Clinical data manager",
+      "sector_id": "science",
+      "what_you_do": "Maintain consistent, traceable data for clinical studies.",
+      "scope_today": "Life-science and data skills combine here; accuracy and audit trails are central responsibilities.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-genomics-analyst",
+      "title": "Genomics analyst",
+      "sector_id": "science",
+      "what_you_do": "Analyse sequence data and interpret genomic patterns.",
+      "scope_today": "A modern specialization combining biological knowledge and computation; clinical interpretation has additional professional boundaries.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-nanomaterials-researcher",
+      "title": "Nanomaterials researcher",
+      "sector_id": "science",
+      "what_you_do": "Investigate materials whose small-scale structure changes their properties.",
+      "scope_today": "A specialized research pathway, commonly requiring postgraduate or doctoral preparation rather than a short nanotechnology course.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-cnc-operator-and-setter",
+      "title": "CNC operator and setter",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Set up and operate computer-controlled machining equipment.",
+      "scope_today": "Programming and process understanding improve progression beyond machine loading.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-ev-service-technician",
+      "title": "EV service technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Diagnose and maintain electric-vehicle systems within training and authorization.",
+      "scope_today": "High-voltage safety is essential; a brief EV course is not permission for every battery repair.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-fibre-optic-technician",
+      "title": "Fibre-optic technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install, splice and test optical-fibre links.",
+      "scope_today": "Quality testing and field discipline matter more than basic cable-laying experience alone.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-solar-installation-technician",
+      "title": "Solar installation technician",
+      "sector_id": "skilled_trades",
+      "what_you_do": "Install and service permitted solar electrical equipment.",
+      "scope_today": "Requires proper electrical competence and authorization; project growth is not guaranteed local employment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ]
+    },
+    {
+      "career_id": "career-monitoring-and-evaluation-analyst",
+      "title": "Monitoring and evaluation analyst",
+      "sector_id": "social_services",
+      "what_you_do": "Assess whether programmes deliver intended outputs and outcomes.",
+      "scope_today": "Quantitative and qualitative competence is useful; counting activities alone does not show impact.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-science",
+        "route-humanities"
+      ]
+    },
+    {
+      "career_id": "career-esports-operations-professional",
+      "title": "Esports operations professional",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Coordinate competitive gaming events, teams or broadcasts.",
+      "scope_today": "A narrow and evolving market; distinguish paid operational work from speculative professional-player ambitions.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ]
+    },
+    {
+      "career_id": "career-sports-performance-analyst",
+      "title": "Sports performance analyst",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Analyse match or training data to support coaching decisions.",
+      "scope_today": "A specialized support role; actionable sporting interpretation matters more than dashboards alone.",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-science",
+        "route-it"
+      ]
+    },
+    {
+      "career_id": "career-accessibility-specialist",
+      "title": "Accessibility specialist",
+      "sector_id": "technology",
+      "what_you_do": "Evaluate and improve digital products for users with diverse access needs.",
+      "scope_today": "Useful across public and private products; meaningful audits require real testing, not checklist-only claims.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-design"
+      ]
+    },
+    {
+      "career_id": "career-ai-and-machine-learning-engineer",
+      "title": "AI and machine learning engineer",
+      "sector_id": "technology",
+      "what_you_do": "Develop, evaluate and deploy machine-learning systems.",
+      "scope_today": "Roles demand robust deployment and data skills; a prompt-writing certificate is not equivalent preparation.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-ai-evaluation-and-safety-analyst",
+      "title": "AI evaluation and safety analyst",
+      "sector_id": "technology",
+      "what_you_do": "Test model behaviour, identify failure patterns and document risks.",
+      "scope_today": "A developing specialization with variable job titles; domain expertise strengthens evaluation work.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science",
+        "route-humanities"
+      ]
+    },
+    {
+      "career_id": "career-application-security-engineer",
+      "title": "Application security engineer",
+      "sector_id": "technology",
+      "what_you_do": "Review code and development workflows for security weaknesses.",
+      "scope_today": "Software-development understanding is important; automated scanning does not replace security judgment.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-ar-and-vr-developer",
+      "title": "AR and VR developer",
+      "sector_id": "technology",
+      "what_you_do": "Build interactive immersive applications and simulations.",
+      "scope_today": "Opportunities are specialized and project-based; training simulations can differ from entertainment work.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng",
+        "route-design"
+      ]
+    },
+    {
+      "career_id": "career-blockchain-application-developer",
+      "title": "Blockchain application developer",
+      "sector_id": "technology",
+      "what_you_do": "Build applications using distributed-ledger platforms where appropriate.",
+      "scope_today": "A niche with volatile business demand; distinguish engineering work from speculative trading.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-cloud-engineer",
+      "title": "Cloud engineer",
+      "sector_id": "technology",
+      "what_you_do": "Deploy and manage computing services on cloud platforms.",
+      "scope_today": "Cloud credentials help demonstrate knowledge; practical troubleshooting and cost control differentiate candidates.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-cloud-security-engineer",
+      "title": "Cloud security engineer",
+      "sector_id": "technology",
+      "what_you_do": "Secure cloud identities, configurations and workloads.",
+      "scope_today": "Typically builds on cloud or security experience rather than being a universal beginner role.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-computer-vision-engineer",
+      "title": "Computer vision engineer",
+      "sector_id": "technology",
+      "what_you_do": "Build systems that interpret images and video.",
+      "scope_today": "Applications include inspection and sensing; reliable field performance requires specialized technical preparation.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-cybersecurity-analyst",
+      "title": "Cybersecurity analyst",
+      "sector_id": "technology",
+      "what_you_do": "Monitor threats, investigate alerts and help protect digital systems.",
+      "scope_today": "Security operations offers structured entry routes, but hands-on labs and shift readiness matter.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-data-engineer",
+      "title": "Data engineer",
+      "sector_id": "technology",
+      "what_you_do": "Build reliable pipelines that collect and transform organizational data.",
+      "scope_today": "Analytics and AI depend on usable data; production-quality pipelines need more than dashboard skills.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-data-scientist",
+      "title": "Data scientist",
+      "sector_id": "technology",
+      "what_you_do": "Develop statistical models and evaluate data-driven predictions.",
+      "scope_today": "Specialist entry needs mathematical depth; many employers expect strong projects or postgraduate preparation.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-data-centre-operations-technician",
+      "title": "Data-centre operations technician",
+      "sector_id": "technology",
+      "what_you_do": "Maintain data-centre equipment and support reliable physical operations.",
+      "scope_today": "Work can involve shifts and controlled environments; electrical and facility responsibilities require proper authorization.",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-eng",
+        "route-trade"
+      ]
+    },
+    {
+      "career_id": "career-devops-engineer",
+      "title": "DevOps engineer",
+      "sector_id": "technology",
+      "what_you_do": "Automate software builds, releases and infrastructure operations.",
+      "scope_today": "Production responsibility often requires prior development or systems experience, not a short course alone.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-digital-forensics-examiner",
+      "title": "Digital forensics examiner",
+      "sector_id": "technology",
+      "what_you_do": "Preserve and analyse digital evidence for lawful investigations.",
+      "scope_today": "Specialist work requires defensible procedures; certification alone does not grant investigative powers.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-fintech-software-engineer",
+      "title": "Fintech software engineer",
+      "sector_id": "technology",
+      "what_you_do": "Develop payment, lending or other financial-technology systems.",
+      "scope_today": "Financial regulation and transaction reliability make domain knowledge important alongside coding.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-generative-ai-application-developer",
+      "title": "Generative AI application developer",
+      "sector_id": "technology",
+      "what_you_do": "Integrate language or multimodal models into useful applications.",
+      "scope_today": "Useful systems require privacy, cost controls and grounding; basic chatbot wrappers are easy to imitate.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-geospatial-software-developer",
+      "title": "Geospatial software developer",
+      "sector_id": "technology",
+      "what_you_do": "Build software that processes maps, coordinates and location data.",
+      "scope_today": "Useful in logistics and mapping; needs geospatial reasoning beyond ordinary web development.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-mlops-engineer",
+      "title": "MLOps engineer",
+      "sector_id": "technology",
+      "what_you_do": "Manage model deployment, monitoring and repeatable machine-learning workflows.",
+      "scope_today": "Often follows software/data experience; managing drift and reliability matters beyond training a model.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-natural-language-processing-engineer",
+      "title": "Natural language processing engineer",
+      "sector_id": "technology",
+      "what_you_do": "Build language-processing, search and text-analysis systems.",
+      "scope_today": "Multilingual and domain-specific work is relevant; titles often overlap broader AI engineering roles.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science"
+      ]
+    },
+    {
+      "career_id": "career-penetration-tester",
+      "title": "Penetration tester",
+      "sector_id": "technology",
+      "what_you_do": "Assess system weaknesses through explicitly authorized security testing.",
+      "scope_today": "Authorization and ethics are essential; finding a vulnerability is not permission to exploit systems.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    },
+    {
+      "career_id": "career-privacy-and-data-governance-specialist",
+      "title": "Privacy and data-governance specialist",
+      "sector_id": "technology",
+      "what_you_do": "Organize data policies, access controls and privacy processes.",
+      "scope_today": "Roles combine technical and legal understanding; not every title is a formally licensed profession.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-law",
+        "route-business"
+      ]
+    },
+    {
+      "career_id": "career-site-reliability-engineer",
+      "title": "Site reliability engineer",
+      "sector_id": "technology",
+      "what_you_do": "Improve service availability, incident response and production resilience.",
+      "scope_today": "Usually a progression role requiring operational depth and willingness to handle on-call incidents.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ]
+    }
+  ],
+  "market_context_sources": [
+    "survey",
+    "wef",
+    "nqr",
+    "ism",
+    "mnre"
+  ],
+  "evidence_caution": "WEF contains global employer expectations, not Indian occupation-level outcomes; Indian policy activity and qualification listings are not vacancy counts."
+}

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ideal Study Library | Admin Control Console (PIN Protected)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#4A148C">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/images/ideal-study-library-favicon.svg">
+
+  <!-- Google Fonts CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="/src/styles/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- PIN LOGIN MODAL -->
+  <div class="admin-login-modal" id="admin-login-modal">
+    <div class="login-card">
+      <div style="font-size: 2.2rem; margin-bottom: 0.5rem;">🔐</div>
+      <h2 style="font-family: var(--font-serif); color: var(--color-imperial-purple); font-size: 1.6rem;">
+        Ideal Admin Access
+      </h2>
+      <p style="font-size: 0.9rem; color: var(--color-text-secondary); margin-top: 0.25rem;">
+        Enter the Master Administration PIN to manage live notices, batch seats, and emergency advisories.
+      </p>
+
+      <input type="password" id="admin-pin-input" class="login-pin-input" placeholder="•••••••••" autofocus>
+
+      <div id="admin-pin-error" style="color: #D50000; font-size: 0.85rem; font-weight: 700; margin-bottom: 1rem; display: none;"></div>
+
+      <button class="btn btn-primary" id="admin-login-btn" style="width: 100%;">
+        Unlock Admin Dashboard
+      </button>
+
+      <div style="font-size: 0.75rem; color: var(--color-text-muted); margin-top: 1.5rem;">
+        Authorized Management Personnel Only • Nerul West
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN HEADER -->
+  <header class="admin-header">
+    <div class="container-wide admin-header-inner">
+      <div class="admin-brand">
+        <img src="/images/ideal-study-library-icon.png" alt="Logo" style="height: 38px; border-radius: 6px;">
+        <span>Ideal Study Library — Management Portal</span>
+      </div>
+
+      <div class="admin-header-actions" style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
+        <a href="/" target="_blank" class="btn btn-glass" style="font-size: 0.82rem; padding: 0.4rem 0.9rem; color: #FFF; border-color: rgba(255,255,255,0.3);">
+          🌐 Open Live Website ↗
+        </a>
+        <button class="btn btn-gold" id="admin-logout-btn" style="font-size: 0.82rem; padding: 0.4rem 0.9rem;">
+          🔒 Lock & Exit
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ADMIN NAVIGATION TABS -->
+  <nav class="admin-nav-tabs">
+    <div class="container-wide">
+      <ul class="admin-tabs-list">
+        <li><button class="admin-tab-btn active" data-target="panel-notice">📢 Live Marquee Ticker</button></li>
+        <li><button class="admin-tab-btn" data-target="panel-emergency">🚨 24/7 Emergency Broadcaster</button></li>
+        <li><button class="admin-tab-btn" data-target="panel-seats">🪑 Real-Time 9-Batch Seats</button></li>
+        <li><button class="admin-tab-btn" data-target="panel-push">📲 Push Notification Dispatcher</button></li>
+        <li><button class="admin-tab-btn" data-target="panel-analytics">📊 Live Analytics Dashboard</button></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container-wide">
+    <!-- PANEL 1: LIVE MARQUEE TICKER -->
+    <section class="admin-panel active" id="panel-notice">
+      <div class="admin-card">
+        <div class="section-eyebrow">📢 Ticker Control</div>
+        <h3 style="font-family: var(--font-serif); color: var(--color-imperial-purple); font-size: 1.4rem; margin: 0.5rem 0 1rem;">
+          Top Bar Live Notice Announcement
+        </h3>
+        <p style="font-size: 0.92rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+          Updates the scrolling marquee banner shown at the very top of the student website. Updates in real-time across all active browser windows.
+        </p>
+
+        <div class="form-floating-group">
+          <label style="font-weight: 700; font-size: 0.88rem; color: var(--color-imperial-purple);">Notice Text:</label>
+          <input type="text" id="notice-text-input" class="form-input-field" style="margin-top: 0.35rem;" placeholder="e.g. New Admission Batch Open for UPSC, NEET & CA 2026 Aspirants...">
+        </div>
+
+        <div class="admin-two-col-grid">
+          <div>
+            <label style="font-weight: 700; font-size: 0.88rem; color: var(--color-imperial-purple);">Category Badge:</label>
+            <select id="notice-category-select" class="form-select-field" style="margin-top: 0.35rem;">
+              <option value="general">📢 GENERAL NOTICE</option>
+              <option value="admission">🎓 ADMISSION OPEN</option>
+              <option value="urgent">⚠️ URGENT ADVISORY</option>
+            </select>
+          </div>
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-top: 1.8rem;">
+            <input type="checkbox" id="notice-active-checkbox" style="width: 22px; height: 22px; cursor: pointer;">
+            <label for="notice-active-checkbox" style="font-weight: 700; font-size: 0.95rem; cursor: pointer;">
+              Display Marquee Ticker on Website
+            </label>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="save-notice-btn">
+          💾 Save & Broadcast Live Marquee
+        </button>
+        <div id="notice-save-feedback" style="margin-top: 1rem; color: var(--color-success); font-weight: 700; display: none;"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 2: 24/7 EMERGENCY BROADCASTER -->
+    <section class="admin-panel" id="panel-emergency">
+      <div class="admin-card" style="border: 2px solid #FF1744;">
+        <div class="section-eyebrow" style="background: rgba(255, 23, 68, 0.1); color: #D50000;">
+          🚨 24/7 Emergency Authority
+        </div>
+        <h3 style="font-family: var(--font-serif); color: #B71C1C; font-size: 1.4rem; margin: 0.5rem 0 1rem;">
+          Emergency "Must Watch" Advisory Broadcaster
+        </h3>
+        <p style="font-size: 0.92rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+          Overrides the regular marquee with a high-priority crimson emergency banner. Can be triggered <strong>any time, 24 hours a day</strong> (monsoon waterlogging, train delays, exam night slots).
+        </p>
+
+        <div class="form-floating-group">
+          <label style="font-weight: 700; font-size: 0.88rem; color: var(--color-imperial-purple);">Advisory Headline:</label>
+          <input type="text" id="emergency-title-input" class="form-input-field" style="margin-top: 0.35rem;" placeholder="⚠️ MUST WATCH MESSAGE IMP">
+        </div>
+
+        <div class="form-floating-group">
+          <label style="font-weight: 700; font-size: 0.88rem; color: var(--color-imperial-purple);">Urgent Announcement Message:</label>
+          <textarea id="emergency-msg-input" class="form-textarea-field" rows="3" style="margin-top: 0.35rem;" placeholder="e.g. Heavy Mumbai Monsoon Rain: Ideal Study Library remains 100% operational with power backup and hot tea."></textarea>
+        </div>
+
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem;">
+          <input type="checkbox" id="emergency-active-checkbox" style="width: 22px; height: 22px; cursor: pointer;">
+          <label for="emergency-active-checkbox" style="font-weight: 800; color: #D50000; font-size: 1rem; cursor: pointer;">
+            🚨 ACTIVATE 24/7 EMERGENCY ADVISORY (Overwrites Regular Marquee)
+          </label>
+        </div>
+
+        <button class="btn btn-gold" id="save-emergency-btn" style="background: linear-gradient(135deg, #FF1744, #D50000); color: #FFF;">
+          📢 Update Emergency Advisory State
+        </button>
+        <div id="emergency-save-feedback" style="margin-top: 1rem; color: #D50000; font-weight: 800; display: none;"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 3: REAL-TIME 9-BATCH SEATS -->
+    <section class="admin-panel" id="panel-seats">
+      <div class="admin-card">
+        <div class="section-eyebrow gold">🪑 Seating Matrix</div>
+        <h3 style="font-family: var(--font-serif); color: var(--color-imperial-purple); font-size: 1.4rem; margin: 0.5rem 0 1rem;">
+          Real-Time 9-Batch Seat Availability Controller
+        </h3>
+        <p style="font-size: 0.92rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+          Update the real-time seat availability badge for all 9 batches. Immediately updates public badges on <code>index.html</code>.
+        </p>
+
+        <div class="admin-seat-grid">
+          <!-- Batch A -->
+          <div class="admin-batch-seat-item">
+            <strong>Batch A (6 AM – 12 PM)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">Morning Glory (Flexible Open)</span>
+            <select class="seat-status-select" data-batch="A">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast">🟡 Filling Fast (Few Left)</option>
+              <option value="limited">🔴 Full / Waitlist</option>
+            </select>
+          </div>
+
+          <!-- Batch B -->
+          <div class="admin-batch-seat-item">
+            <strong>Batch B (12 PM – 6 PM)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">Mid-Day Achievers (Flexible Open)</span>
+            <select class="seat-status-select" data-batch="B">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast">🟡 Filling Fast (Few Left)</option>
+              <option value="limited">🔴 Full / Waitlist</option>
+            </select>
+          </div>
+
+          <!-- Batch C -->
+          <div class="admin-batch-seat-item">
+            <strong>Batch C (6 PM – 12 AM)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">Evening Prime (Flexible Open)</span>
+            <select class="seat-status-select" data-batch="C">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast" selected>🟡 Filling Fast (Few Left)</option>
+              <option value="limited">🔴 Full / Waitlist</option>
+            </select>
+          </div>
+
+          <!-- Batch D -->
+          <div class="admin-batch-seat-item">
+            <strong>Batch D (12 AM – 6 AM)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">Night Owl Warriors (Flexible Open)</span>
+            <select class="seat-status-select" data-batch="D">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast">🟡 Filling Fast (Few Left)</option>
+              <option value="limited">🔴 Full / Waitlist</option>
+            </select>
+          </div>
+
+          <!-- Batch E -->
+          <div class="admin-batch-seat-item" style="border: 2px solid var(--color-wisdom-gold); background: #FFFDF7;">
+            <strong>Batch E (24 Hours Round-the-Clock)</strong>
+            <span style="font-size: 0.8rem; color: #D84315; font-weight: 700;">⭐ Permanent Dedicated Fixed Desk</span>
+            <select class="seat-status-select" data-batch="E">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast">🟡 Filling Fast (Few Left)</option>
+              <option value="limited" selected>⭐ Premium Workstation (Few Desks)</option>
+            </select>
+          </div>
+
+          <!-- Combo A+B -->
+          <div class="admin-batch-seat-item">
+            <strong>Combo A+B (6 AM – 6 PM)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">12-Hour Daylight Combo</span>
+            <select class="seat-status-select" data-batch="A+B">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast">🟡 Filling Fast (Few Left)</option>
+              <option value="limited">🔴 Full / Waitlist</option>
+            </select>
+          </div>
+
+          <!-- Combo B+C -->
+          <div class="admin-batch-seat-item">
+            <strong>Combo B+C (12 PM – 12 AM)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">12-Hour Afternoon & Night Combo</span>
+            <select class="seat-status-select" data-batch="B+C">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast">🟡 Filling Fast (Few Left)</option>
+              <option value="limited">🔴 Full / Waitlist</option>
+            </select>
+          </div>
+
+          <!-- Combo C+D -->
+          <div class="admin-batch-seat-item">
+            <strong>Combo C+D (6 PM – 6 AM)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">12-Hour Night Shift Combo</span>
+            <select class="seat-status-select" data-batch="C+D">
+              <option value="available">🟢 Desks Available</option>
+              <option value="filling_fast">🟡 Filling Fast (Few Left)</option>
+              <option value="limited">🔴 Full / Waitlist</option>
+            </select>
+          </div>
+
+          <!-- Special Batch -->
+          <div class="admin-batch-seat-item">
+            <strong>Special Batch (SB)</strong>
+            <span style="font-size: 0.8rem; color: var(--color-text-muted);">Custom Tailored Timing</span>
+            <select class="seat-status-select" data-batch="SB">
+              <option value="available">🟢 Enquire on WhatsApp</option>
+              <option value="filling_fast">🟡 High Demand</option>
+              <option value="limited">🔴 Waitlist Only</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="save-seats-btn" style="margin-top: 1.5rem;">
+          💾 Save Real-Time Seat Status
+        </button>
+        <div id="seats-save-feedback" style="margin-top: 1rem; color: var(--color-success); font-weight: 700; display: none;"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 4: PUSH NOTIFICATION DISPATCHER -->
+    <section class="admin-panel" id="panel-push">
+      <div class="admin-card">
+        <div class="section-eyebrow">📲 Push Broadcast</div>
+        <h3 style="font-family: var(--font-serif); color: var(--color-imperial-purple); font-size: 1.4rem; margin: 0.5rem 0 1rem;">
+          Instant Student Push Dispatcher
+        </h3>
+        <p style="font-size: 0.92rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+          Compose and send instant Web Push notifications to all subscribed mobile and laptop devices. (Respects 9 PM – 9 AM Quiet Hours unless marked Emergency).
+        </p>
+
+        <div class="form-floating-group">
+          <label style="font-weight: 700; font-size: 0.88rem; color: var(--color-imperial-purple);">Notification Title:</label>
+          <input type="text" id="push-title-input" class="form-input-field" style="margin-top: 0.35rem;" placeholder="☀️ 9:00 AM Study Fuel | Ideal Study Library 🚀">
+        </div>
+
+        <div class="form-floating-group">
+          <label style="font-weight: 700; font-size: 0.88rem; color: var(--color-imperial-purple);">Notification Body:</label>
+          <textarea id="push-body-input" class="form-textarea-field" rows="3" style="margin-top: 0.35rem;" placeholder="Today's goal is waiting for you! Silent air-conditioned desks are ready at Nerul West. Tap to view today's 3-language thoughts."></textarea>
+        </div>
+
+        <button class="btn btn-gold" id="send-push-btn">
+          🚀 Send Web Push Notification Now
+        </button>
+        <div id="push-send-feedback" style="margin-top: 1rem; color: var(--color-success); font-weight: 700; display: none;"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 5: LIVE ANALYTICS DASHBOARD -->
+    <section class="admin-panel" id="panel-analytics">
+      <div class="admin-card">
+        <div class="section-eyebrow gold">📊 Student Engagement</div>
+        <h3 style="font-family: var(--font-serif); color: var(--color-imperial-purple); font-size: 1.4rem; margin: 0.5rem 0 1.5rem;">
+          Real-Time Student Activity & Inquiry Analytics
+        </h3>
+
+        <div class="analytics-metric-grid">
+          <div class="analytics-metric-box">
+            <div class="metric-count" id="metric-wa-count">142</div>
+            <div class="metric-name">📱 WhatsApp Inquiries</div>
+          </div>
+          <div class="analytics-metric-box">
+            <div class="metric-count" id="metric-spark-count">89</div>
+            <div class="metric-name">⚡ Motivation Sparks Ignited</div>
+          </div>
+          <div class="analytics-metric-box">
+            <div class="metric-count" id="metric-story-count">47</div>
+            <div class="metric-name">📸 InstaStory Shares</div>
+          </div>
+          <div class="analytics-metric-box">
+            <div class="metric-count" id="metric-pwa-count">36</div>
+            <div class="metric-name">📲 App Installations</div>
+          </div>
+          <div class="analytics-metric-box">
+            <div class="metric-count" id="metric-pomodoro-count">114</div>
+            <div class="metric-name">⏱️ Focus Sessions Completed</div>
+          </div>
+        </div>
+
+        <div class="card-glass" style="padding: 1.25rem;">
+          <strong style="color: var(--color-imperial-purple);">Edge Storage Architecture:</strong>
+          <p style="font-size: 0.88rem; color: var(--color-text-secondary); margin-top: 0.3rem;">
+            Marquee ticker & batch seat statuses are stored in <strong>Cloudflare KV</strong> for sub-10ms global edge delivery. Anonymous push subscribers and analytics are stored in <strong>Cloudflare D1 (Serverless SQLite)</strong> with atomic SQL execution (100,000 free writes/day). Zero student logins or sensitive data stored.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module">
+    import { initAdminConsole } from '/src/scripts/admin.js';
+    document.addEventListener('DOMContentLoaded', initAdminConsole);
+  </script>
+</body>
+</html>

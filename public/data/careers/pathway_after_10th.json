@@ -1,0 +1,142 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "important_note": "Students can explore every career family, but most professional occupations need further education and adult/work/licence eligibility. Lists below describe educational starts, not immediate job permission.",
+  "entries": [
+    {
+      "id": "after10-science-pcm",
+      "option": "Class 11–12 with Physics, Chemistry and Mathematics",
+      "purpose": "Suitable foundation for many engineering, computing, mathematical-science, aviation and technical routes, subject to specific eligibility.",
+      "pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-science",
+        "route-pilot",
+        "route-architecture",
+        "route-planning",
+        "route-seadeck",
+        "route-seaengine"
+      ],
+      "caution": "Choosing PCM does not make someone eligible for every biology-based medical route."
+    },
+    {
+      "id": "after10-science-pcb",
+      "option": "Class 11–12 with Physics, Chemistry and Biology",
+      "purpose": "Foundation for medical, nursing, life-science and many allied-health routes.",
+      "pathway_ids": [
+        "route-mbbs",
+        "route-bds",
+        "route-nurse",
+        "route-physio",
+        "route-pharmacy",
+        "route-science",
+        "route-agri",
+        "route-vet"
+      ],
+      "caution": "Do not assume PCB alone satisfies mathematics-based engineering, pilot or other technical requirements."
+    },
+    {
+      "id": "after10-science-pcmb",
+      "option": "Class 11–12 with both Mathematics and Biology",
+      "purpose": "Keeps more subject prerequisites available, at a higher study workload.",
+      "pathway_ids": [
+        "route-eng",
+        "route-mbbs",
+        "route-science",
+        "route-agri",
+        "route-pharmacy"
+      ],
+      "caution": "PCMB is not mandatory for every science career and does not guarantee selection."
+    },
+    {
+      "id": "after10-commerce",
+      "option": "Class 11–12 commerce, with or without Mathematics as permitted",
+      "purpose": "Foundation for accounting, finance, business and broader undergraduate routes.",
+      "pathway_ids": [
+        "route-commerce",
+        "route-ca",
+        "route-cs",
+        "route-cma",
+        "route-business",
+        "route-law"
+      ],
+      "caution": "Mathematics can be important for some economics, quantitative, computing and actuarial programmes."
+    },
+    {
+      "id": "after10-arts",
+      "option": "Class 11–12 arts or humanities",
+      "purpose": "Foundation for social sciences, languages, law, education, design, media and public-service preparation.",
+      "pathway_ids": [
+        "route-humanities",
+        "route-law",
+        "route-design",
+        "route-teacher",
+        "route-social"
+      ],
+      "caution": "Arts is not restricted to government exams; specific degrees can still require particular subjects."
+    },
+    {
+      "id": "after10-polytechnic",
+      "option": "Recognized engineering/technology diploma",
+      "purpose": "A practical technical route commonly available after Class 10, often followed by technician work or eligible further study.",
+      "pathway_ids": [
+        "route-poly"
+      ],
+      "caution": "Diploma is not a bachelor engineering degree. Lateral entry is conditional, not automatic at every institution."
+    },
+    {
+      "id": "after10-iti",
+      "option": "ITI/CTS trade education",
+      "purpose": "Structured trade learning with exact eligibility and duration varying by trade.",
+      "pathway_ids": [
+        "route-trade"
+      ],
+      "caution": "Some trades accept Class 8, others require Class 10 with science/mathematics or different qualifications."
+    },
+    {
+      "id": "after10-vocational",
+      "option": "Recognized vocational and skill education",
+      "purpose": "Practical preparation for a defined trade or service, assessed against actual occupational standards.",
+      "pathway_ids": [
+        "route-skill"
+      ],
+      "caution": "Check the exact qualification, awarding authority, practical training and lawful work conditions; avoid placement guarantees."
+    },
+    {
+      "id": "after10-apprenticeship",
+      "option": "Eligible apprenticeship route",
+      "purpose": "Combines structured practical training with the applicable establishment and qualification arrangements.",
+      "pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "caution": "Apprenticeship is not a permanent appointment; age, trade qualification and hazardous-work conditions apply."
+    },
+    {
+      "id": "after10-open-school",
+      "option": "Recognized open schooling or alternative secondary continuation",
+      "purpose": "A route to complete school qualifications while meeting the subject needs of intended further study.",
+      "pathway_ids": [
+        "route-humanities",
+        "route-commerce",
+        "route-science"
+      ],
+      "caution": "Confirm board recognition, practical subjects and target-programme acceptance; alternative schooling is not a blanket subject exemption."
+    },
+    {
+      "id": "after10-basic-digital",
+      "option": "Basic computer and digital-literacy training",
+      "purpose": "Useful supporting skills alongside school, diploma or trade study.",
+      "pathway_ids": [
+        "route-skill"
+      ],
+      "caution": "MS-CIT or any similar basic certificate is not a compulsory gateway to all further education and is not a computing degree."
+    }
+  ]
+}

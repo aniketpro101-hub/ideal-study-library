@@ -1,0 +1,5391 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "entries": [
+    {
+      "career_id": "career-agribusiness-professional",
+      "title": "Agribusiness professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-agricultural-drone-services-professional",
+      "title": "Agricultural drone-services professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-agricultural-engineer",
+      "title": "Agricultural engineer",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-agri"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-agricultural-extension-professional",
+      "title": "Agricultural extension professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-social"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-agronomist",
+      "title": "Agronomist",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-dairy-technologist",
+      "title": "Dairy technologist",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-farm-entrepreneur",
+      "title": "Farm entrepreneur",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-enterprise"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-farm-machinery-service-technician",
+      "title": "Farm-machinery service technician",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-fisheries-and-aquaculture-professional",
+      "title": "Fisheries and aquaculture professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-floriculture-and-nursery-professional",
+      "title": "Floriculture and nursery professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-agri",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-food-safety-and-quality-professional",
+      "title": "Food safety and quality professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-agri"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-food-technologist",
+      "title": "Food technologist",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-agri"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-forestry-scientist",
+      "title": "Forestry scientist",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-horticulture-professional",
+      "title": "Horticulture professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-irrigation-technician",
+      "title": "Irrigation technician",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-agri"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-organic-production-and-certification-support-professional",
+      "title": "Organic production and certification-support professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-plant-breeder",
+      "title": "Plant breeder",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-plant-protection-professional",
+      "title": "Plant protection professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-poultry-production-professional",
+      "title": "Poultry production professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-precision-agriculture-specialist",
+      "title": "Precision agriculture specialist",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-seed-production-professional",
+      "title": "Seed-production professional",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-soil-scientist",
+      "title": "Soil scientist",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-veterinary-assistant-and-animal-care-support",
+      "title": "Veterinary assistant and animal-care support",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-veterinary-surgeon",
+      "title": "Veterinary surgeon",
+      "sector_id": "agriculture",
+      "entry_pathway_ids": [
+        "route-vet"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_agriculture.json"
+    },
+    {
+      "career_id": "career-air-traffic-controller",
+      "title": "Air traffic controller",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-atc"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-air-cargo-operations-professional",
+      "title": "Air-cargo operations professional",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-aviation",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-aircraft-maintenance-licensing-route",
+      "title": "Aircraft maintenance licensing route",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-ame"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-airport-ground-operations-professional",
+      "title": "Airport ground-operations professional",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-aviation",
+        "route-hotel"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-cabin-crew-professional",
+      "title": "Cabin crew professional",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-aviation"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-commercial-pilot",
+      "title": "Commercial pilot",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-pilot"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-drone-remote-pilot",
+      "title": "Drone remote pilot",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-drone-systems-technician",
+      "title": "Drone systems technician",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-eng",
+        "route-trade"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-electro-technical-officer",
+      "title": "Electro-technical officer",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-flight-dispatcher",
+      "title": "Flight dispatcher",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-aviation"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-marine-engineering-officer",
+      "title": "Marine engineering officer",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-seaengine"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-marine-surveyor-progression-route",
+      "title": "Marine surveyor progression route",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-seaengine",
+        "route-seadeck",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-merchant-shipping-deck-officer",
+      "title": "Merchant-shipping deck officer",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-seadeck"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-merchant-shipping-rating",
+      "title": "Merchant-shipping rating",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-rating"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-naval-architect",
+      "title": "Naval architect",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-port-and-terminal-operations-professional",
+      "title": "Port and terminal operations professional",
+      "sector_id": "aviation_maritime",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_aviation_maritime.json"
+    },
+    {
+      "career_id": "career-brand-management-professional",
+      "title": "Brand management professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-business-analyst",
+      "title": "Business analyst",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-business-development-professional",
+      "title": "Business development professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-company-operations-assistant",
+      "title": "Company operations assistant",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-compensation-and-benefits-analyst",
+      "title": "Compensation and benefits analyst",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-customer-success-professional",
+      "title": "Customer-success professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-e-commerce-operations-specialist",
+      "title": "E-commerce operations specialist",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-export-import-documentation-professional",
+      "title": "Export-import documentation professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-facilities-manager",
+      "title": "Facilities manager",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-human-resources-professional",
+      "title": "Human-resources professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-learning-and-development-specialist",
+      "title": "Learning and development specialist",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-teacher"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-management-consultant",
+      "title": "Management consultant",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-market-research-analyst",
+      "title": "Market research analyst",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-operations-manager",
+      "title": "Operations manager",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-procurement-professional",
+      "title": "Procurement professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-product-manager",
+      "title": "Product manager",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-programme-manager",
+      "title": "Programme manager",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-project-coordinator",
+      "title": "Project coordinator",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-real-estate-sales-professional",
+      "title": "Real-estate sales professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-recruiter",
+      "title": "Recruiter",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-retail-manager",
+      "title": "Retail manager",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-sales-professional",
+      "title": "Sales professional",
+      "sector_id": "business",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_business.json"
+    },
+    {
+      "career_id": "career-air-force-officer",
+      "title": "Air Force officer",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-miloff",
+        "route-miltech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-army-officer",
+      "title": "Army officer",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-miloff"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-capf-assistant-commandant",
+      "title": "CAPF assistant commandant",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-capf-constable-and-operational-support-route",
+      "title": "CAPF constable and operational support route",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-gov10",
+        "route-gov12"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-coast-guard-officer-and-enrolled-route",
+      "title": "Coast Guard officer and enrolled route",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-miloff",
+        "route-milrank"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-military-communications-specialist",
+      "title": "Military communications specialist",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-milrank",
+        "route-miltech"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-military-cyber-and-information-systems-route",
+      "title": "Military cyber and information-systems route",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-miltech"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-military-engineering-officer",
+      "title": "Military engineering officer",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-miltech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-military-enlisted-technical-trade",
+      "title": "Military enlisted technical trade",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-milrank",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-military-general-duty-enlisted-route",
+      "title": "Military general-duty enlisted route",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-milrank"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-military-logistics-officer",
+      "title": "Military logistics officer",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-miloff"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-naval-officer",
+      "title": "Naval officer",
+      "sector_id": "defence",
+      "entry_pathway_ids": [
+        "route-miloff",
+        "route-miltech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_defence.json"
+    },
+    {
+      "career_id": "career-2d-animator",
+      "title": "2D animator",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-3d-artist",
+      "title": "3D artist",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-accessory-designer",
+      "title": "Accessory designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-animation-storyboard-artist",
+      "title": "Animation storyboard artist",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-character-animator",
+      "title": "Character animator",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-communication-illustrator",
+      "title": "Communication illustrator",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-exhibition-and-spatial-designer",
+      "title": "Exhibition and spatial designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-fashion-designer",
+      "title": "Fashion designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-furniture-designer",
+      "title": "Furniture designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-game-designer",
+      "title": "Game designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-game-developer",
+      "title": "Game developer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-graphic-designer",
+      "title": "Graphic designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-industrial-product-designer",
+      "title": "Industrial product designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-interior-designer",
+      "title": "Interior designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-level-designer",
+      "title": "Level designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-motion-graphics-designer",
+      "title": "Motion graphics designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-packaging-designer",
+      "title": "Packaging designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-service-designer",
+      "title": "Service designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-business"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-technical-artist",
+      "title": "Technical artist",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-textile-designer",
+      "title": "Textile designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-ui-designer",
+      "title": "UI designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-ux-and-interaction-designer",
+      "title": "UX and interaction designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-ux-researcher",
+      "title": "UX researcher",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-humanities"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-vfx-compositor",
+      "title": "VFX compositor",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-visual-identity-designer",
+      "title": "Visual identity designer",
+      "sector_id": "design",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_design.json"
+    },
+    {
+      "career_id": "career-academic-counsellor-and-student-adviser",
+      "title": "Academic counsellor and student adviser",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-psych"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-college-lecturer-and-faculty-route",
+      "title": "College lecturer and faculty route",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-academic"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-corporate-trainer",
+      "title": "Corporate trainer",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-teacher"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-early-childhood-educator",
+      "title": "Early-childhood educator",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-educational-assessment-developer",
+      "title": "Educational assessment developer",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-academic"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-educational-technology-specialist",
+      "title": "Educational technology specialist",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-teacher"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-instructional-designer",
+      "title": "Instructional designer",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-design"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-language-teacher",
+      "title": "Language teacher",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-teacher"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-learning-experience-designer",
+      "title": "Learning-experience designer",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-teacher"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-librarian-and-information-professional",
+      "title": "Librarian and information professional",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-music-and-arts-educator",
+      "title": "Music and arts educator",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-primary-school-teacher",
+      "title": "Primary school teacher",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-private-tutor",
+      "title": "Private tutor",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-secondary-subject-teacher",
+      "title": "Secondary subject teacher",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-senior-secondary-teacher",
+      "title": "Senior-secondary teacher",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-academic"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-special-educator",
+      "title": "Special educator",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-specialedu"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-vocational-instructor",
+      "title": "Vocational instructor",
+      "sector_id": "education",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-teacher"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_education.json"
+    },
+    {
+      "career_id": "career-aerospace-engineer",
+      "title": "Aerospace engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-architect",
+      "title": "Architect",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-architecture"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-automotive-engineer",
+      "title": "Automotive engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-bim-coordinator",
+      "title": "BIM coordinator",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-architecture",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-biomedical-engineer",
+      "title": "Biomedical engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-ceramics-and-glass-technologist",
+      "title": "Ceramics and glass technologist",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-chemical-process-engineer",
+      "title": "Chemical process engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-chip-packaging-and-test-engineer",
+      "title": "Chip packaging and test engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-civil-structural-engineer",
+      "title": "Civil structural engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-construction-site-engineer",
+      "title": "Construction site engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-electrical-power-engineer",
+      "title": "Electrical power engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-electronics-design-engineer",
+      "title": "Electronics design engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-embedded-systems-engineer",
+      "title": "Embedded systems engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-geotechnical-engineer",
+      "title": "Geotechnical engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-industrial-automation-engineer",
+      "title": "Industrial automation engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-industrial-engineer",
+      "title": "Industrial engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-industrial-quality-engineer",
+      "title": "Industrial quality engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-industrial-safety-professional",
+      "title": "Industrial safety professional",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-instrumentation-engineer",
+      "title": "Instrumentation engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-materials-and-metallurgical-engineer",
+      "title": "Materials and metallurgical engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-mechanical-design-engineer",
+      "title": "Mechanical design engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-mechatronics-engineer",
+      "title": "Mechatronics engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-mining-engineer",
+      "title": "Mining engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-petroleum-engineer",
+      "title": "Petroleum engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-polymer-and-plastics-engineer",
+      "title": "Polymer and plastics engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-power-electronics-engineer",
+      "title": "Power electronics engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-production-engineer",
+      "title": "Production engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-quantity-surveyor",
+      "title": "Quantity surveyor",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-reliability-and-maintenance-engineer",
+      "title": "Reliability and maintenance engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-rf-and-antenna-engineer",
+      "title": "RF and antenna engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-robotics-engineer",
+      "title": "Robotics engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-semiconductor-process-engineer",
+      "title": "Semiconductor process engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-semiconductor-verification-engineer",
+      "title": "Semiconductor verification engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-telecommunications-engineer",
+      "title": "Telecommunications engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-textile-engineer",
+      "title": "Textile engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-transportation-engineer",
+      "title": "Transportation engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-urban-and-regional-planner",
+      "title": "Urban and regional planner",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-planning"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-vlsi-design-engineer",
+      "title": "VLSI design engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-water-resources-engineer",
+      "title": "Water-resources engineer",
+      "sector_id": "engineering",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_engineering.json"
+    },
+    {
+      "career_id": "career-battery-systems-engineer",
+      "title": "Battery systems engineer",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-battery-testing-technician",
+      "title": "Battery testing technician",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-carbon-accounting-analyst",
+      "title": "Carbon accounting analyst",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-commerce"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-circular-economy-analyst",
+      "title": "Circular-economy analyst",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-business"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-climate-risk-analyst",
+      "title": "Climate-risk analyst",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-commerce",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-e-waste-recycling-technician",
+      "title": "E-waste recycling technician",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-ecologist-and-conservation-scientist",
+      "title": "Ecologist and conservation scientist",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-energy-auditor-progression-route",
+      "title": "Energy auditor progression route",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-environmental-engineer",
+      "title": "Environmental engineer",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-environmental-scientist",
+      "title": "Environmental scientist",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-ev-charging-infrastructure-engineer",
+      "title": "EV charging-infrastructure engineer",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-geospatial-survey-professional",
+      "title": "Geospatial survey professional",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-gis-and-remote-sensing-analyst",
+      "title": "GIS and remote-sensing analyst",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-agri"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-green-hydrogen-process-professional",
+      "title": "Green-hydrogen process professional",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-renewable-energy-engineer",
+      "title": "Renewable-energy engineer",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-solar-project-engineer",
+      "title": "Solar project engineer",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-sustainability-reporting-analyst",
+      "title": "Sustainability reporting analyst",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-wildlife-biologist",
+      "title": "Wildlife biologist",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-wind-energy-technician",
+      "title": "Wind-energy technician",
+      "sector_id": "environment_energy",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_environment_energy.json"
+    },
+    {
+      "career_id": "career-actuarial-professional",
+      "title": "Actuarial professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-actuary"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-bank-customer-service-associate",
+      "title": "Bank customer-service associate",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-bank"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-bank-probationary-officer",
+      "title": "Bank probationary officer",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-bank"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-bookkeeper-and-accounts-assistant",
+      "title": "Bookkeeper and accounts assistant",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-chartered-accountant",
+      "title": "Chartered accountant",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-ca"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-company-secretary",
+      "title": "Company secretary",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-cs"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-compliance-and-aml-analyst",
+      "title": "Compliance and AML analyst",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-cost-and-management-accountant",
+      "title": "Cost and management accountant",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-cma"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-credit-analyst",
+      "title": "Credit analyst",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-financial-accountant",
+      "title": "Financial accountant",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-ca",
+        "route-cma"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-financial-planner",
+      "title": "Financial planner",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-financial-planning-and-analysis-professional",
+      "title": "Financial planning and analysis professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-cma",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-financial-risk-analyst",
+      "title": "Financial risk analyst",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-fintech-product-analyst",
+      "title": "Fintech product analyst",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-it",
+        "route-business"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-forensic-accounting-professional",
+      "title": "Forensic accounting professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-ca",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-fraud-risk-analyst",
+      "title": "Fraud risk analyst",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-insurance-claims-professional",
+      "title": "Insurance claims professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-insurance-distribution-professional",
+      "title": "Insurance distribution professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-insurance-surveyor-and-loss-assessor",
+      "title": "Insurance surveyor and loss assessor",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-insurance-underwriter",
+      "title": "Insurance underwriter",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-internal-audit-professional",
+      "title": "Internal audit professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-ca",
+        "route-cma"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-investment-research-analyst",
+      "title": "Investment research analyst",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-portfolio-management-professional",
+      "title": "Portfolio management professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-quantitative-finance-analyst",
+      "title": "Quantitative finance analyst",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-tax-compliance-associate",
+      "title": "Tax compliance associate",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-ca"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-treasury-professional",
+      "title": "Treasury professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-wealth-management-professional",
+      "title": "Wealth-management professional",
+      "sector_id": "finance",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_finance.json"
+    },
+    {
+      "career_id": "career-administrative-civil-service-officer",
+      "title": "Administrative civil-service officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-assistant-section-officer",
+      "title": "Assistant section officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-central-bank-and-regulatory-officer-route",
+      "title": "Central-bank and regulatory officer route",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad",
+        "route-govscience"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-diplomatic-service-officer",
+      "title": "Diplomatic service officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-forest-guard-and-field-support-route",
+      "title": "Forest guard and field-support route",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-gov12"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-forest-service-officer",
+      "title": "Forest-service officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govscience"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-government-audit-and-accounts-officer-route",
+      "title": "Government audit and accounts officer route",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-government-auditor",
+      "title": "Government auditor",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-government-clerical-and-data-entry-employee",
+      "title": "Government clerical and data-entry employee",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-gov12"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-government-economic-service-professional",
+      "title": "Government economic-service professional",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govscience"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-government-engineering-services-officer",
+      "title": "Government engineering-services officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govtech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-government-information-service-officer",
+      "title": "Government information-service officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-government-scientific-and-technical-assistant",
+      "title": "Government scientific and technical assistant",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govscience",
+        "route-govtech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-ips-officer",
+      "title": "IPS officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-labour-and-social-security-administration-route",
+      "title": "Labour and social-security administration route",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-local-government-administrative-employee",
+      "title": "Local-government administrative employee",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad",
+        "route-gov12"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-maharashtra-state-service-officer",
+      "title": "Maharashtra state-service officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-police-constable",
+      "title": "Police constable",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-police"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-police-sub-inspector",
+      "title": "Police sub-inspector",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad",
+        "route-police"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-postal-operations-employee",
+      "title": "Postal operations employee",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-gov10",
+        "route-gov12",
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-public-sector-banking-officer",
+      "title": "Public-sector banking officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-bank"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-public-sector-enterprise-engineer",
+      "title": "Public-sector enterprise engineer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govtech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-railway-commercial-and-ticketing-professional",
+      "title": "Railway commercial and ticketing professional",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-gov12",
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-railway-locomotive-pilot-progression-route",
+      "title": "Railway locomotive pilot progression route",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govtech",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-railway-station-master",
+      "title": "Railway station master",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-railway-technician",
+      "title": "Railway technician",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-govtech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-railway-train-manager",
+      "title": "Railway train manager",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-revenue-service-officer",
+      "title": "Revenue service officer",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-upsc"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-statistical-officer-and-investigator-route",
+      "title": "Statistical officer and investigator route",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govscience"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-tax-inspector",
+      "title": "Tax inspector",
+      "sector_id": "government",
+      "entry_pathway_ids": [
+        "route-govgrad"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_government.json"
+    },
+    {
+      "career_id": "career-anaesthesia-technologist",
+      "title": "Anaesthesia technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-anaesthesiologist",
+      "title": "Anaesthesiologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-audiologist",
+      "title": "Audiologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-speech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-ayurvedic-physician",
+      "title": "Ayurvedic physician",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-ayurveda"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-cardiac-care-technologist",
+      "title": "Cardiac care technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-clinical-pharmacy-professional",
+      "title": "Clinical pharmacy professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-pharmd",
+        "route-pharmacy"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-clinical-psychologist",
+      "title": "Clinical psychologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-clinicalpsych"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-community-health-nurse",
+      "title": "Community health nurse",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-nurse"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-counselling-psychologist",
+      "title": "Counselling psychologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-psych"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-dentist",
+      "title": "Dentist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-bds"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-dialysis-technologist",
+      "title": "Dialysis technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-dietitian-and-nutrition-professional",
+      "title": "Dietitian and nutrition professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-nutrition"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-emergency-medical-technician",
+      "title": "Emergency medical technician",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-emergency-medicine-specialist",
+      "title": "Emergency medicine specialist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-general-medical-practitioner",
+      "title": "General medical practitioner",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-mbbs"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-geriatric-care-assistant",
+      "title": "Geriatric care assistant",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-health-information-manager",
+      "title": "Health information manager",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it",
+        "route-allied"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-healthcare-quality-coordinator",
+      "title": "Healthcare quality coordinator",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-allied",
+        "route-nurse"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-homoeopathic-physician",
+      "title": "Homoeopathic physician",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-homeopathy"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-hospital-administrator",
+      "title": "Hospital administrator",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-infection-prevention-professional",
+      "title": "Infection prevention professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-nurse",
+        "route-medicalpg",
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-medical-coding-professional",
+      "title": "Medical coding professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied",
+        "route-science",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-medical-imaging-technologist",
+      "title": "Medical imaging technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-medical-laboratory-technologist",
+      "title": "Medical laboratory technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-midwife",
+      "title": "Midwife",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-nurse"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-naturopathy-professional",
+      "title": "Naturopathy professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-naturopathy"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-obstetrician-and-gynaecologist",
+      "title": "Obstetrician and gynaecologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-occupational-therapist",
+      "title": "Occupational therapist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-occupational"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-operation-theatre-technologist",
+      "title": "Operation theatre technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-ophthalmologist",
+      "title": "Ophthalmologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-optometrist",
+      "title": "Optometrist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-optometry"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-paediatrician",
+      "title": "Paediatrician",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-pathologist",
+      "title": "Pathologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-perfusion-technologist",
+      "title": "Perfusion technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-physician-specialist",
+      "title": "Physician specialist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-physiotherapist",
+      "title": "Physiotherapist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-physio"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-prosthetics-and-orthotics-professional",
+      "title": "Prosthetics and orthotics professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-prosthetics"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-psychiatrist",
+      "title": "Psychiatrist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-public-health-professional",
+      "title": "Public health professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-social",
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-radiologist",
+      "title": "Radiologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-radiotherapy-technologist",
+      "title": "Radiotherapy technologist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-registered-nurse",
+      "title": "Registered nurse",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-nurse"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-registered-pharmacist",
+      "title": "Registered pharmacist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-pharmacy"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-respiratory-therapist",
+      "title": "Respiratory therapist",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-siddha-physician",
+      "title": "Siddha physician",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-siddha"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-speech-language-professional",
+      "title": "Speech-language professional",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-speech"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-surgeon",
+      "title": "Surgeon",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-medicalpg"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-unani-physician",
+      "title": "Unani physician",
+      "sector_id": "healthcare",
+      "entry_pathway_ids": [
+        "route-unani"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_healthcare.json"
+    },
+    {
+      "career_id": "career-adventure-tourism-professional",
+      "title": "Adventure tourism professional",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-hotel"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-baker-and-pastry-professional",
+      "title": "Baker and pastry professional",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-chef-and-culinary-professional",
+      "title": "Chef and culinary professional",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-cruise-hospitality-employee",
+      "title": "Cruise hospitality employee",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-event-coordinator",
+      "title": "Event coordinator",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-food-and-beverage-service-professional",
+      "title": "Food and beverage service professional",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-food-service-entrepreneur",
+      "title": "Food-service entrepreneur",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-enterprise"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-hospitality-operations-manager",
+      "title": "Hospitality operations manager",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-hotel-front-office-professional",
+      "title": "Hotel front-office professional",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-hotel-revenue-analyst",
+      "title": "Hotel revenue analyst",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-commerce"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-housekeeping-professional",
+      "title": "Housekeeping professional",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-tour-guide",
+      "title": "Tour guide",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-tour-operator",
+      "title": "Tour operator",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-enterprise"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-travel-consultant",
+      "title": "Travel consultant",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-wedding-planner",
+      "title": "Wedding planner",
+      "sector_id": "hospitality",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-enterprise"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_hospitality.json"
+    },
+    {
+      "career_id": "career-archaeologist",
+      "title": "Archaeologist",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-archivist",
+      "title": "Archivist",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-art-and-heritage-conservator",
+      "title": "Art and heritage conservator",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science",
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-interpreter",
+      "title": "Interpreter",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-linguist",
+      "title": "Linguist",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-literary-writer",
+      "title": "Literary writer",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-localization-professional",
+      "title": "Localization professional",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-museum-professional",
+      "title": "Museum professional",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-publishing-professional",
+      "title": "Publishing professional",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-translator",
+      "title": "Translator",
+      "sector_id": "languages_culture",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_languages_culture.json"
+    },
+    {
+      "career_id": "career-advocate",
+      "title": "Advocate",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-corporate-legal-counsel",
+      "title": "Corporate legal counsel",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-cyber-law-support-analyst",
+      "title": "Cyber-law support analyst",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-development-economist",
+      "title": "Development economist",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-intellectual-property-professional",
+      "title": "Intellectual-property professional",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-judicial-services-candidate-and-officer-route",
+      "title": "Judicial services candidate and officer route",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-legal-researcher",
+      "title": "Legal researcher",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-legislative-research-professional",
+      "title": "Legislative research professional",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-litigation-support-professional",
+      "title": "Litigation support professional",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-mediator",
+      "title": "Mediator",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-public-affairs-professional",
+      "title": "Public affairs professional",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-law",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-public-policy-analyst",
+      "title": "Public policy analyst",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science",
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-public-prosecutor-route",
+      "title": "Public prosecutor route",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-regulatory-compliance-professional",
+      "title": "Regulatory compliance professional",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law",
+        "route-business",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-technology-and-privacy-lawyer",
+      "title": "Technology and privacy lawyer",
+      "sector_id": "law_policy",
+      "entry_pathway_ids": [
+        "route-law"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_law_policy.json"
+    },
+    {
+      "career_id": "career-cold-chain-operations-specialist",
+      "title": "Cold-chain operations specialist",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-science",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-customs-broker-licensing-route",
+      "title": "Customs broker licensing route",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-law",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-demand-planner",
+      "title": "Demand planner",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-fleet-coordinator",
+      "title": "Fleet coordinator",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-freight-forwarding-professional",
+      "title": "Freight-forwarding professional",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-inventory-controller",
+      "title": "Inventory controller",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-last-mile-delivery-operations-professional",
+      "title": "Last-mile delivery operations professional",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-logistics-optimization-analyst",
+      "title": "Logistics optimization analyst",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-business"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-packaging-operations-technologist",
+      "title": "Packaging operations technologist",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-poly",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-quality-and-traceability-coordinator",
+      "title": "Quality and traceability coordinator",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-supply-chain-analyst",
+      "title": "Supply-chain analyst",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-eng",
+        "route-commerce"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-warehouse-operations-professional",
+      "title": "Warehouse operations professional",
+      "sector_id": "logistics",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_logistics.json"
+    },
+    {
+      "career_id": "career-advertising-account-professional",
+      "title": "Advertising account professional",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-broadcast-presenter",
+      "title": "Broadcast presenter",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-cinematographer",
+      "title": "Cinematographer",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-content-editor",
+      "title": "Content editor",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-copywriter",
+      "title": "Copywriter",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-corporate-communications-professional",
+      "title": "Corporate communications professional",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-data-journalist",
+      "title": "Data journalist",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-digital-marketing-specialist",
+      "title": "Digital marketing specialist",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-film-and-television-director",
+      "title": "Film and television director",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-independent-digital-creator",
+      "title": "Independent digital creator",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-enterprise"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-investigative-researcher",
+      "title": "Investigative researcher",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-law"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-journalist-and-reporter",
+      "title": "Journalist and reporter",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-music-producer",
+      "title": "Music producer",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-performance-marketing-analyst",
+      "title": "Performance marketing analyst",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-commerce",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-photographer",
+      "title": "Photographer",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-podcast-producer",
+      "title": "Podcast producer",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-production-coordinator",
+      "title": "Production coordinator",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-public-relations-professional",
+      "title": "Public relations professional",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-screenwriter",
+      "title": "Screenwriter",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-search-engine-optimization-specialist",
+      "title": "Search engine optimization specialist",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-social-media-manager",
+      "title": "Social-media manager",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-sound-recordist-and-audio-engineer",
+      "title": "Sound recordist and audio engineer",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-technical-and-educational-content-developer",
+      "title": "Technical and educational content developer",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-humanities",
+        "route-it"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-video-editor",
+      "title": "Video editor",
+      "sector_id": "media",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_media.json"
+    },
+    {
+      "career_id": "career-actor",
+      "title": "Actor",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-choreographer",
+      "title": "Choreographer",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-independent-visual-artist",
+      "title": "Independent visual artist",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-instrumental-musician",
+      "title": "Instrumental musician",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-music-composer",
+      "title": "Music composer",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-professional-dancer",
+      "title": "Professional dancer",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-sport"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-sculptor",
+      "title": "Sculptor",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-singer",
+      "title": "Singer",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-theatre-stage-manager",
+      "title": "Theatre stage manager",
+      "sector_id": "performing_arts",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_performing_arts.json"
+    },
+    {
+      "career_id": "career-astronomer-and-astrophysicist",
+      "title": "Astronomer and astrophysicist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-biochemist",
+      "title": "Biochemist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-bioinformatics-analyst",
+      "title": "Bioinformatics analyst",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-biologist",
+      "title": "Biologist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-biostatistician",
+      "title": "Biostatistician",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-biotechnologist",
+      "title": "Biotechnologist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-chemist",
+      "title": "Chemist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-clinical-data-manager",
+      "title": "Clinical data manager",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-clinical-research-coordinator",
+      "title": "Clinical research coordinator",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-forensic-scientist",
+      "title": "Forensic scientist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-formulation-scientist",
+      "title": "Formulation scientist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-pharmacy",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-genomics-analyst",
+      "title": "Genomics analyst",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-geologist",
+      "title": "Geologist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-geophysicist",
+      "title": "Geophysicist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-hydrologist",
+      "title": "Hydrologist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-industrial-research-scientist",
+      "title": "Industrial research scientist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-mathematician",
+      "title": "Mathematician",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-medical-physicist",
+      "title": "Medical physicist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-medicalphysics"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-meteorologist",
+      "title": "Meteorologist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-microbiologist",
+      "title": "Microbiologist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-molecular-biologist",
+      "title": "Molecular biologist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-nanomaterials-researcher",
+      "title": "Nanomaterials researcher",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-oceanographer",
+      "title": "Oceanographer",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-pharmacovigilance-associate",
+      "title": "Pharmacovigilance associate",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-pharmacy",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-physicist",
+      "title": "Physicist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-regulatory-affairs-professional",
+      "title": "Regulatory affairs professional",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-pharmacy",
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-scientific-instrument-specialist",
+      "title": "Scientific instrument specialist",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-statistician",
+      "title": "Statistician",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-technical-standards-and-metrology-analyst",
+      "title": "Technical standards and metrology analyst",
+      "sector_id": "science",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_science.json"
+    },
+    {
+      "career_id": "career-apparel-tailor-and-pattern-maker",
+      "title": "Apparel tailor and pattern maker",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-automotive-body-repair-technician",
+      "title": "Automotive body-repair technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-automotive-paint-technician",
+      "title": "Automotive paint technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-beauty-and-skin-care-service-professional",
+      "title": "Beauty and skin-care service professional",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-cad-drafter",
+      "title": "CAD drafter",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-carpenter",
+      "title": "Carpenter",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-cnc-operator-and-setter",
+      "title": "CNC operator and setter",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-commercial-driver",
+      "title": "Commercial driver",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-computer-hardware-technician",
+      "title": "Computer hardware technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-construction-painter",
+      "title": "Construction painter",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-diesel-mechanic",
+      "title": "Diesel mechanic",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-electrical-maintenance-technician",
+      "title": "Electrical maintenance technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-electrician",
+      "title": "Electrician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-electronics-service-technician",
+      "title": "Electronics service technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-ev-service-technician",
+      "title": "EV service technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-fibre-optic-technician",
+      "title": "Fibre-optic technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-fitter",
+      "title": "Fitter",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-furniture-maker",
+      "title": "Furniture maker",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-gems-and-diamond-grading-professional",
+      "title": "Gems and diamond grading professional",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-hair-stylist",
+      "title": "Hair stylist",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-heavy-equipment-operator",
+      "title": "Heavy-equipment operator",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-industrial-instrumentation-technician",
+      "title": "Industrial instrumentation technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-industrial-machine-mechanic",
+      "title": "Industrial machine mechanic",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-industrial-sewing-operator",
+      "title": "Industrial sewing operator",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-jewellery-craft-technician",
+      "title": "Jewellery craft technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-land-survey-technician",
+      "title": "Land-survey technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-lift-and-escalator-technician",
+      "title": "Lift and escalator technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-machinist",
+      "title": "Machinist",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-make-up-artist",
+      "title": "Make-up artist",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-mason",
+      "title": "Mason",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-mobile-device-repair-technician",
+      "title": "Mobile-device repair technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-motor-vehicle-mechanic",
+      "title": "Motor-vehicle mechanic",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-nail-technician",
+      "title": "Nail technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-plumber",
+      "title": "Plumber",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-printing-machine-operator",
+      "title": "Printing machine operator",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-private-security-professional",
+      "title": "Private security professional",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-refrigeration-and-air-conditioning-technician",
+      "title": "Refrigeration and air-conditioning technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-solar-installation-technician",
+      "title": "Solar installation technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-telecom-field-technician",
+      "title": "Telecom field technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-tiling-technician",
+      "title": "Tiling technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-tool-and-die-maker",
+      "title": "Tool and die maker",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-turner",
+      "title": "Turner",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-two-wheeler-service-technician",
+      "title": "Two-wheeler service technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-wastewater-plant-technician",
+      "title": "Wastewater plant technician",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-water-treatment-plant-operator",
+      "title": "Water-treatment plant operator",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-welder",
+      "title": "Welder",
+      "sector_id": "skilled_trades",
+      "entry_pathway_ids": [
+        "route-trade"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_skilled_trades.json"
+    },
+    {
+      "career_id": "career-child-protection-programme-professional",
+      "title": "Child-protection programme professional",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-psych"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-childcare-assistant",
+      "title": "Childcare assistant",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-community-development-professional",
+      "title": "Community development professional",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-humanities"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-community-health-programme-coordinator",
+      "title": "Community health programme coordinator",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-allied"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-csr-programme-professional",
+      "title": "CSR programme professional",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-development-research-associate",
+      "title": "Development research associate",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-disability-inclusion-coordinator",
+      "title": "Disability inclusion coordinator",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-design"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-fundraising-and-grants-professional",
+      "title": "Fundraising and grants professional",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-monitoring-and-evaluation-analyst",
+      "title": "Monitoring and evaluation analyst",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-science",
+        "route-humanities"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-ngo-programme-coordinator",
+      "title": "NGO programme coordinator",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-social-worker",
+      "title": "Social worker",
+      "sector_id": "social_services",
+      "entry_pathway_ids": [
+        "route-social"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_social_services.json"
+    },
+    {
+      "career_id": "career-competitive-athlete",
+      "title": "Competitive athlete",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-esports-operations-professional",
+      "title": "Esports operations professional",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-fitness-trainer",
+      "title": "Fitness trainer",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-outdoor-recreation-instructor",
+      "title": "Outdoor recreation instructor",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-physical-education-teacher",
+      "title": "Physical education teacher",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-sport"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-sports-coach",
+      "title": "Sports coach",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-sports-manager",
+      "title": "Sports manager",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-sports-official-and-referee",
+      "title": "Sports official and referee",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-sports-performance-analyst",
+      "title": "Sports performance analyst",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-science",
+        "route-it"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-sports-psychology-professional",
+      "title": "Sports psychology professional",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-psych"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-strength-and-conditioning-coach",
+      "title": "Strength and conditioning coach",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-yoga-instructor",
+      "title": "Yoga instructor",
+      "sector_id": "sports_wellness",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_sports_wellness.json"
+    },
+    {
+      "career_id": "career-accessibility-specialist",
+      "title": "Accessibility specialist",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-design"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-ai-and-machine-learning-engineer",
+      "title": "AI and machine learning engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-ai-evaluation-and-safety-analyst",
+      "title": "AI evaluation and safety analyst",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science",
+        "route-humanities"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-application-security-engineer",
+      "title": "Application security engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-ar-and-vr-developer",
+      "title": "AR and VR developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng",
+        "route-design"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-backend-developer",
+      "title": "Backend developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-blockchain-application-developer",
+      "title": "Blockchain application developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-business-intelligence-developer",
+      "title": "Business intelligence developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-commerce"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-cloud-engineer",
+      "title": "Cloud engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-cloud-security-engineer",
+      "title": "Cloud security engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-computer-vision-engineer",
+      "title": "Computer vision engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-crm-implementation-specialist",
+      "title": "CRM implementation specialist",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-it"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-cybersecurity-analyst",
+      "title": "Cybersecurity analyst",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-data-analyst",
+      "title": "Data analyst",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-commerce",
+        "route-science"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-data-engineer",
+      "title": "Data engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-data-scientist",
+      "title": "Data scientist",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-data-centre-operations-technician",
+      "title": "Data-centre operations technician",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-eng",
+        "route-trade"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-database-administrator",
+      "title": "Database administrator",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-devops-engineer",
+      "title": "DevOps engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-digital-forensics-examiner",
+      "title": "Digital forensics examiner",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-erp-functional-consultant",
+      "title": "ERP functional consultant",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business",
+        "route-it"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-fintech-software-engineer",
+      "title": "Fintech software engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-frontend-web-developer",
+      "title": "Frontend web developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-generative-ai-application-developer",
+      "title": "Generative AI application developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-geospatial-software-developer",
+      "title": "Geospatial software developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-it-service-management-analyst",
+      "title": "IT service-management analyst",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-business"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-it-support-technician",
+      "title": "IT support technician",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-poly",
+        "route-trade",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-mlops-engineer",
+      "title": "MLOps engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-mobile-application-developer",
+      "title": "Mobile application developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-skill"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-natural-language-processing-engineer",
+      "title": "Natural language processing engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-science"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-network-engineer",
+      "title": "Network engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-it",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-penetration-tester",
+      "title": "Penetration tester",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-privacy-and-data-governance-specialist",
+      "title": "Privacy and data-governance specialist",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-law",
+        "route-business"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-site-reliability-engineer",
+      "title": "Site reliability engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": true,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-software-application-developer",
+      "title": "Software application developer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-software-test-engineer",
+      "title": "Software test engineer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-systems-administrator",
+      "title": "Systems administrator",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-poly"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    },
+    {
+      "career_id": "career-technical-writer",
+      "title": "Technical writer",
+      "sector_id": "technology",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-it",
+        "route-eng"
+      ],
+      "modern_specialization": false,
+      "sector_file": "careers_technology.json"
+    }
+  ]
+}

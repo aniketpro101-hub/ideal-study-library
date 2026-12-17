@@ -1,0 +1,343 @@
+{
+  "business": {
+    "name": "Ideal Study Library - Study Rooms, Reading Rooms",
+    "brand_name": "Ideal Study Library",
+    "vernacular_name": "आयडियल स्टडी लायब्ररी (अभ्यासिका)",
+    "tagline": "Explore the World of Knowledge",
+    "sub_tagline": "24/7 Study Room & Reading Room for Focused Learning and Academic Success",
+    "short_description": "24/7 study library offering a peaceful, disciplined environment with comfortable ergonomic seating, private cubicles, high-speed Wi-Fi, and complete amenities near Nerul Railway Station.",
+    "category": "Study Library / Reading Room / Educational Co-working Space",
+    "former_name": "Visions Library (historically transitioned and expanded)",
+    "established_years": "Over 8+ years in operation (serving students and professionals)",
+    "status": "Active & Operating 24/7",
+    "logos": {
+      "original_transparent_png": "ideal-study-library-logo-original.png",
+      "original_icon_png": "ideal-study-library-icon.png",
+      "modern_concept_jpg": "ideal-study-library-logo-modern-concept.jpg",
+      "modern_concept_transparent_png": "ideal-study-library-logo-modern-concept-transparent.png",
+      "modern_3d_mockup_jpg": "ideal-study-library-logo-3d-reception-mockup.jpg",
+      "vector_svg_light": "ideal-study-library-logo-modern.svg",
+      "vector_svg_dark": "ideal-study-library-logo-dark.svg",
+      "favicon_svg": "ideal-study-library-favicon.svg"
+    }
+  },
+  "contact": {
+    "phone_primary": "080838 59535",
+    "phone_alternate": "+91 80838 59535",
+    "mobile_whatsapp": "+91 84520 98352",
+    "phone_numbers": [
+      "+91 84520 98352",
+      "+91 80838 59535",
+      "080838 59535"
+    ],
+    "full_address": "Chandrai Arcade CHS, Office No. 204, 2nd Floor, Plot No. A-24-26, Sector-20, Nerul (West), Navi Mumbai, Maharashtra 400706, India",
+    "address_breakdown": {
+      "office_no": "Office No - 204, 2nd Floor",
+      "building": "Chandrai Arcade CHS",
+      "plot": "Plot No A- 24-26",
+      "sector": "Sector 20",
+      "area": "Nerul West",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "pincode": "400706",
+      "country": "India"
+    },
+    "landmarks": [
+      "Opposite Nerul Railway Station (West)",
+      "Behind Apollo Pharmacy (Nerul Station)",
+      "2 minutes walking distance from Nerul Railway Station"
+    ],
+    "transit_details": {
+      "walking": "2 minutes walk from Nerul Railway Station (West side)",
+      "train": "8 mins from major nearby transit stops",
+      "driving": "3 mins from Sector 20 junction"
+    },
+    "payment_methods": [
+      "UPI (PhonePe / Google Pay / Paytm QR)",
+      "Cash",
+      "Net Banking"
+    ]
+  },
+  "operating_hours": {
+    "schedule": "Open 24 Hours / 7 Days a week / 365 Days a year",
+    "is_24_7": true,
+    "days_open": "Monday to Sunday (All 365 days)",
+    "night_study_available": true
+  },
+  "ratings_and_social_proof": {
+    "google_rating": 4.7,
+    "google_review_count": 331,
+    "justdial_rating": 4.9,
+    "justdial_votes": 422,
+    "total_positive_ratings": 753,
+    "rating_highlights": [
+      "Good environment, nice place to study, resonable fees ...good facilities",
+      "Good Atmosphere, Reasonable fees(Comparatively), Humble Staff and owner.",
+      "Good infrastructure and seating arrangement .one should definitely visit"
+    ]
+  },
+  "amenities_and_facilities": [
+    {
+      "id": "open-24x7",
+      "name": "24/7 Access (Open 365 Days)",
+      "category": "Accessibility",
+      "description": "Round-the-clock uninterrupted access tailored for early risers, day learners, and late-night study sessions."
+    },
+    {
+      "id": "private-desks",
+      "name": "Personal Study Cubicles",
+      "category": "Workspace",
+      "description": "Individually numbered white laminated study desks with partition curves providing maximum personal privacy and zero visual distractions."
+    },
+    {
+      "id": "dedicated-charging",
+      "name": "Dedicated Power Sockets & Light Switch",
+      "category": "Electrical & Tech",
+      "description": "Every individual desk is equipped with its own 3-pin universal power outlet and light switch for charging laptops, tablets, and phones."
+    },
+    {
+      "id": "individual-led-lights",
+      "name": "Individual Desk Reading Light",
+      "category": "Lighting",
+      "description": "Dedicated overhead LED glare-free tube light installed under the top shelf of each cubicle, ensuring eye-friendly illumination."
+    },
+    {
+      "id": "soft-pinboard",
+      "name": "Integrated Pin-up Softboard",
+      "category": "Productivity",
+      "description": "Felt/cork pin-up backing board in each cubicle to pin timetables, daily study schedules, motivational quotes, and revision formulas."
+    },
+    {
+      "id": "ergonomic-chairs",
+      "name": "High-Back Ergonomic Executive Chairs",
+      "category": "Seating",
+      "description": "Cushioned executive leatherette swivel chairs equipped with armrests, lumbar support, height adjustment, and caster wheels designed for pain-free long study hours."
+    },
+    {
+      "id": "air-conditioned",
+      "name": "Fully Air-Conditioned Rooms",
+      "category": "Climate",
+      "description": "Split AC cooling system maintaining a comfortable temperature and fresh airflow throughout all seasons. Both AC and non-AC sections available."
+    },
+    {
+      "id": "free-wifi",
+      "name": "High-Speed Free Wi-Fi",
+      "category": "Internet",
+      "description": "Smooth, high-speed, unlimited wireless internet connectivity for streaming video lectures, downloading study materials, and online mock tests."
+    },
+    {
+      "id": "ro-water-purifier",
+      "name": "Advanced RO Purified Water Dispenser",
+      "category": "Refreshment",
+      "description": "State-of-the-art electronic RO filtration dispenser offering 3 water temperature options: Hot Water, Cold Water, and Normal/Room Temperature water."
+    },
+    {
+      "id": "lockers",
+      "name": "Personal Lockable Storage Lockers",
+      "category": "Storage",
+      "description": "Sturdy metal locker cabinets with individual keys allowing students to safely keep heavy reference books, bags, and study notes overnight."
+    },
+    {
+      "id": "cctv-surveillance",
+      "name": "24/7 CCTV Security Surveillance",
+      "category": "Security & Safety",
+      "description": "Complete continuous CCTV camera coverage across all aisles, entry points, and halls ensuring a secure, peaceful, and safe study space (especially for female students and night scholars)."
+    },
+    {
+      "id": "separate-lunch-room",
+      "name": "Dedicated Separate Lunch & Dining Room",
+      "category": "Facility",
+      "description": "Separate dedicated pantry/lunch room so students can enjoy their meals without spreading food odors or disturbing silence in the reading halls."
+    },
+    {
+      "id": "discussion-room",
+      "name": "Discussion Area",
+      "category": "Collaboration",
+      "description": "Designated area where peers can discuss doubts, share concepts, and collaborate without breaking silent hall discipline."
+    },
+    {
+      "id": "newspapers",
+      "name": "Daily Newspapers & Periodicals",
+      "category": "Knowledge",
+      "description": "Fresh daily English & regional newspapers provided to stay updated on current affairs, essential for competitive exams."
+    },
+    {
+      "id": "washroom",
+      "name": "Clean Hygiene & Restroom Facilities",
+      "category": "Hygiene",
+      "description": "Well-maintained, regularly sanitized washrooms and latrine facilities for girls and boys."
+    },
+    {
+      "id": "saraswati-yantra",
+      "name": "Inspirational & Serene Ambience",
+      "category": "Atmosphere",
+      "description": "Features a golden Saraswati Yantra wall installation with Vedic shloka promoting focus, peace of mind, and academic dedication."
+    }
+  ],
+  "target_audience": [
+    "UPSC & MPSC Civil Services Aspirants",
+    "Chartered Accountancy (CA / CS / CMA) Students",
+    "Medical (NEET UG / PG) & Engineering (JEE Mains / Advanced) Students",
+    "Banking, SSC, Railway, and State Government Exam Aspirants",
+    "College & University Degree Students preparing for semester exams",
+    "Remote IT Professionals and Freelancers needing quiet work desks",
+    "Night shift self-learners and certification candidates"
+  ],
+  "gallery_images": [
+    {
+      "filename": "ideal-study-library-nerul-navi-mumbai-banner.jpg",
+      "type": "official_poster",
+      "title": "Ideal Study Library Nerul Navi Mumbai - 24/7 Study Room & Reading Room",
+      "alt": "Official poster of Ideal Study Library Nerul Navi Mumbai offering 24/7 study rooms, reading hall, free wifi, lockers and AC",
+      "keywords": "study rooms in navi mumbai, study library in navi mumbai, ideal study library nerul, 24 hour library navi mumbai, abhyasika nerul, reading rooms in navi mumbai",
+      "description": "Official promotional banner detailing 24/7 365 services, 9 core amenities with icons, photos of halls, lockers, reception, water cooler, contact numbers, and Nerul Station address.",
+      "best_for": "Hero Feature Section / About Us Banner / WhatsApp Flyer"
+    },
+    {
+      "filename": "ideal-study-library-reception-office-nerul.jpg",
+      "type": "reception",
+      "title": "Reception & Information Desk - Ideal Study Library Nerul Navi Mumbai",
+      "alt": "Reception desk and inquiry office at Ideal Study Library Nerul Navi Mumbai with PhonePe UPI payment and wooden wall interior",
+      "keywords": "study library in navi mumbai, ideal study library reception, study rooms in nerul west, reading library front office",
+      "description": "Modern reception setup featuring acrylic branded logo 'IDEAL STUDY LIBRARY - explore the world of knowledge', MacBook, PhonePe UPI QR stand, and wooden trellis wall accent.",
+      "best_for": "Contact / Welcome Section / Easy Digital Payments Proof"
+    },
+    {
+      "filename": "best-study-rooms-in-navi-mumbai-ac-hall.jpg",
+      "type": "wide_study_hall",
+      "title": "Best Study Rooms in Navi Mumbai - 24/7 Fully Air Conditioned Reading Hall",
+      "alt": "Spacious air conditioned study rooms in Navi Mumbai with private cubicles, wooden ceiling, and CCTV surveillance at Ideal Study Library Nerul",
+      "keywords": "study rooms in navi mumbai, ac study library navi mumbai, best reading hall nerul, silent study room navi mumbai, 24x7 library navi mumbai",
+      "description": "Full study hall view showcasing opposing rows of study cubicles, wall-mounted air conditioner, CCTV camera, wooden flooring, and wooden ceiling.",
+      "best_for": "Virtual Tour / Room Overview"
+    },
+    {
+      "filename": "quiet-study-hall-nerul-west-navi-mumbai.jpg",
+      "type": "hallway_perspective",
+      "title": "Quiet Study Hall in Nerul West Navi Mumbai - Ideal Study Library",
+      "alt": "Symmetrical corridor view of silent reading hall in Nerul West Navi Mumbai with wooden flooring and comfortable study chairs",
+      "keywords": "study rooms in navi mumbai, reading room nerul west, quiet study space navi mumbai, study library in navi mumbai",
+      "description": "Symmetrical hallway view looking towards the rear AC unit, highlighting clean wooden laminate floors and orderly ergonomic seating.",
+      "best_for": "Gallery / Room Layout"
+    },
+    {
+      "filename": "private-study-cubicles-with-led-light-navi-mumbai.jpg",
+      "type": "cubicle_row",
+      "title": "Private Study Cubicles with LED Reading Lamps - Study Rooms in Navi Mumbai",
+      "alt": "Numbered private study cubicles with individual glare-free LED lamps, power outlets, and pin-up boards at Ideal Study Library",
+      "keywords": "study cubicles navi mumbai, study rooms in navi mumbai, study desk with charging point, personal study cabin nerul",
+      "description": "Clean view of desk units 56, 57, and 58 with warm study lighting on, smooth white table tops, and colored backboards.",
+      "best_for": "Facilities / Cubicle Detail"
+    },
+    {
+      "filename": "ergonomic-seating-study-library-nerul-navi-mumbai.jpg",
+      "type": "study_cabins",
+      "title": "Ergonomic High Back Seating - Study Library in Navi Mumbai Nerul",
+      "alt": "Premium high back ergonomic executive swivel chairs for long study hours at Ideal Study Library Nerul Navi Mumbai",
+      "keywords": "study library in navi mumbai, comfortable study chairs, study room for upsc ca neet, best library seating navi mumbai",
+      "description": "Close-up perspective of desks 51 to 54 showing high-back ergonomic leather swivel chairs, individual overhead reading lamps, pin boards, and wooden ceiling.",
+      "best_for": "Features / Infrastructure Showcase"
+    },
+    {
+      "filename": "study-desk-with-charging-point-and-lamp-nerul.webp",
+      "type": "desk_closeup",
+      "title": "Dedicated Study Desk with Personal Switchboard & Lamp - Nerul Navi Mumbai",
+      "alt": "Close-up of individual study desk with universal 3-pin power socket, switchboard, warm LED light, and felt board at Ideal Study Library Nerul",
+      "keywords": "study desk navi mumbai, study library in navi mumbai, study rooms with charging socket, library for laptop work nerul",
+      "description": "Direct front view of individual cubicles highlighting personal switchboard, 3-pin plug socket, pin-up felt board, and glare-free warm LED lamp.",
+      "best_for": "Desk Features / Amenities Breakdown"
+    },
+    {
+      "filename": "spacious-reading-desks-study-library-navi-mumbai.webp",
+      "type": "desk_angle",
+      "title": "Spacious Reading Desks & Upper Shelves - Study Library in Navi Mumbai",
+      "alt": "Deep study cubicles with overhead book shelves, glass dividers, and comfortable leather chairs at Ideal Study Library Nerul West",
+      "keywords": "reading rooms in navi mumbai, study library in navi mumbai, private study space nerul, study table with shelf",
+      "description": "Angled view showing glass book supports on top shelf, soft pinboard, power ports, and comfortable armrest chairs.",
+      "best_for": "Study Comfort Gallery"
+    },
+    {
+      "filename": "ro-purified-drinking-water-facility-study-library.jpg",
+      "type": "ro_water_dispenser",
+      "title": "RO Purified Drinking Water Facility - Study Library in Navi Mumbai",
+      "alt": "Electronic 3-temperature RO purified drinking water dispenser with hot, cold, and normal water at Ideal Study Library Nerul",
+      "keywords": "study rooms in navi mumbai amenities, library with ro water, clean study library nerul, best facilities library navi mumbai",
+      "description": "Electronic water purifier with digital indicators offering hot water, cold water, and room-temperature purified drinking water.",
+      "best_for": "Health & Amenities Section"
+    },
+    {
+      "filename": "saraswati-yantra-peaceful-ambience-ideal-library.jpg",
+      "type": "wall_art",
+      "title": "Saraswati Yantra & Inspiring Ambience - Ideal Study Library Nerul",
+      "alt": "Golden Saraswati Yantra wall installation with Vedic shloka for focus and peaceful academic ambience at Ideal Study Library Nerul",
+      "keywords": "peaceful study room navi mumbai, study library in navi mumbai, spiritual study environment, abhyasika nerul",
+      "description": "Artistic gold mirror acrylic Saraswati Yantra inscribed with sacred Sanskrit shloka 'सरस्वति नमस्तुभ्यं वरदे कामरूपिणि...'.",
+      "best_for": "Atmosphere / Spiritual & Calming Ambience Showcase"
+    },
+    {
+      "filename": "students-studying-in-study-library-nerul-navi-mumbai.jpg",
+      "type": "students_in_action",
+      "title": "Students Studying at 24/7 Study Library in Nerul Navi Mumbai",
+      "alt": "Male and female students studying peacefully in private cubicles at Ideal Study Library Nerul West Navi Mumbai",
+      "keywords": "study rooms in navi mumbai, library for upsc mpsc ca in navi mumbai, competitive exam study room nerul, students in library",
+      "description": "Male and female students quietly focusing on study materials in numbered cubicles, displaying the disciplined and studious environment.",
+      "best_for": "Social Proof / Study Environment Gallery"
+    },
+    {
+      "filename": "competitive-exam-reading-hall-students-navi-mumbai.jpg",
+      "type": "focused_learners",
+      "title": "Focused Learning Atmosphere for Competitive Exams - Navi Mumbai Study Rooms",
+      "alt": "Focused students preparing for UPSC, CA, NEET, and MPSC exams at Ideal Study Library study rooms in Navi Mumbai",
+      "keywords": "study library in navi mumbai, reading hall nerul, study room for ca students navi mumbai, upsc library nerul",
+      "description": "Diverse group of students engrossed in books and notes under dedicated lamps, illustrating high focus and productivity.",
+      "best_for": "Why Choose Us / Real Student Community"
+    },
+    {
+      "filename": "24-7-air-conditioned-study-hall-nerul-navi-mumbai.jpg",
+      "type": "study_hall_glimpse",
+      "title": "24/7 Air Conditioned Study Hall Entrance - Study Library in Navi Mumbai",
+      "alt": "Side view of air conditioned study rooms with ergonomic seating and silent reading atmosphere near Nerul Railway Station",
+      "keywords": "24 hour study library navi mumbai, ac study room nerul west, study rooms in navi mumbai, nerul station library",
+      "description": "Side perspective showing arched divider partition, students studying, CCTV camera, and split air conditioner.",
+      "best_for": "About Us / Safe Learning Space"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is Ideal Study Library located?",
+      "answer": "We are located at Office No. 204, 2nd Floor, Chandrai Arcade CHS, Plot A24-26, Sector-20, Nerul (West), Navi Mumbai 400706. We are directly opposite Nerul Railway Station (West) and right behind Apollo Pharmacy, just a 2-minute walk from the station exit."
+    },
+    {
+      "question": "What are the opening and closing hours?",
+      "answer": "Ideal Study Library is open 24 hours a day, 7 days a week, 365 days a year without holidays. Students can study during early mornings, day shifts, or late nights."
+    },
+    {
+      "question": "What facilities are provided at each desk?",
+      "answer": "Every student gets a private cubicle desk equipped with an individual glare-free LED reading light, personal switchboard with universal 3-pin socket for charging laptops and phones, a pin-up board for timetables, an upper book shelf, and a high-back ergonomic leatherette swivel chair."
+    },
+    {
+      "question": "Is high-speed Wi-Fi available?",
+      "answer": "Yes, we provide smooth, high-speed unlimited Wi-Fi suitable for attending online lectures, watching tutorials, and downloading reference PDFs."
+    },
+    {
+      "question": "Are storage lockers available for students?",
+      "answer": "Yes, we provide personal lockable metal storage lockers where students can safely store heavy reference books and study materials."
+    },
+    {
+      "question": "Is drinking water provided?",
+      "answer": "Yes, we have an advanced electronic RO water purification dispenser providing hot, cold, and room temperature drinking water."
+    },
+    {
+      "question": "Is there a place to eat lunch or take breaks?",
+      "answer": "Yes, we have a separate designated Lunch Room and Discussion Area so students can eat and talk without disturbing the silence inside the main reading halls."
+    },
+    {
+      "question": "Is the library safe for female students at night?",
+      "answer": "Absolutely. The library features 24/7 CCTV surveillance across all corridors and halls, disciplined management, cooperative staff, and is situated right next to Nerul station in a safe, prime commercial building."
+    },
+    {
+      "question": "What are the fees for one day or monthly membership?",
+      "answer": "We offer flexible and reasonable fee structures with options for daily passes, monthly plans, and both AC & Non-AC sections. Please call or WhatsApp us at +91 84520 98352 or +91 80838 59535 for current slot availability and customized pricing."
+    }
+  ]
+}

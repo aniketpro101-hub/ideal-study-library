@@ -1,0 +1,619 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "languages_culture",
+    "title": "Languages, culture, publishing and heritage",
+    "scope_context": "Language and cultural work combines high proficiency with subject expertise, portfolio evidence or advanced academic preparation. General fluency does not qualify every professional role.",
+    "typical_workplaces": [
+      "Publishers",
+      "Localization companies",
+      "Museums",
+      "Archives",
+      "Cultural organizations",
+      "Independent practice"
+    ],
+    "technology_and_future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+    "source_ids": [
+      "ugc",
+      "ncs"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-archaeologist",
+      "title": "Archaeologist",
+      "sector_id": "languages_culture",
+      "what_you_do": "Study past societies through material evidence and field investigation.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Field methods",
+        "documentation",
+        "research"
+      ],
+      "scope_today": "Usually requires advanced specialization; excavation work needs appropriate institutional and legal permissions.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-art-and-heritage-conservator",
+        "career-museum-professional",
+        "career-archivist"
+      ],
+      "tags": [
+        "languages_culture",
+        "Field methods",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Archaeologist",
+        "meta_description": "Study past societies through material evidence and field investigation."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-archivist",
+      "title": "Archivist",
+      "sector_id": "languages_culture",
+      "what_you_do": "Organize and preserve records for reliable future access.",
+      "entry_pathway_ids": [
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Archival methods",
+        "cataloguing",
+        "digital preservation"
+      ],
+      "scope_today": "Specialist postgraduate or archival preparation may be required; handling sensitive records needs care.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-archaeologist",
+        "career-art-and-heritage-conservator",
+        "career-interpreter"
+      ],
+      "tags": [
+        "languages_culture",
+        "Archival methods",
+        "cataloguing"
+      ],
+      "seo": {
+        "meta_title": "Archivist",
+        "meta_description": "Organize and preserve records for reliable future access."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-art-and-heritage-conservator",
+      "title": "Art and heritage conservator",
+      "sector_id": "languages_culture",
+      "what_you_do": "Preserve cultural objects using suitable technical methods.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Materials",
+        "conservation methods",
+        "documentation"
+      ],
+      "scope_today": "Specialist supervised training is important; ordinary painting or craft skills are not equivalent conservation competence.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-archaeologist",
+        "career-museum-professional",
+        "career-archivist"
+      ],
+      "tags": [
+        "languages_culture",
+        "Materials",
+        "conservation methods"
+      ],
+      "seo": {
+        "meta_title": "Art and heritage conservator",
+        "meta_description": "Preserve cultural objects using suitable technical methods."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-interpreter",
+      "title": "Interpreter",
+      "sector_id": "languages_culture",
+      "what_you_do": "Provide real-time spoken or signed-language interpretation within competence.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Language proficiency",
+        "listening",
+        "accuracy"
+      ],
+      "scope_today": "Interpretation needs specialized practice; bilingual fluency alone is not professional readiness.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-translator",
+        "career-literary-writer",
+        "career-archaeologist"
+      ],
+      "tags": [
+        "languages_culture",
+        "Language proficiency",
+        "listening"
+      ],
+      "seo": {
+        "meta_title": "Interpreter",
+        "meta_description": "Provide real-time spoken or signed-language interpretation within competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-linguist",
+      "title": "Linguist",
+      "sector_id": "languages_culture",
+      "what_you_do": "Analyse language structure, use or acquisition.",
+      "entry_pathway_ids": [
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Linguistics",
+        "research methods",
+        "analysis"
+      ],
+      "scope_today": "Research often requires postgraduate study; applied computing work adds technical requirements.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-archaeologist",
+        "career-archivist",
+        "career-art-and-heritage-conservator"
+      ],
+      "tags": [
+        "languages_culture",
+        "Linguistics",
+        "research methods"
+      ],
+      "seo": {
+        "meta_title": "Linguist",
+        "meta_description": "Analyse language structure, use or acquisition."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-literary-writer",
+      "title": "Literary writer",
+      "sector_id": "languages_culture",
+      "what_you_do": "Create original literary work for publication or performance.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "revision",
+        "reading"
+      ],
+      "scope_today": "Income is uncertain and often supplemented by other work; publication does not guarantee a livelihood.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-interpreter",
+        "career-translator",
+        "career-archaeologist"
+      ],
+      "tags": [
+        "languages_culture",
+        "Writing",
+        "revision"
+      ],
+      "seo": {
+        "meta_title": "Literary writer",
+        "meta_description": "Create original literary work for publication or performance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-localization-professional",
+      "title": "Localization professional",
+      "sector_id": "languages_culture",
+      "what_you_do": "Adapt products and content to a language and cultural context.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Language quality",
+        "tools",
+        "cultural understanding"
+      ],
+      "scope_today": "Combines language and product workflows; automated text still requires careful quality review.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-archaeologist",
+        "career-archivist",
+        "career-art-and-heritage-conservator"
+      ],
+      "tags": [
+        "languages_culture",
+        "Language quality",
+        "tools"
+      ],
+      "seo": {
+        "meta_title": "Localization professional",
+        "meta_description": "Adapt products and content to a language and cultural context."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-museum-professional",
+      "title": "Museum professional",
+      "sector_id": "languages_culture",
+      "what_you_do": "Support collection research, interpretation and visitor learning.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Research",
+        "documentation",
+        "interpretation"
+      ],
+      "scope_today": "Subject and museum specialization matter; openings can be limited and institution-specific.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-archaeologist",
+        "career-art-and-heritage-conservator",
+        "career-archivist"
+      ],
+      "tags": [
+        "languages_culture",
+        "Research",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Museum professional",
+        "meta_description": "Support collection research, interpretation and visitor learning."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-publishing-professional",
+      "title": "Publishing professional",
+      "sector_id": "languages_culture",
+      "what_you_do": "Coordinate editorial, production or commercial book workflows.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Editing",
+        "production planning",
+        "rights awareness"
+      ],
+      "scope_today": "Print and digital routes differ; professional reliability matters more than reading enthusiasm alone.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-archaeologist",
+        "career-archivist",
+        "career-art-and-heritage-conservator"
+      ],
+      "tags": [
+        "languages_culture",
+        "Editing",
+        "production planning"
+      ],
+      "seo": {
+        "meta_title": "Publishing professional",
+        "meta_description": "Coordinate editorial, production or commercial book workflows."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-translator",
+      "title": "Translator",
+      "sector_id": "languages_culture",
+      "what_you_do": "Translate written material accurately between languages.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Language proficiency",
+        "subject knowledge",
+        "editing"
+      ],
+      "scope_today": "Routine work faces automation; legal, technical and literary specialization can differentiate competence.",
+      "scope_context_id": "languages_culture",
+      "future_direction": "Machine translation changes basic text work. Specialist review, interpretation, original scholarship and cultural judgment remain useful.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-interpreter",
+        "career-literary-writer",
+        "career-archaeologist"
+      ],
+      "tags": [
+        "languages_culture",
+        "Language proficiency",
+        "subject knowledge"
+      ],
+      "seo": {
+        "meta_title": "Translator",
+        "meta_description": "Translate written material accurately between languages."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

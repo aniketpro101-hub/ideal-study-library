@@ -1,0 +1,1464 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "design",
+    "title": "Design, animation, games and creative technology",
+    "scope_context": "Design work combines a portfolio with an ability to solve practical communication or product problems. Employment and freelance conditions differ materially.",
+    "typical_workplaces": [
+      "Design studios",
+      "Product companies",
+      "Animation and game studios",
+      "Agencies",
+      "Independent practice"
+    ],
+    "technology_and_future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+    "source_ids": [
+      "nqr",
+      "ugc"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-2d-animator",
+      "title": "2D animator",
+      "sector_id": "design",
+      "what_you_do": "Create movement and performance using two-dimensional animation.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Drawing",
+        "timing",
+        "storytelling"
+      ],
+      "scope_today": "Employment is project-dependent; fundamentals remain useful across changing software.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-communication-illustrator",
+        "career-animation-storyboard-artist",
+        "career-character-animator"
+      ],
+      "tags": [
+        "design",
+        "Drawing",
+        "timing"
+      ],
+      "seo": {
+        "meta_title": "2D animator",
+        "meta_description": "Create movement and performance using two-dimensional animation."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-3d-artist",
+      "title": "3D artist",
+      "sector_id": "design",
+      "what_you_do": "Create digital models, materials and scenes.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Modelling",
+        "texturing",
+        "lighting"
+      ],
+      "scope_today": "Role specialization and production-ready assets matter more than software familiarity alone.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-animation-storyboard-artist",
+        "career-character-animator"
+      ],
+      "tags": [
+        "design",
+        "Modelling",
+        "texturing"
+      ],
+      "seo": {
+        "meta_title": "3D artist",
+        "meta_description": "Create digital models, materials and scenes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-accessory-designer",
+      "title": "Accessory designer",
+      "sector_id": "design",
+      "what_you_do": "Design bags, footwear, jewellery or other accessories.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Materials",
+        "product development",
+        "prototyping"
+      ],
+      "scope_today": "Specializations need manufacturing understanding; one general design course does not cover every material.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-furniture-designer",
+        "career-packaging-designer",
+        "career-game-designer"
+      ],
+      "tags": [
+        "design",
+        "Materials",
+        "product development"
+      ],
+      "seo": {
+        "meta_title": "Accessory designer",
+        "meta_description": "Design bags, footwear, jewellery or other accessories."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-animation-storyboard-artist",
+      "title": "Animation storyboard artist",
+      "sector_id": "design",
+      "what_you_do": "Plan visual narrative through sequential scenes.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Drawing",
+        "story structure",
+        "composition"
+      ],
+      "scope_today": "Story clarity and production communication matter; project availability can be cyclical.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-communication-illustrator",
+        "career-2d-animator",
+        "career-3d-artist"
+      ],
+      "tags": [
+        "design",
+        "Drawing",
+        "story structure"
+      ],
+      "seo": {
+        "meta_title": "Animation storyboard artist",
+        "meta_description": "Plan visual narrative through sequential scenes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-character-animator",
+      "title": "Character animator",
+      "sector_id": "design",
+      "what_you_do": "Animate believable character movement and performance.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Body mechanics",
+        "acting",
+        "timing"
+      ],
+      "scope_today": "A focused reel and strong animation fundamentals are central; studio work can be deadline-intensive.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-motion-graphics-designer",
+        "career-3d-artist"
+      ],
+      "tags": [
+        "design",
+        "Body mechanics",
+        "acting"
+      ],
+      "seo": {
+        "meta_title": "Character animator",
+        "meta_description": "Animate believable character movement and performance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-communication-illustrator",
+      "title": "Communication illustrator",
+      "sector_id": "design",
+      "what_you_do": "Create explanatory or expressive images for clients and publications.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Drawing",
+        "storytelling",
+        "composition"
+      ],
+      "scope_today": "Freelance work faces pricing and AI competition; a distinctive usable portfolio matters.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-animation-storyboard-artist",
+        "career-3d-artist"
+      ],
+      "tags": [
+        "design",
+        "Drawing",
+        "storytelling"
+      ],
+      "seo": {
+        "meta_title": "Communication illustrator",
+        "meta_description": "Create explanatory or expressive images for clients and publications."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-exhibition-and-spatial-designer",
+      "title": "Exhibition and spatial designer",
+      "sector_id": "design",
+      "what_you_do": "Design temporary displays, exhibitions and visitor environments.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Spatial design",
+        "storytelling",
+        "production"
+      ],
+      "scope_today": "Project-based work involves budgets, fabrication and event deadlines, not only renderings.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-communication-illustrator",
+        "career-level-designer"
+      ],
+      "tags": [
+        "design",
+        "Spatial design",
+        "storytelling"
+      ],
+      "seo": {
+        "meta_title": "Exhibition and spatial designer",
+        "meta_description": "Design temporary displays, exhibitions and visitor environments."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fashion-designer",
+      "title": "Fashion designer",
+      "sector_id": "design",
+      "what_you_do": "Develop apparel concepts, patterns and collections.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Pattern development",
+        "textiles",
+        "visual research"
+      ],
+      "scope_today": "Portfolio, production understanding and positioning matter; glamour does not guarantee stable employment.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-3d-artist",
+        "career-accessory-designer"
+      ],
+      "tags": [
+        "design",
+        "Pattern development",
+        "textiles"
+      ],
+      "seo": {
+        "meta_title": "Fashion designer",
+        "meta_description": "Develop apparel concepts, patterns and collections."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-furniture-designer",
+      "title": "Furniture designer",
+      "sector_id": "design",
+      "what_you_do": "Develop functional furniture concepts and production specifications.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Materials",
+        "ergonomics",
+        "prototyping"
+      ],
+      "scope_today": "Design and manufacturing craft complement one another; successful products require production and market feasibility.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-accessory-designer",
+        "career-packaging-designer",
+        "career-game-designer"
+      ],
+      "tags": [
+        "design",
+        "Materials",
+        "ergonomics"
+      ],
+      "seo": {
+        "meta_title": "Furniture designer",
+        "meta_description": "Develop functional furniture concepts and production specifications."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-game-designer",
+      "title": "Game designer",
+      "sector_id": "design",
+      "what_you_do": "Design game rules, systems and player experiences.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Systems thinking",
+        "prototyping",
+        "playtesting"
+      ],
+      "scope_today": "Playing games is not preparation by itself; demonstrate playable experiments and design reasoning.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-level-designer",
+        "career-ux-and-interaction-designer",
+        "career-technical-artist"
+      ],
+      "tags": [
+        "design",
+        "Systems thinking",
+        "prototyping"
+      ],
+      "seo": {
+        "meta_title": "Game designer",
+        "meta_description": "Design game rules, systems and player experiences."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-game-developer",
+      "title": "Game developer",
+      "sector_id": "design",
+      "what_you_do": "Program interactive game systems and tools.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Programming",
+        "game engines",
+        "optimisation"
+      ],
+      "scope_today": "Engineering competence and completed projects matter; commercial games face competitive funding and sales.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-level-designer",
+        "career-technical-artist",
+        "career-game-designer"
+      ],
+      "tags": [
+        "design",
+        "Programming",
+        "game engines"
+      ],
+      "seo": {
+        "meta_title": "Game developer",
+        "meta_description": "Program interactive game systems and tools."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-graphic-designer",
+      "title": "Graphic designer",
+      "sector_id": "design",
+      "what_you_do": "Create visual communication for print and digital use.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Typography",
+        "layout",
+        "visual communication"
+      ],
+      "scope_today": "Basic production is highly competitive; original thinking and dependable execution strengthen a portfolio.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-3d-artist",
+        "career-animation-storyboard-artist"
+      ],
+      "tags": [
+        "design",
+        "Typography",
+        "layout"
+      ],
+      "seo": {
+        "meta_title": "Graphic designer",
+        "meta_description": "Create visual communication for print and digital use."
+      },
+      "alternative_names": [
+        "Graphic artist"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-industrial-product-designer",
+      "title": "Industrial product designer",
+      "sector_id": "design",
+      "what_you_do": "Design usable physical products considering manufacture and context.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Sketching",
+        "prototyping",
+        "materials"
+      ],
+      "scope_today": "Different from software product management; engineering coordination and practical prototypes matter.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-accessory-designer",
+        "career-furniture-designer",
+        "career-game-designer"
+      ],
+      "tags": [
+        "design",
+        "Sketching",
+        "prototyping"
+      ],
+      "seo": {
+        "meta_title": "Industrial product designer",
+        "meta_description": "Design usable physical products considering manufacture and context."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-interior-designer",
+      "title": "Interior designer",
+      "sector_id": "design",
+      "what_you_do": "Plan interior spaces and coordinate appropriate finishes and services.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Space planning",
+        "materials",
+        "drawings"
+      ],
+      "scope_today": "Practice must respect structural and professional boundaries; interior-design training is not architect registration.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-industrial-product-designer",
+        "career-2d-animator",
+        "career-3d-artist"
+      ],
+      "tags": [
+        "design",
+        "Space planning",
+        "materials"
+      ],
+      "seo": {
+        "meta_title": "Interior designer",
+        "meta_description": "Plan interior spaces and coordinate appropriate finishes and services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-level-designer",
+      "title": "Level designer",
+      "sector_id": "design",
+      "what_you_do": "Create and test interactive spaces for games.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Spatial design",
+        "game engines",
+        "playtesting"
+      ],
+      "scope_today": "A specialized portfolio should show playable spaces and iteration, not only attractive environments.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-game-designer",
+        "career-technical-artist",
+        "career-ux-and-interaction-designer"
+      ],
+      "tags": [
+        "design",
+        "Spatial design",
+        "game engines"
+      ],
+      "seo": {
+        "meta_title": "Level designer",
+        "meta_description": "Create and test interactive spaces for games."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-motion-graphics-designer",
+      "title": "Motion graphics designer",
+      "sector_id": "design",
+      "what_you_do": "Animate graphic elements for communication and entertainment.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Animation",
+        "timing",
+        "compositing"
+      ],
+      "scope_today": "Strong fundamentals and delivery skills distinguish work from template-only production.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-character-animator",
+        "career-3d-artist"
+      ],
+      "tags": [
+        "design",
+        "Animation",
+        "timing"
+      ],
+      "seo": {
+        "meta_title": "Motion graphics designer",
+        "meta_description": "Animate graphic elements for communication and entertainment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-packaging-designer",
+      "title": "Packaging designer",
+      "sector_id": "design",
+      "what_you_do": "Design protective and communicative product packaging.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Materials",
+        "graphics",
+        "prototyping"
+      ],
+      "scope_today": "Useful design balances manufacturing, labelling and sustainability constraints rather than appearance alone.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-accessory-designer",
+        "career-furniture-designer",
+        "career-game-designer"
+      ],
+      "tags": [
+        "design",
+        "Materials",
+        "graphics"
+      ],
+      "seo": {
+        "meta_title": "Packaging designer",
+        "meta_description": "Design protective and communicative product packaging."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-service-designer",
+      "title": "Service designer",
+      "sector_id": "design",
+      "what_you_do": "Improve end-to-end service experiences and operational touchpoints.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Research",
+        "service mapping",
+        "facilitation"
+      ],
+      "scope_today": "Often a progression specialization requiring understanding of real operations and implementation constraints.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-3d-artist",
+        "career-accessory-designer"
+      ],
+      "tags": [
+        "design",
+        "Research",
+        "service mapping"
+      ],
+      "seo": {
+        "meta_title": "Service designer",
+        "meta_description": "Improve end-to-end service experiences and operational touchpoints."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-technical-artist",
+      "title": "Technical artist",
+      "sector_id": "design",
+      "what_you_do": "Bridge visual-art production and real-time technical systems.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Scripting",
+        "3D workflows",
+        "optimisation"
+      ],
+      "scope_today": "Usually combines art with technical experience; a specialized route rather than a generic beginner title.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-game-designer",
+        "career-level-designer",
+        "career-ux-and-interaction-designer"
+      ],
+      "tags": [
+        "design",
+        "Scripting",
+        "3D workflows"
+      ],
+      "seo": {
+        "meta_title": "Technical artist",
+        "meta_description": "Bridge visual-art production and real-time technical systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-textile-designer",
+      "title": "Textile designer",
+      "sector_id": "design",
+      "what_you_do": "Develop textile patterns, surfaces and material applications.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Colour",
+        "surface design",
+        "textile processes"
+      ],
+      "scope_today": "Craft knowledge and digital production skills can serve apparel, interiors and technical applications.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-3d-artist",
+        "career-accessory-designer"
+      ],
+      "tags": [
+        "design",
+        "Colour",
+        "surface design"
+      ],
+      "seo": {
+        "meta_title": "Textile designer",
+        "meta_description": "Develop textile patterns, surfaces and material applications."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ui-designer",
+      "title": "UI designer",
+      "sector_id": "design",
+      "what_you_do": "Design clear interface layouts and visual components.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Layout",
+        "design systems",
+        "accessibility"
+      ],
+      "scope_today": "Automated tools increase competition in routine screens; strong interaction awareness improves value.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-3d-artist",
+        "career-animation-storyboard-artist"
+      ],
+      "tags": [
+        "design",
+        "Layout",
+        "design systems"
+      ],
+      "seo": {
+        "meta_title": "UI designer",
+        "meta_description": "Design clear interface layouts and visual components."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ux-and-interaction-designer",
+      "title": "UX and interaction designer",
+      "sector_id": "design",
+      "what_you_do": "Design task flows and usable interactions for products.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Interaction design",
+        "prototyping",
+        "usability"
+      ],
+      "scope_today": "Portfolios should explain decisions and evidence; attractive screens alone are weak proof of competence.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-game-designer",
+        "career-level-designer",
+        "career-technical-artist"
+      ],
+      "tags": [
+        "design",
+        "Interaction design",
+        "prototyping"
+      ],
+      "seo": {
+        "meta_title": "UX and interaction designer",
+        "meta_description": "Design task flows and usable interactions for products."
+      },
+      "alternative_names": [
+        "UX designer"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ux-researcher",
+      "title": "UX researcher",
+      "sector_id": "design",
+      "what_you_do": "Investigate user needs and evaluate product experiences.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Research methods",
+        "interviewing",
+        "synthesis"
+      ],
+      "scope_today": "Research quality and ethical participant handling matter; not interchangeable with screen styling.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-3d-artist",
+        "career-accessory-designer"
+      ],
+      "tags": [
+        "design",
+        "Research methods",
+        "interviewing"
+      ],
+      "seo": {
+        "meta_title": "UX researcher",
+        "meta_description": "Investigate user needs and evaluate product experiences."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-vfx-compositor",
+      "title": "VFX compositor",
+      "sector_id": "design",
+      "what_you_do": "Combine visual elements into convincing finished shots.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Compositing",
+        "colour",
+        "visual analysis"
+      ],
+      "scope_today": "Production quality and pipeline discipline matter; entertainment project cycles affect employment continuity.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-2d-animator",
+        "career-3d-artist",
+        "career-animation-storyboard-artist"
+      ],
+      "tags": [
+        "design",
+        "Compositing",
+        "colour"
+      ],
+      "seo": {
+        "meta_title": "VFX compositor",
+        "meta_description": "Combine visual elements into convincing finished shots."
+      },
+      "alternative_names": [
+        "Visual effects compositor"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-visual-identity-designer",
+      "title": "Visual identity designer",
+      "sector_id": "design",
+      "what_you_do": "Develop coherent brand identities and visual systems.",
+      "entry_pathway_ids": [
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Typography",
+        "brand thinking",
+        "presentation"
+      ],
+      "scope_today": "Often builds on graphic-design experience; logo generation alone is not a complete identity service.",
+      "scope_context_id": "design",
+      "future_direction": "Generative tools accelerate production but do not replace user research, taste, rights management and delivery accountability.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "nqr",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-graphic-designer",
+        "career-2d-animator",
+        "career-3d-artist"
+      ],
+      "tags": [
+        "design",
+        "Typography",
+        "brand thinking"
+      ],
+      "seo": {
+        "meta_title": "Visual identity designer",
+        "meta_description": "Develop coherent brand identities and visual systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

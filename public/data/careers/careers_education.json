@@ -1,0 +1,1030 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "education",
+    "title": "Teaching, training, libraries and learning technology",
+    "scope_context": "Education roles depend on subject knowledge, recognized professional preparation where required and effective learning practice. Eligibility tests do not themselves appoint teachers.",
+    "typical_workplaces": [
+      "Schools",
+      "Higher education",
+      "Training organizations",
+      "Libraries",
+      "Learning-product companies",
+      "Independent tutoring"
+    ],
+    "technology_and_future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+    "source_ids": [
+      "ncte",
+      "ctet",
+      "ugc"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-academic-counsellor-and-student-adviser",
+      "title": "Academic counsellor and student adviser",
+      "sector_id": "education",
+      "what_you_do": "Help learners understand educational choices and institutional processes.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-psych"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-psych",
+          "eligibility": "Psychology or related degree followed by role-appropriate postgraduate study and supervised training.",
+          "typical_time": "Usually 3–4 years for bachelor study, with additional professional training."
+        }
+      ],
+      "useful_skills": [
+        "Listening",
+        "education pathways",
+        "ethical guidance"
+      ],
+      "scope_today": "Advice is not clinical treatment; avoid misleading admissions or guaranteed-career promises.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Ordinary graduation does not qualify a clinical psychologist. Do not provide diagnosis or regulated services without required competence and authorization."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "rci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-language-teacher",
+        "career-librarian-and-information-professional",
+        "career-college-lecturer-and-faculty-route"
+      ],
+      "tags": [
+        "education",
+        "Listening",
+        "education pathways"
+      ],
+      "seo": {
+        "meta_title": "Academic counsellor and student adviser",
+        "meta_description": "Help learners understand educational choices and institutional processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-college-lecturer-and-faculty-route",
+      "title": "College lecturer and faculty route",
+      "sector_id": "education",
+      "what_you_do": "Teach and undertake academic work in higher education.",
+      "entry_pathway_ids": [
+        "route-academic"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-academic",
+          "eligibility": "Relevant postgraduate/professional qualifications and applicable NET/SET/PhD or regulator-specific conditions.",
+          "typical_time": "Several years beyond school; a degree alone rarely establishes faculty eligibility."
+        }
+      ],
+      "useful_skills": [
+        "Subject expertise",
+        "teaching",
+        "research"
+      ],
+      "scope_today": "Relevant postgraduate and appointment conditions apply; NET/SET/PhD requirements vary by framework and discipline.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify discipline and appointment rules; not every professional discipline uses the same eligibility framework."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-senior-secondary-teacher",
+        "career-educational-assessment-developer",
+        "career-language-teacher"
+      ],
+      "tags": [
+        "education",
+        "Subject expertise",
+        "teaching"
+      ],
+      "seo": {
+        "meta_title": "College lecturer and faculty route",
+        "meta_description": "Teach and undertake academic work in higher education."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-corporate-trainer",
+      "title": "Corporate trainer",
+      "sector_id": "education",
+      "what_you_do": "Teach workplace skills within a defined professional domain.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Domain competence",
+        "facilitation",
+        "evaluation"
+      ],
+      "scope_today": "Usually requires real subject or industry competence; presentation confidence alone is insufficient.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-instructional-designer",
+        "career-early-childhood-educator",
+        "career-educational-assessment-developer"
+      ],
+      "tags": [
+        "education",
+        "Domain competence",
+        "facilitation"
+      ],
+      "seo": {
+        "meta_title": "Corporate trainer",
+        "meta_description": "Teach workplace skills within a defined professional domain."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-early-childhood-educator",
+      "title": "Early-childhood educator",
+      "sector_id": "education",
+      "what_you_do": "Support young children's development and structured learning.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Child development",
+        "safeguarding",
+        "communication"
+      ],
+      "scope_today": "Use the accepted early-childhood qualification and employer rules; generic school-teacher eligibility is not universal.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-music-and-arts-educator",
+        "career-private-tutor",
+        "career-corporate-trainer"
+      ],
+      "tags": [
+        "education",
+        "Child development",
+        "safeguarding"
+      ],
+      "seo": {
+        "meta_title": "Early-childhood educator",
+        "meta_description": "Support young children's development and structured learning."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-educational-assessment-developer",
+      "title": "Educational assessment developer",
+      "sector_id": "education",
+      "what_you_do": "Create and review questions and assessment frameworks.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-academic"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-academic",
+          "eligibility": "Relevant postgraduate/professional qualifications and applicable NET/SET/PhD or regulator-specific conditions.",
+          "typical_time": "Several years beyond school; a degree alone rarely establishes faculty eligibility."
+        }
+      ],
+      "useful_skills": [
+        "Subject knowledge",
+        "assessment design",
+        "quality review"
+      ],
+      "scope_today": "High-quality items require validity and accuracy; AI-generated questions need careful review.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "Verify discipline and appointment rules; not every professional discipline uses the same eligibility framework."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-senior-secondary-teacher",
+        "career-secondary-subject-teacher",
+        "career-college-lecturer-and-faculty-route"
+      ],
+      "tags": [
+        "education",
+        "Subject knowledge",
+        "assessment design"
+      ],
+      "seo": {
+        "meta_title": "Educational assessment developer",
+        "meta_description": "Create and review questions and assessment frameworks."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-educational-technology-specialist",
+      "title": "Educational technology specialist",
+      "sector_id": "education",
+      "what_you_do": "Support appropriate technology use in teaching and learning.",
+      "entry_pathway_ids": [
+        "route-it",
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Learning platforms",
+        "training",
+        "problem solving"
+      ],
+      "scope_today": "Useful implementation combines technical competence with classroom needs, not tool promotion alone.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-corporate-trainer",
+        "career-early-childhood-educator",
+        "career-educational-assessment-developer"
+      ],
+      "tags": [
+        "education",
+        "Learning platforms",
+        "training"
+      ],
+      "seo": {
+        "meta_title": "Educational technology specialist",
+        "meta_description": "Support appropriate technology use in teaching and learning."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-instructional-designer",
+      "title": "Instructional designer",
+      "sector_id": "education",
+      "what_you_do": "Design learning experiences, activities and assessments.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Learning design",
+        "writing",
+        "evaluation"
+      ],
+      "scope_today": "Combine pedagogy with usable production skills; attractive slides do not guarantee effective learning.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-learning-experience-designer",
+        "career-corporate-trainer",
+        "career-early-childhood-educator"
+      ],
+      "tags": [
+        "education",
+        "Learning design",
+        "writing"
+      ],
+      "seo": {
+        "meta_title": "Instructional designer",
+        "meta_description": "Design learning experiences, activities and assessments."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-language-teacher",
+      "title": "Language teacher",
+      "sector_id": "education",
+      "what_you_do": "Teach a language using appropriate proficiency and pedagogy.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Language proficiency",
+        "teaching",
+        "assessment"
+      ],
+      "scope_today": "Formal school roles require the relevant teacher qualification; proficiency alone is not every appointment's eligibility.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-senior-secondary-teacher",
+        "career-music-and-arts-educator",
+        "career-private-tutor"
+      ],
+      "tags": [
+        "education",
+        "Language proficiency",
+        "teaching"
+      ],
+      "seo": {
+        "meta_title": "Language teacher",
+        "meta_description": "Teach a language using appropriate proficiency and pedagogy."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-learning-experience-designer",
+      "title": "Learning-experience designer",
+      "sector_id": "education",
+      "what_you_do": "Develop learner-centred digital or blended education experiences.",
+      "entry_pathway_ids": [
+        "route-design",
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        },
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "User research",
+        "pedagogy",
+        "prototyping"
+      ],
+      "scope_today": "A specialization overlapping instructional design; titles vary and should not imply a separate mandatory degree.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-instructional-designer",
+        "career-secondary-subject-teacher",
+        "career-corporate-trainer"
+      ],
+      "tags": [
+        "education",
+        "User research",
+        "pedagogy"
+      ],
+      "seo": {
+        "meta_title": "Learning-experience designer",
+        "meta_description": "Develop learner-centred digital or blended education experiences."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-librarian-and-information-professional",
+      "title": "Librarian and information professional",
+      "sector_id": "education",
+      "what_you_do": "Organize collections and help users find reliable information.",
+      "entry_pathway_ids": [
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Information organization",
+        "retrieval",
+        "digital resources"
+      ],
+      "scope_today": "Professional library-science qualification is commonly required; public appointments have exact eligibility rules.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-academic-counsellor-and-student-adviser",
+        "career-language-teacher",
+        "career-college-lecturer-and-faculty-route"
+      ],
+      "tags": [
+        "education",
+        "Information organization",
+        "retrieval"
+      ],
+      "seo": {
+        "meta_title": "Librarian and information professional",
+        "meta_description": "Organize collections and help users find reliable information."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-music-and-arts-educator",
+      "title": "Music and arts educator",
+      "sector_id": "education",
+      "what_you_do": "Teach practical music or visual-art skills within competence.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Artistic competence",
+        "teaching",
+        "feedback"
+      ],
+      "scope_today": "Institutional and independent routes differ; a performance portfolio does not replace mandated teacher education.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-early-childhood-educator",
+        "career-private-tutor",
+        "career-language-teacher"
+      ],
+      "tags": [
+        "education",
+        "Artistic competence",
+        "teaching"
+      ],
+      "seo": {
+        "meta_title": "Music and arts educator",
+        "meta_description": "Teach practical music or visual-art skills within competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-primary-school-teacher",
+      "title": "Primary school teacher",
+      "sector_id": "education",
+      "what_you_do": "Teach foundational subjects at the permitted primary stage.",
+      "entry_pathway_ids": [
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Foundational learning",
+        "classroom practice",
+        "language"
+      ],
+      "scope_today": "Stage-appropriate recognized qualification is essential; do not assume BEd alone is sufficient.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-corporate-trainer",
+        "career-early-childhood-educator",
+        "career-educational-assessment-developer"
+      ],
+      "tags": [
+        "education",
+        "Foundational learning",
+        "classroom practice"
+      ],
+      "seo": {
+        "meta_title": "Primary school teacher",
+        "meta_description": "Teach foundational subjects at the permitted primary stage."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-private-tutor",
+      "title": "Private tutor",
+      "sector_id": "education",
+      "what_you_do": "Teach defined subjects through lawful independent or organized tutoring.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Subject mastery",
+        "explanation",
+        "assessment"
+      ],
+      "scope_today": "Qualification expectations depend on context; income and student retention are uncertain.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-early-childhood-educator",
+        "career-music-and-arts-educator",
+        "career-language-teacher"
+      ],
+      "tags": [
+        "education",
+        "Subject mastery",
+        "explanation"
+      ],
+      "seo": {
+        "meta_title": "Private tutor",
+        "meta_description": "Teach defined subjects through lawful independent or organized tutoring."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-secondary-subject-teacher",
+      "title": "Secondary subject teacher",
+      "sector_id": "education",
+      "what_you_do": "Teach a defined school subject at the permitted stage.",
+      "entry_pathway_ids": [
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Subject knowledge",
+        "pedagogy",
+        "assessment"
+      ],
+      "scope_today": "Subject-degree alignment, teacher education and required eligibility/selection conditions apply.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-educational-assessment-developer",
+        "career-language-teacher",
+        "career-learning-experience-designer"
+      ],
+      "tags": [
+        "education",
+        "Subject knowledge",
+        "pedagogy"
+      ],
+      "seo": {
+        "meta_title": "Secondary subject teacher",
+        "meta_description": "Teach a defined school subject at the permitted stage."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-senior-secondary-teacher",
+      "title": "Senior-secondary teacher",
+      "sector_id": "education",
+      "what_you_do": "Teach advanced school subjects within applicable appointment rules.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-academic"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-academic",
+          "eligibility": "Relevant postgraduate/professional qualifications and applicable NET/SET/PhD or regulator-specific conditions.",
+          "typical_time": "Several years beyond school; a degree alone rarely establishes faculty eligibility."
+        }
+      ],
+      "useful_skills": [
+        "Advanced subject knowledge",
+        "teaching",
+        "assessment"
+      ],
+      "scope_today": "Usually needs relevant higher subject qualification as prescribed; a generic teaching certificate is insufficient.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "Verify discipline and appointment rules; not every professional discipline uses the same eligibility framework."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-educational-assessment-developer",
+        "career-language-teacher",
+        "career-college-lecturer-and-faculty-route"
+      ],
+      "tags": [
+        "education",
+        "Advanced subject knowledge",
+        "teaching"
+      ],
+      "seo": {
+        "meta_title": "Senior-secondary teacher",
+        "meta_description": "Teach advanced school subjects within applicable appointment rules."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-special-educator",
+      "title": "Special educator",
+      "sector_id": "education",
+      "what_you_do": "Provide qualified educational support for learners with additional needs.",
+      "entry_pathway_ids": [
+        "route-specialedu"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-specialedu",
+          "eligibility": "The RCI-recognized qualification and relevant school-stage/subject conditions accepted for the specific appointment.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Adapted teaching",
+        "assessment",
+        "safeguarding"
+      ],
+      "scope_today": "Verify the RCI-recognized special-education route and registration; ordinary BEd is not automatically equivalent.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check RCI recognition and registration plus the actual teaching appointment requirements; ordinary teacher education is not automatically equivalent."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "rci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-early-childhood-educator",
+        "career-language-teacher",
+        "career-private-tutor"
+      ],
+      "tags": [
+        "education",
+        "Adapted teaching",
+        "assessment"
+      ],
+      "seo": {
+        "meta_title": "Special educator",
+        "meta_description": "Provide qualified educational support for learners with additional needs."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-vocational-instructor",
+      "title": "Vocational instructor",
+      "sector_id": "education",
+      "what_you_do": "Teach practical trade or vocational competence.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-teacher"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        }
+      ],
+      "useful_skills": [
+        "Trade skills",
+        "demonstration",
+        "assessment"
+      ],
+      "scope_today": "Prescribed trade education, experience and instructor training may be required for formal appointments.",
+      "scope_context_id": "education",
+      "future_direction": "AI and online delivery change materials and assessment. Good pedagogy, subject accuracy and meaningful feedback remain central.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route."
+      ],
+      "source_ids": [
+        "ncte",
+        "ctet",
+        "ugc",
+        "dgt",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-language-teacher",
+        "career-private-tutor",
+        "career-secondary-subject-teacher"
+      ],
+      "tags": [
+        "education",
+        "Trade skills",
+        "demonstration"
+      ],
+      "seo": {
+        "meta_title": "Vocational instructor",
+        "meta_description": "Teach practical trade or vocational competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

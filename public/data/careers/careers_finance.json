@@ -1,0 +1,1741 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "finance",
+    "title": "Accounting, finance, banking and insurance",
+    "scope_context": "Financial work spans records, analysis, risk, regulation and customer advice. Protected activities require the applicable professional status or authorization.",
+    "typical_workplaces": [
+      "Accounting firms",
+      "Corporate finance teams",
+      "Banks",
+      "Insurers",
+      "Investment firms",
+      "Independent professional practice"
+    ],
+    "technology_and_future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+    "source_ids": [
+      "icai",
+      "icsi",
+      "icmai",
+      "ibps",
+      "sebi"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-actuarial-professional",
+      "title": "Actuarial professional",
+      "sector_id": "finance",
+      "what_you_do": "Model insurance, pension and other long-term financial uncertainty.",
+      "entry_pathway_ids": [
+        "route-actuary"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-actuary",
+          "eligibility": "Strong mathematics; permitted student-entry route and staged actuarial examinations/experience.",
+          "typical_time": "Multiple years alongside or after a degree; no guaranteed completion time."
+        }
+      ],
+      "useful_skills": [
+        "Probability",
+        "financial mathematics",
+        "modelling"
+      ],
+      "scope_today": "A demanding staged qualification route; full professional status requires more than a degree title.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Check accepted entry and experience requirements. A degree called actuarial science does not alone confer full professional status."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-quantitative-finance-analyst",
+        "career-bank-customer-service-associate",
+        "career-bank-probationary-officer"
+      ],
+      "tags": [
+        "finance",
+        "Probability",
+        "financial mathematics"
+      ],
+      "seo": {
+        "meta_title": "Actuarial professional",
+        "meta_description": "Model insurance, pension and other long-term financial uncertainty."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-bank-customer-service-associate",
+      "title": "Bank customer-service associate",
+      "sector_id": "finance",
+      "what_you_do": "Support banking customers, transactions and office processes.",
+      "entry_pathway_ids": [
+        "route-bank"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-bank",
+          "eligibility": "Degree for many officer/customer-service routes; specialists need the specified education and sometimes experience.",
+          "typical_time": "Degree plus recruitment/training; specialist progression can take longer."
+        }
+      ],
+      "useful_skills": [
+        "Accuracy",
+        "communication",
+        "computer skills"
+      ],
+      "scope_today": "Digital channels alter routine branch work; local-language and employer conditions vary.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "IBPS, SBI, RBI and development-finance employers have separate processes; allotment is not final appointment."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bank-probationary-officer",
+        "career-financial-planning-and-analysis-professional",
+        "career-insurance-claims-professional"
+      ],
+      "tags": [
+        "finance",
+        "Accuracy",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Bank customer-service associate",
+        "meta_description": "Support banking customers, transactions and office processes."
+      },
+      "alternative_names": [
+        "Bank clerk",
+        "CSA"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-bank-probationary-officer",
+      "title": "Bank probationary officer",
+      "sector_id": "finance",
+      "what_you_do": "Train for commercial-bank officer and operational responsibilities.",
+      "entry_pathway_ids": [
+        "route-bank"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-bank",
+          "eligibility": "Degree for many officer/customer-service routes; specialists need the specified education and sometimes experience.",
+          "typical_time": "Degree plus recruitment/training; specialist progression can take longer."
+        }
+      ],
+      "useful_skills": [
+        "Numerical ability",
+        "banking",
+        "customer communication"
+      ],
+      "scope_today": "Competitive selection and bank conditions apply; business targets and transfers can shape work.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "IBPS, SBI, RBI and development-finance employers have separate processes; allotment is not final appointment."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bank-customer-service-associate",
+        "career-actuarial-professional",
+        "career-bookkeeper-and-accounts-assistant"
+      ],
+      "tags": [
+        "finance",
+        "Numerical ability",
+        "banking"
+      ],
+      "seo": {
+        "meta_title": "Bank probationary officer",
+        "meta_description": "Train for commercial-bank officer and operational responsibilities."
+      },
+      "alternative_names": [
+        "Bank PO"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-bookkeeper-and-accounts-assistant",
+      "title": "Bookkeeper and accounts assistant",
+      "sector_id": "finance",
+      "what_you_do": "Maintain transactions, ledgers and basic accounting records.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Bookkeeping",
+        "spreadsheets",
+        "accounting software"
+      ],
+      "scope_today": "Accessible practical work, but routine data entry is automating; accuracy and reconciliation improve value.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-insurance-distribution-professional",
+        "career-compliance-and-aml-analyst",
+        "career-credit-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Bookkeeping",
+        "spreadsheets"
+      ],
+      "seo": {
+        "meta_title": "Bookkeeper and accounts assistant",
+        "meta_description": "Maintain transactions, ledgers and basic accounting records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-chartered-accountant",
+      "title": "Chartered accountant",
+      "sector_id": "finance",
+      "what_you_do": "Provide qualified accounting, assurance, tax or financial services.",
+      "entry_pathway_ids": [
+        "route-ca"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-ca",
+          "eligibility": "ICAI Foundation school-leaver route with Class 12/study conditions, or permitted direct entry.",
+          "typical_time": "Several years; staged exams and prescribed practical training affect completion."
+        }
+      ],
+      "useful_skills": [
+        "Accounting",
+        "audit judgment",
+        "ethics"
+      ],
+      "scope_today": "Corporate and practice routes exist; exams alone do not grant every professional signing right.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Exams, training, membership and certificate-of-practice requirements are separate milestones."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-accountant",
+        "career-forensic-accounting-professional",
+        "career-internal-audit-professional"
+      ],
+      "tags": [
+        "finance",
+        "Accounting",
+        "audit judgment"
+      ],
+      "seo": {
+        "meta_title": "Chartered accountant",
+        "meta_description": "Provide qualified accounting, assurance, tax or financial services."
+      },
+      "alternative_names": [
+        "CA"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-company-secretary",
+      "title": "Company secretary",
+      "sector_id": "finance",
+      "what_you_do": "Support corporate governance, board processes and statutory compliance.",
+      "entry_pathway_ids": [
+        "route-cs"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-cs",
+          "eligibility": "ICSI entry route or permitted exemption, then Executive/Professional and applicable training.",
+          "typical_time": "Several years; completion depends on exams and training."
+        }
+      ],
+      "useful_skills": [
+        "Company law",
+        "documentation",
+        "governance"
+      ],
+      "scope_today": "Professional CS work differs from office assistance; membership and activity-specific practice rules apply.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Professional CS is not an office-secretary course. Membership and practice requirements apply."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-insurance-claims-professional",
+        "career-tax-compliance-associate",
+        "career-actuarial-professional"
+      ],
+      "tags": [
+        "finance",
+        "Company law",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Company secretary",
+        "meta_description": "Support corporate governance, board processes and statutory compliance."
+      },
+      "alternative_names": [
+        "CS"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-compliance-and-aml-analyst",
+      "title": "Compliance and AML analyst",
+      "sector_id": "finance",
+      "what_you_do": "Review financial activity and support anti-money-laundering controls.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-law"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-law",
+          "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+          "typical_time": "5 years after Class 12, or degree plus 3-year LLB."
+        }
+      ],
+      "useful_skills": [
+        "Regulatory reading",
+        "case documentation",
+        "risk assessment"
+      ],
+      "scope_today": "Work can be process-intensive; legal interpretation and escalation discipline are important.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc",
+        "bci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bookkeeper-and-accounts-assistant",
+        "career-credit-analyst",
+        "career-financial-accountant"
+      ],
+      "tags": [
+        "finance",
+        "Regulatory reading",
+        "case documentation"
+      ],
+      "seo": {
+        "meta_title": "Compliance and AML analyst",
+        "meta_description": "Review financial activity and support anti-money-laundering controls."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cost-and-management-accountant",
+      "title": "Cost and management accountant",
+      "sector_id": "finance",
+      "what_you_do": "Analyse product costs, performance and management decisions.",
+      "entry_pathway_ids": [
+        "route-cma"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-cma",
+          "eligibility": "ICMAI Foundation or permitted direct-entry route, examinations and training.",
+          "typical_time": "Several years; progression and training affect duration."
+        }
+      ],
+      "useful_skills": [
+        "Costing",
+        "management accounting",
+        "analysis"
+      ],
+      "scope_today": "Useful in industry and permitted practice; do not confuse different international CMA credentials.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Distinguish the Indian statutory qualification from other similarly named credentials; practice rights require applicable conditions."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-accountant",
+        "career-financial-planning-and-analysis-professional",
+        "career-internal-audit-professional"
+      ],
+      "tags": [
+        "finance",
+        "Costing",
+        "management accounting"
+      ],
+      "seo": {
+        "meta_title": "Cost and management accountant",
+        "meta_description": "Analyse product costs, performance and management decisions."
+      },
+      "alternative_names": [
+        "CMA India",
+        "ICWA legacy search term"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-credit-analyst",
+      "title": "Credit analyst",
+      "sector_id": "finance",
+      "what_you_do": "Evaluate borrowers and the risks of lending.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Financial statements",
+        "credit assessment",
+        "industry analysis"
+      ],
+      "scope_today": "Relevant across lenders; sound documentation and judgment are central, not only sales ability.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-planner",
+        "career-financial-planning-and-analysis-professional",
+        "career-fintech-product-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Financial statements",
+        "credit assessment"
+      ],
+      "seo": {
+        "meta_title": "Credit analyst",
+        "meta_description": "Evaluate borrowers and the risks of lending."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-financial-accountant",
+      "title": "Financial accountant",
+      "sector_id": "finance",
+      "what_you_do": "Prepare financial statements and maintain reporting controls.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-ca",
+        "route-cma"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-ca",
+          "eligibility": "ICAI Foundation school-leaver route with Class 12/study conditions, or permitted direct entry.",
+          "typical_time": "Several years; staged exams and prescribed practical training affect completion."
+        },
+        {
+          "pathway_id": "route-cma",
+          "eligibility": "ICMAI Foundation or permitted direct-entry route, examinations and training.",
+          "typical_time": "Several years; progression and training affect duration."
+        }
+      ],
+      "useful_skills": [
+        "Financial reporting",
+        "reconciliation",
+        "controls"
+      ],
+      "scope_today": "Qualification and experience expectations vary; statutory certification rights are separate from employment duties.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Exams, training, membership and certificate-of-practice requirements are separate milestones.",
+        "Distinguish the Indian statutory qualification from other similarly named credentials; practice rights require applicable conditions."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-internal-audit-professional",
+        "career-financial-planning-and-analysis-professional",
+        "career-forensic-accounting-professional"
+      ],
+      "tags": [
+        "finance",
+        "Financial reporting",
+        "reconciliation"
+      ],
+      "seo": {
+        "meta_title": "Financial accountant",
+        "meta_description": "Prepare financial statements and maintain reporting controls."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-financial-planner",
+      "title": "Financial planner",
+      "sector_id": "finance",
+      "what_you_do": "Help clients organize financial goals and planning decisions.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Planning",
+        "financial literacy",
+        "ethics"
+      ],
+      "scope_today": "Certification does not automatically permit every regulated advisory or distribution activity.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-credit-analyst",
+        "career-financial-planning-and-analysis-professional",
+        "career-fintech-product-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Planning",
+        "financial literacy"
+      ],
+      "seo": {
+        "meta_title": "Financial planner",
+        "meta_description": "Help clients organize financial goals and planning decisions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-financial-planning-and-analysis-professional",
+      "title": "Financial planning and analysis professional",
+      "sector_id": "finance",
+      "what_you_do": "Forecast finances and explain business performance.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-cma",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-cma",
+          "eligibility": "ICMAI Foundation or permitted direct-entry route, examinations and training.",
+          "typical_time": "Several years; progression and training affect duration."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Budgeting",
+        "financial modelling",
+        "communication"
+      ],
+      "scope_today": "Employers value useful business interpretation, not spreadsheet templates alone.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Distinguish the Indian statutory qualification from other similarly named credentials; practice rights require applicable conditions.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-insurance-claims-professional",
+        "career-wealth-management-professional",
+        "career-credit-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Budgeting",
+        "financial modelling"
+      ],
+      "seo": {
+        "meta_title": "Financial planning and analysis professional",
+        "meta_description": "Forecast finances and explain business performance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-financial-risk-analyst",
+      "title": "Financial risk analyst",
+      "sector_id": "finance",
+      "what_you_do": "Assess market, credit, liquidity or operational financial risk.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Statistics",
+        "risk modelling",
+        "financial products"
+      ],
+      "scope_today": "Quantitative and domain depth matter; certification is not a substitute for understanding the actual risk.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-investment-research-analyst",
+        "career-bookkeeper-and-accounts-assistant",
+        "career-compliance-and-aml-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Statistics",
+        "risk modelling"
+      ],
+      "seo": {
+        "meta_title": "Financial risk analyst",
+        "meta_description": "Assess market, credit, liquidity or operational financial risk."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fintech-product-analyst",
+      "title": "Fintech product analyst",
+      "sector_id": "finance",
+      "what_you_do": "Analyse digital financial-product usage and business performance.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-it",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Data analysis",
+        "financial workflows",
+        "product metrics"
+      ],
+      "scope_today": "Bridges finance and technology; product understanding and regulatory awareness distinguish useful analysis.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-credit-analyst",
+        "career-financial-planner",
+        "career-financial-planning-and-analysis-professional"
+      ],
+      "tags": [
+        "finance",
+        "Data analysis",
+        "financial workflows"
+      ],
+      "seo": {
+        "meta_title": "Fintech product analyst",
+        "meta_description": "Analyse digital financial-product usage and business performance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-forensic-accounting-professional",
+      "title": "Forensic accounting professional",
+      "sector_id": "finance",
+      "what_you_do": "Analyse financial records for fraud indicators and disputes.",
+      "entry_pathway_ids": [
+        "route-ca",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-ca",
+          "eligibility": "ICAI Foundation school-leaver route with Class 12/study conditions, or permitted direct entry.",
+          "typical_time": "Several years; staged exams and prescribed practical training affect completion."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Investigation methods",
+        "accounting",
+        "data analysis"
+      ],
+      "scope_today": "Usually builds on accounting/audit experience; financial analysis does not confer law-enforcement powers.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Exams, training, membership and certificate-of-practice requirements are separate milestones.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-tax-compliance-associate",
+        "career-financial-accountant",
+        "career-internal-audit-professional"
+      ],
+      "tags": [
+        "finance",
+        "Investigation methods",
+        "accounting"
+      ],
+      "seo": {
+        "meta_title": "Forensic accounting professional",
+        "meta_description": "Analyse financial records for fraud indicators and disputes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fraud-risk-analyst",
+      "title": "Fraud risk analyst",
+      "sector_id": "finance",
+      "what_you_do": "Identify suspicious financial behaviour and improve preventive controls.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Pattern analysis",
+        "investigation support",
+        "controls"
+      ],
+      "scope_today": "Automation assists detection; lawful evidence handling and human review remain important.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-fintech-product-analyst",
+        "career-financial-accountant",
+        "career-bookkeeper-and-accounts-assistant"
+      ],
+      "tags": [
+        "finance",
+        "Pattern analysis",
+        "investigation support"
+      ],
+      "seo": {
+        "meta_title": "Fraud risk analyst",
+        "meta_description": "Identify suspicious financial behaviour and improve preventive controls."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-insurance-claims-professional",
+      "title": "Insurance claims professional",
+      "sector_id": "finance",
+      "what_you_do": "Assess claim documentation and coordinate lawful settlement processes.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Policy interpretation",
+        "documentation",
+        "communication"
+      ],
+      "scope_today": "Role-specific qualifications apply; licensed surveyor work is a separate professional requirement.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc",
+        "irdai"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-planning-and-analysis-professional",
+        "career-wealth-management-professional",
+        "career-credit-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Policy interpretation",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Insurance claims professional",
+        "meta_description": "Assess claim documentation and coordinate lawful settlement processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-insurance-distribution-professional",
+      "title": "Insurance distribution professional",
+      "sector_id": "finance",
+      "what_you_do": "Explain and distribute permitted insurance products under authorized arrangements.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Product understanding",
+        "suitability",
+        "communication"
+      ],
+      "scope_today": "Required training, examination and appointment/licensing conditions apply; commission income is not guaranteed salary.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "nqr",
+        "ncs",
+        "ugc",
+        "irdai"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-bookkeeper-and-accounts-assistant",
+        "career-wealth-management-professional",
+        "career-financial-planning-and-analysis-professional"
+      ],
+      "tags": [
+        "finance",
+        "Product understanding",
+        "suitability"
+      ],
+      "seo": {
+        "meta_title": "Insurance distribution professional",
+        "meta_description": "Explain and distribute permitted insurance products under authorized arrangements."
+      },
+      "alternative_names": [
+        "Insurance agent"
+      ],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-insurance-surveyor-and-loss-assessor",
+      "title": "Insurance surveyor and loss assessor",
+      "sector_id": "finance",
+      "what_you_do": "Assess insured losses under the required licensing framework.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Technical assessment",
+        "insurance",
+        "report writing"
+      ],
+      "scope_today": "Entry depends on the licensed category and authority requirements; generic insurance employment is not equivalent.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc",
+        "irdai"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-internal-audit-professional",
+        "career-bookkeeper-and-accounts-assistant",
+        "career-compliance-and-aml-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Technical assessment",
+        "insurance"
+      ],
+      "seo": {
+        "meta_title": "Insurance surveyor and loss assessor",
+        "meta_description": "Assess insured losses under the required licensing framework."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-insurance-underwriter",
+      "title": "Insurance underwriter",
+      "sector_id": "finance",
+      "what_you_do": "Evaluate applications and set terms within insurer guidelines.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Risk assessment",
+        "policy interpretation",
+        "analysis"
+      ],
+      "scope_today": "Specialization varies by insurance product; medical underwriting may need additional domain knowledge.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc",
+        "irdai"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-credit-analyst",
+        "career-financial-planner",
+        "career-financial-planning-and-analysis-professional"
+      ],
+      "tags": [
+        "finance",
+        "Risk assessment",
+        "policy interpretation"
+      ],
+      "seo": {
+        "meta_title": "Insurance underwriter",
+        "meta_description": "Evaluate applications and set terms within insurer guidelines."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-internal-audit-professional",
+      "title": "Internal audit professional",
+      "sector_id": "finance",
+      "what_you_do": "Evaluate organizational processes, risks and internal controls.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-ca",
+        "route-cma"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-ca",
+          "eligibility": "ICAI Foundation school-leaver route with Class 12/study conditions, or permitted direct entry.",
+          "typical_time": "Several years; staged exams and prescribed practical training affect completion."
+        },
+        {
+          "pathway_id": "route-cma",
+          "eligibility": "ICMAI Foundation or permitted direct-entry route, examinations and training.",
+          "typical_time": "Several years; progression and training affect duration."
+        }
+      ],
+      "useful_skills": [
+        "Risk assessment",
+        "evidence",
+        "report writing"
+      ],
+      "scope_today": "Internal assurance differs from statutory audit signing; business-process understanding supports progression.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Exams, training, membership and certificate-of-practice requirements are separate milestones.",
+        "Distinguish the Indian statutory qualification from other similarly named credentials; practice rights require applicable conditions."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-accountant",
+        "career-financial-planning-and-analysis-professional",
+        "career-forensic-accounting-professional"
+      ],
+      "tags": [
+        "finance",
+        "Risk assessment",
+        "evidence"
+      ],
+      "seo": {
+        "meta_title": "Internal audit professional",
+        "meta_description": "Evaluate organizational processes, risks and internal controls."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-investment-research-analyst",
+      "title": "Investment research analyst",
+      "sector_id": "finance",
+      "what_you_do": "Analyse companies, sectors or securities for investment decisions.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Valuation",
+        "research",
+        "financial statements"
+      ],
+      "scope_today": "Competitive roles require strong analysis; public advice and research publication can trigger regulatory obligations.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-risk-analyst",
+        "career-bookkeeper-and-accounts-assistant",
+        "career-compliance-and-aml-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Valuation",
+        "research"
+      ],
+      "seo": {
+        "meta_title": "Investment research analyst",
+        "meta_description": "Analyse companies, sectors or securities for investment decisions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-portfolio-management-professional",
+      "title": "Portfolio management professional",
+      "sector_id": "finance",
+      "what_you_do": "Manage investment portfolios within authorized mandates.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Portfolio construction",
+        "risk",
+        "client reporting"
+      ],
+      "scope_today": "Usually requires experience and applicable authorization; a course does not grant a portfolio-management licence.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-treasury-professional",
+        "career-credit-analyst",
+        "career-financial-planner"
+      ],
+      "tags": [
+        "finance",
+        "Portfolio construction",
+        "risk"
+      ],
+      "seo": {
+        "meta_title": "Portfolio management professional",
+        "meta_description": "Manage investment portfolios within authorized mandates."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-quantitative-finance-analyst",
+      "title": "Quantitative finance analyst",
+      "sector_id": "finance",
+      "what_you_do": "Develop mathematical models for financial problems.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Probability",
+        "programming",
+        "mathematical modelling"
+      ],
+      "scope_today": "Specialized and competitive; often requires advanced mathematics and relevant postgraduate preparation.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-risk-analyst",
+        "career-insurance-surveyor-and-loss-assessor",
+        "career-investment-research-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Probability",
+        "programming"
+      ],
+      "seo": {
+        "meta_title": "Quantitative finance analyst",
+        "meta_description": "Develop mathematical models for financial problems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-tax-compliance-associate",
+      "title": "Tax compliance associate",
+      "sector_id": "finance",
+      "what_you_do": "Prepare tax calculations, records and filing support.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-ca"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-ca",
+          "eligibility": "ICAI Foundation school-leaver route with Class 12/study conditions, or permitted direct entry.",
+          "typical_time": "Several years; staged exams and prescribed practical training affect completion."
+        }
+      ],
+      "useful_skills": [
+        "Tax rules",
+        "documentation",
+        "accounting"
+      ],
+      "scope_today": "Work must remain within competence and authorized representation rights; seasonal workload is common.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "Exams, training, membership and certificate-of-practice requirements are separate milestones."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-forensic-accounting-professional",
+        "career-financial-accountant",
+        "career-internal-audit-professional"
+      ],
+      "tags": [
+        "finance",
+        "Tax rules",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Tax compliance associate",
+        "meta_description": "Prepare tax calculations, records and filing support."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-treasury-professional",
+      "title": "Treasury professional",
+      "sector_id": "finance",
+      "what_you_do": "Manage organizational cash, funding and financial exposures.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Cash forecasting",
+        "markets",
+        "risk"
+      ],
+      "scope_today": "Many roles require prior finance experience; responsibility grows with instrument and liquidity complexity.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-portfolio-management-professional",
+        "career-credit-analyst",
+        "career-financial-planner"
+      ],
+      "tags": [
+        "finance",
+        "Cash forecasting",
+        "markets"
+      ],
+      "seo": {
+        "meta_title": "Treasury professional",
+        "meta_description": "Manage organizational cash, funding and financial exposures."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-wealth-management-professional",
+      "title": "Wealth-management professional",
+      "sector_id": "finance",
+      "what_you_do": "Support clients with financial products and relationship needs.",
+      "entry_pathway_ids": [
+        "route-commerce",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Financial products",
+        "communication",
+        "suitability"
+      ],
+      "scope_today": "Sales and regulated advice are different functions; required authorizations must be checked.",
+      "scope_context_id": "finance",
+      "future_direction": "Automation reduces routine processing while increasing the value of controls, interpretation, client judgment and data competence.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icai",
+        "icsi",
+        "icmai",
+        "ibps",
+        "sebi",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-financial-planning-and-analysis-professional",
+        "career-insurance-claims-professional",
+        "career-credit-analyst"
+      ],
+      "tags": [
+        "finance",
+        "Financial products",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Wealth-management professional",
+        "meta_description": "Support clients with financial products and relationship needs."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

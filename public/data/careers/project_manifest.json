@@ -1,0 +1,217 @@
+{
+  "project": "Bharat Career Options",
+  "edition": "Career-only revised scope",
+  "schema_version": "2.0",
+  "language": "English",
+  "editorial_review_date": "2026-10-15",
+  "unique_career_options": 500,
+  "sectors": 22,
+  "modern_specializations": 103,
+  "entry_pathways": 66,
+  "course_labels": 56,
+  "data_json_files": 35,
+  "institution_directories": 0,
+  "scope_changed_from_previous_edition": true,
+  "superseded_requirements": [
+    "College/institution directories",
+    "Admission-news content",
+    "Mandatory 500-word pages",
+    "Half-million-word length target"
+  ],
+  "included_fields": [
+    "Actual work",
+    "Entry pathways",
+    "Eligibility summary",
+    "Typical education/training time",
+    "Skills",
+    "Qualitative scope and constraints",
+    "Sector future direction",
+    "Related options"
+  ],
+  "coverage_status": "Broad 500-entry catalogue across 22 career families, not a claim to enumerate every occupation, medical subspecialty, military trade, public post or future job title.",
+  "source_status": "Selected pathway and sector sources inspected; many authority links are discovery references rather than detailed verified regulations. Per-occupation demand has not been measured.",
+  "not_included": [
+    "College names or rankings",
+    "Tuition-fee catalogues",
+    "Application deadlines or vacancy announcements",
+    "Guaranteed salaries or growth ratings"
+  ],
+  "files": [
+    {
+      "path": "reference_chart_corrections.json",
+      "bytes": 4183,
+      "sha256": "b356ee8f9fb8f65ee1e45c988aa24513a3af49429448da5ddc4ace943ca22dd6"
+    },
+    {
+      "path": "source_registry.json",
+      "bytes": 11554,
+      "sha256": "a8a86f58878e53152ced4245b1dd5861ef288f39414ea218c3123e723c43b92e"
+    },
+    {
+      "path": "decision_and_scope_guide.json",
+      "bytes": 3443,
+      "sha256": "8f55bc7bf95de760e87a71c10280222203ba4fb359d54e931e6d13ca3eeaa245"
+    },
+    {
+      "path": "modern_specializations.json",
+      "bytes": 46732,
+      "sha256": "bf6138b2ce37e4b7e10682573145f738d1015450ba6a24d2377a0ad215c1a415"
+    },
+    {
+      "path": "work_models.json",
+      "bytes": 2432,
+      "sha256": "7ed126b0d310e2e26ad74a6785ac071ade946913f16d0a3a0bbb052920f9d85c"
+    },
+    {
+      "path": "careers_master.json",
+      "bytes": 1354718,
+      "sha256": "2ebc7de6a035aa84be71631ef76395270e7b933342823d1852107b679c00c141"
+    },
+    {
+      "path": "career_index.json",
+      "bytes": 154189,
+      "sha256": "8c45d58b2aef76662b22216182c2dac2486c7bd25a9212f7cb1ab8aac9ac51e1"
+    },
+    {
+      "path": "sector_index.json",
+      "bytes": 21267,
+      "sha256": "4b9edebfee9f2e6a758334b1b8047e9d6db4b299fc3410a40384b09612c0c0d9"
+    },
+    {
+      "path": "entry_pathways.json",
+      "bytes": 47729,
+      "sha256": "0fe5752778114c1f25f9fa1137440892294cc28e555ea09c2f0632953fff6e34"
+    },
+    {
+      "path": "pathway_after_12th.json",
+      "bytes": 107170,
+      "sha256": "364350d1738a87a04e3022a6f9cce0f4b026852767c675951193dc9c73498f50"
+    },
+    {
+      "path": "pathway_course_to_career_map.json",
+      "bytes": 88385,
+      "sha256": "fe1340333d80dcc1e22bc7ec2a2de0ea5df520c023e4050d506b830ba1fb42b3"
+    },
+    {
+      "path": "pathway_after_10th.json",
+      "bytes": 5991,
+      "sha256": "6c6c2ea9d6ab26fbcfb603b45107ac76e9eba84443c45b5fa241985dcb9f9979"
+    },
+    {
+      "path": "pathway_finance_credentials.json",
+      "bytes": 4815,
+      "sha256": "721bfab288431ffff24bea389fe0e42d148c7a23e9ef5cd59ded654f467f2354"
+    },
+    {
+      "path": "careers_social_services.json",
+      "bytes": 32196,
+      "sha256": "3e1a6b19460d905efba6b9adf131c168b0cf66b824fee9333a64fd57bc46c86b"
+    },
+    {
+      "path": "careers_environment_energy.json",
+      "bytes": 55880,
+      "sha256": "2b0647f18cfb4cfdc2bb3c4b3bdbff596574d9861c690921ff44aaffa74a7de5"
+    },
+    {
+      "path": "careers_logistics.json",
+      "bytes": 37998,
+      "sha256": "d5b0d9c26fc315cbf35e9ba7e9a1c44f31b539c2ed665c602bf2d676164ab16f"
+    },
+    {
+      "path": "careers_business.json",
+      "bytes": 65473,
+      "sha256": "53e6e395719f14f88ae13d0ac7f4166cd1efc9be862673abe058c2a689b6b6f9"
+    },
+    {
+      "path": "careers_government.json",
+      "bytes": 79787,
+      "sha256": "73e277c712fa38cfbff294db9b29f708ac19438ea3685e6b497e89bc63063d3c"
+    },
+    {
+      "path": "careers_engineering.json",
+      "bytes": 101329,
+      "sha256": "cc7bebe002553d15f78b58f23e6291a0ccc0949efafefc83fcee6569af751d2b"
+    },
+    {
+      "path": "careers_media.json",
+      "bytes": 69400,
+      "sha256": "0d72e630fa1e2196b1aa5182cd8651af2bd71a6f3d2933e4001fa9b0be24e57f"
+    },
+    {
+      "path": "careers_education.json",
+      "bytes": 47518,
+      "sha256": "c050b8d6f5fd4d26131afab46d5428d23283e397867fe595b159a86ca6d87f2d"
+    },
+    {
+      "path": "careers_technology.json",
+      "bytes": 115794,
+      "sha256": "10a3157a4b61a60c9401765fdd2a4f4886dc9e2b0bef8a63e811ceffc1ae761c"
+    },
+    {
+      "path": "careers_defence.json",
+      "bytes": 32758,
+      "sha256": "a3bd9916a0bb6f69ec00078081f70569a14cb791c08d6d8efed17d336042403f"
+    },
+    {
+      "path": "careers_performing_arts.json",
+      "bytes": 24375,
+      "sha256": "37b2aa702245173a05da50cec4fd697100606637230202343b0634d44b06f32c"
+    },
+    {
+      "path": "careers_science.json",
+      "bytes": 74935,
+      "sha256": "0e06955869eb0f26ce185641fca9e9c781b832fb3544899d6926273eaf837d8a"
+    },
+    {
+      "path": "careers_healthcare.json",
+      "bytes": 123666,
+      "sha256": "8f66c10b9508710c8a2777132e5eb8a9878cee1778719271c68a1aff90fe65af"
+    },
+    {
+      "path": "careers_agriculture.json",
+      "bytes": 68483,
+      "sha256": "549301a5e1232d8d98143266dbc44784e50f84375dc67d4b504fd6210240cd93"
+    },
+    {
+      "path": "careers_law_policy.json",
+      "bytes": 41896,
+      "sha256": "ba87d746df4d9e04e7286358dd057761bb02edd6793631c16cd65343031660d0"
+    },
+    {
+      "path": "careers_languages_culture.json",
+      "bytes": 28202,
+      "sha256": "c7981f81004a07fa9107b7dfed37da4df5e7b463d42a83ae84dc31249f211658"
+    },
+    {
+      "path": "careers_finance.json",
+      "bytes": 77950,
+      "sha256": "6da6875135b99fdb30766ce44be07cfae7e16da94cb50805f993712919f60679"
+    },
+    {
+      "path": "careers_hospitality.json",
+      "bytes": 43344,
+      "sha256": "2eccf1591133484a64457642c7ad7be05b2a4812ab426e1818921f7ef0f5ccb5"
+    },
+    {
+      "path": "careers_sports_wellness.json",
+      "bytes": 33425,
+      "sha256": "d56a6f71c457076e7895d21d9a5d0f141662dcb48e0eaddad0eb049d1533b07f"
+    },
+    {
+      "path": "careers_design.json",
+      "bytes": 64664,
+      "sha256": "6ff5a1a7a7fff62defbad63db4c9ed0f48189d95571db2a87b9fd9429e0a1540"
+    },
+    {
+      "path": "careers_skilled_trades.json",
+      "bytes": 122718,
+      "sha256": "a669ae54cf320ab83aa672900a394894e50c630b185709474e839e1ddb90da05"
+    },
+    {
+      "path": "careers_aviation_maritime.json",
+      "bytes": 43451,
+      "sha256": "c31d458e5b6222b35c066f1edab1f9d92f1a3faf9828d10c9a577ca8636ee1f0"
+    }
+  ],
+  "folder_layout": "All deliverable files stored directly in one output folder; no subfolders."
+}

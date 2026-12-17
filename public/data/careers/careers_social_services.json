@@ -1,0 +1,688 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "social_services",
+    "title": "Social work, community services and human development",
+    "scope_context": "Social-service work includes field support, programme implementation and research. Safeguarding and role boundaries matter; community work is not a substitute for clinical qualification.",
+    "typical_workplaces": [
+      "Non-profit organizations",
+      "Community programmes",
+      "Development agencies",
+      "Public-service contractors",
+      "Research teams"
+    ],
+    "technology_and_future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+    "source_ids": [
+      "ugc",
+      "ncs",
+      "survey"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-child-protection-programme-professional",
+      "title": "Child-protection programme professional",
+      "sector_id": "social_services",
+      "what_you_do": "Support safeguarding processes and appropriate referrals for children.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-psych"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-psych",
+          "eligibility": "Psychology or related degree followed by role-appropriate postgraduate study and supervised training.",
+          "typical_time": "Usually 3–4 years for bachelor study, with additional professional training."
+        }
+      ],
+      "useful_skills": [
+        "Safeguarding",
+        "documentation",
+        "referral judgment"
+      ],
+      "scope_today": "Institutional rules and qualified supervision are essential; avoid acting outside legal or professional authority.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "Ordinary graduation does not qualify a clinical psychologist. Do not provide diagnosis or regulated services without required competence and authorization."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey",
+        "rci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-csr-programme-professional",
+        "career-community-development-professional",
+        "career-community-health-programme-coordinator"
+      ],
+      "tags": [
+        "social_services",
+        "Safeguarding",
+        "documentation"
+      ],
+      "seo": {
+        "meta_title": "Child-protection programme professional",
+        "meta_description": "Support safeguarding processes and appropriate referrals for children."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-childcare-assistant",
+      "title": "Childcare assistant",
+      "sector_id": "social_services",
+      "what_you_do": "Support children's daily care and safe supervised activities.",
+      "entry_pathway_ids": [
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Safeguarding",
+        "hygiene",
+        "communication"
+      ],
+      "scope_today": "Employer and safeguarding requirements apply; childcare work is not automatically recognized school-teacher qualification.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-child-protection-programme-professional",
+        "career-disability-inclusion-coordinator",
+        "career-csr-programme-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Safeguarding",
+        "hygiene"
+      ],
+      "seo": {
+        "meta_title": "Childcare assistant",
+        "meta_description": "Support children's daily care and safe supervised activities."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-community-development-professional",
+      "title": "Community development professional",
+      "sector_id": "social_services",
+      "what_you_do": "Support community planning, participation and programme delivery.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Facilitation",
+        "field research",
+        "coordination"
+      ],
+      "scope_today": "Project funding and local conditions affect continuity; relationships and accountable delivery matter.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-monitoring-and-evaluation-analyst",
+        "career-community-health-programme-coordinator",
+        "career-disability-inclusion-coordinator"
+      ],
+      "tags": [
+        "social_services",
+        "Facilitation",
+        "field research"
+      ],
+      "seo": {
+        "meta_title": "Community development professional",
+        "meta_description": "Support community planning, participation and programme delivery."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-community-health-programme-coordinator",
+      "title": "Community health programme coordinator",
+      "sector_id": "social_services",
+      "what_you_do": "Coordinate non-clinical health outreach and programme logistics.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Health communication",
+        "coordination",
+        "records"
+      ],
+      "scope_today": "Health education is not permission to diagnose or prescribe; professional scope must be respected.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey",
+        "ncahp"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-community-development-professional",
+        "career-disability-inclusion-coordinator",
+        "career-csr-programme-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Health communication",
+        "coordination"
+      ],
+      "seo": {
+        "meta_title": "Community health programme coordinator",
+        "meta_description": "Coordinate non-clinical health outreach and programme logistics."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-csr-programme-professional",
+      "title": "CSR programme professional",
+      "sector_id": "social_services",
+      "what_you_do": "Plan and monitor corporate-supported social programmes.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Programme design",
+        "evaluation",
+        "compliance"
+      ],
+      "scope_today": "Usually benefits from development experience; the role differs from ordinary corporate publicity.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-fundraising-and-grants-professional",
+        "career-ngo-programme-coordinator",
+        "career-monitoring-and-evaluation-analyst"
+      ],
+      "tags": [
+        "social_services",
+        "Programme design",
+        "evaluation"
+      ],
+      "seo": {
+        "meta_title": "CSR programme professional",
+        "meta_description": "Plan and monitor corporate-supported social programmes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-development-research-associate",
+      "title": "Development research associate",
+      "sector_id": "social_services",
+      "what_you_do": "Collect and analyse evidence on social and economic questions.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Research methods",
+        "fieldwork",
+        "writing"
+      ],
+      "scope_today": "Many roles need postgraduate methods training; short-term projects are common.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-monitoring-and-evaluation-analyst",
+        "career-community-development-professional",
+        "career-csr-programme-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Research methods",
+        "fieldwork"
+      ],
+      "seo": {
+        "meta_title": "Development research associate",
+        "meta_description": "Collect and analyse evidence on social and economic questions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-disability-inclusion-coordinator",
+      "title": "Disability inclusion coordinator",
+      "sector_id": "social_services",
+      "what_you_do": "Improve access and participation within programmes or organizations.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-design"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-design",
+          "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+          "typical_time": "BDes often 4 years; diploma and skill routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Accessibility",
+        "coordination",
+        "communication"
+      ],
+      "scope_today": "Professional rehabilitation or diagnosis requires separate qualification; inclusion work is not clinical treatment.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-community-development-professional",
+        "career-community-health-programme-coordinator",
+        "career-csr-programme-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Accessibility",
+        "coordination"
+      ],
+      "seo": {
+        "meta_title": "Disability inclusion coordinator",
+        "meta_description": "Improve access and participation within programmes or organizations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fundraising-and-grants-professional",
+      "title": "Fundraising and grants professional",
+      "sector_id": "social_services",
+      "what_you_do": "Develop funding proposals and manage donor reporting.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Writing",
+        "budgeting",
+        "relationship management"
+      ],
+      "scope_today": "Credible evidence and ethical communication matter; funding targets should not encourage misleading impact claims.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-csr-programme-professional",
+        "career-ngo-programme-coordinator",
+        "career-child-protection-programme-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Writing",
+        "budgeting"
+      ],
+      "seo": {
+        "meta_title": "Fundraising and grants professional",
+        "meta_description": "Develop funding proposals and manage donor reporting."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-monitoring-and-evaluation-analyst",
+      "title": "Monitoring and evaluation analyst",
+      "sector_id": "social_services",
+      "what_you_do": "Assess whether programmes deliver intended outputs and outcomes.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-science",
+        "route-humanities"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        }
+      ],
+      "useful_skills": [
+        "Research methods",
+        "data analysis",
+        "evaluation"
+      ],
+      "scope_today": "Quantitative and qualitative competence is useful; counting activities alone does not show impact.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Policy, research and professional roles often require methods training and experience beyond the degree."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-development-research-associate",
+        "career-community-development-professional",
+        "career-csr-programme-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Research methods",
+        "data analysis"
+      ],
+      "seo": {
+        "meta_title": "Monitoring and evaluation analyst",
+        "meta_description": "Assess whether programmes deliver intended outputs and outcomes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-ngo-programme-coordinator",
+      "title": "NGO programme coordinator",
+      "sector_id": "social_services",
+      "what_you_do": "Coordinate staff, activities and records for a social programme.",
+      "entry_pathway_ids": [
+        "route-social",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Project coordination",
+        "reporting",
+        "stakeholder work"
+      ],
+      "scope_today": "Progression depends on delivery experience; funding cycles can affect employment stability.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-csr-programme-professional",
+        "career-fundraising-and-grants-professional",
+        "career-child-protection-programme-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Project coordination",
+        "reporting"
+      ],
+      "seo": {
+        "meta_title": "NGO programme coordinator",
+        "meta_description": "Coordinate staff, activities and records for a social programme."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-social-worker",
+      "title": "Social worker",
+      "sector_id": "social_services",
+      "what_you_do": "Assess social needs and coordinate practical support within qualified scope.",
+      "entry_pathway_ids": [
+        "route-social"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        }
+      ],
+      "useful_skills": [
+        "Casework",
+        "field communication",
+        "safeguarding"
+      ],
+      "scope_today": "Professional training and supervised field work are valuable; clinical services require separate authorization.",
+      "scope_context_id": "social_services",
+      "future_direction": "Digital monitoring and evaluation change workflows. Trusted field relationships, evidence and ethical practice remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification."
+      ],
+      "source_ids": [
+        "ugc",
+        "ncs",
+        "survey"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-csr-programme-professional",
+        "career-child-protection-programme-professional",
+        "career-community-development-professional"
+      ],
+      "tags": [
+        "social_services",
+        "Casework",
+        "field communication"
+      ],
+      "seo": {
+        "meta_title": "Social worker",
+        "meta_description": "Assess social needs and coordinate practical support within qualified scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

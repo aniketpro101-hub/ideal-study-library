@@ -1,0 +1,53 @@
+{
+  "name": "Ideal Study Library & Career 360",
+  "short_name": "Ideal Library",
+  "description": "24/7 Silent Air-Conditioned Study Sanctuary & Bharat Career Compass in Nerul West, Navi Mumbai",
+  "start_url": "/",
+  "id": "/",
+  "display": "standalone",
+  "background_color": "#FAF5FF",
+  "theme_color": "#4A148C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/images/ideal-study-library-icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/ideal-study-library-logo-original.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/ideal-study-library-favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Today's Motivation",
+      "short_name": "Motivation",
+      "description": "Read today's 3-language motivational thoughts",
+      "url": "/#thought-of-the-day",
+      "icons": [{ "src": "/images/ideal-study-library-favicon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "IDEAL CAREER 360",
+      "short_name": "Career 360",
+      "description": "Explore 500+ career pathways and decision tree",
+      "url": "/career-360.html",
+      "icons": [{ "src": "/images/ideal-study-library-favicon.svg", "sizes": "96x96" }]
+    },
+    {
+      "name": "Cubicle Seat Availability",
+      "short_name": "Batches",
+      "description": "Check live seat status across all 9 batches",
+      "url": "/#batches",
+      "icons": [{ "src": "/images/ideal-study-library-favicon.svg", "sizes": "96x96" }]
+    }
+  ]
+}

@@ -1,0 +1,722 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "sports_wellness",
+    "title": "Sports, physical education and non-clinical wellness",
+    "scope_context": "Athletic performance, coaching, sport operations and fitness are different routes. Professional success depends on competence, selection and sustainable work opportunities.",
+    "typical_workplaces": [
+      "Sports clubs",
+      "Schools",
+      "Fitness facilities",
+      "Sports organizations",
+      "Independent practice"
+    ],
+    "technology_and_future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+    "source_ids": [
+      "sai",
+      "ugc"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-competitive-athlete",
+      "title": "Competitive athlete",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Train and compete in a defined sport under appropriate rules.",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        }
+      ],
+      "useful_skills": [
+        "Sport technique",
+        "conditioning",
+        "competition discipline"
+      ],
+      "scope_today": "Selection and earnings are uncertain; maintain educational and employability alternatives.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-fitness-trainer",
+        "career-outdoor-recreation-instructor",
+        "career-physical-education-teacher"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Sport technique",
+        "conditioning"
+      ],
+      "seo": {
+        "meta_title": "Competitive athlete",
+        "meta_description": "Train and compete in a defined sport under appropriate rules."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-esports-operations-professional",
+      "title": "Esports operations professional",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Coordinate competitive gaming events, teams or broadcasts.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Event operations",
+        "game knowledge",
+        "communication"
+      ],
+      "scope_today": "A narrow and evolving market; distinguish paid operational work from speculative professional-player ambitions.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-fitness-trainer",
+        "career-sports-manager",
+        "career-outdoor-recreation-instructor"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Event operations",
+        "game knowledge"
+      ],
+      "seo": {
+        "meta_title": "Esports operations professional",
+        "meta_description": "Coordinate competitive gaming events, teams or broadcasts."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fitness-trainer",
+      "title": "Fitness trainer",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Guide safe exercise within trained non-clinical competence.",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Exercise technique",
+        "screening",
+        "communication"
+      ],
+      "scope_today": "Do not diagnose or treat medical conditions; client safety and referral judgment are essential.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-outdoor-recreation-instructor",
+        "career-yoga-instructor",
+        "career-esports-operations-professional"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Exercise technique",
+        "screening"
+      ],
+      "seo": {
+        "meta_title": "Fitness trainer",
+        "meta_description": "Guide safe exercise within trained non-clinical competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-outdoor-recreation-instructor",
+      "title": "Outdoor recreation instructor",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Teach an outdoor activity within qualified safety limits.",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Activity competence",
+        "safety",
+        "first response"
+      ],
+      "scope_today": "Activity-specific qualifications and risk controls matter; avoid treating general fitness as outdoor rescue competence.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-yoga-instructor",
+        "career-fitness-trainer",
+        "career-physical-education-teacher"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Activity competence",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Outdoor recreation instructor",
+        "meta_description": "Teach an outdoor activity within qualified safety limits."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-physical-education-teacher",
+      "title": "Physical education teacher",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Teach physical education in an educational institution.",
+      "entry_pathway_ids": [
+        "route-teacher",
+        "route-sport"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-teacher",
+          "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+          "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd."
+        },
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        }
+      ],
+      "useful_skills": [
+        "Teaching",
+        "sport foundations",
+        "safety"
+      ],
+      "scope_today": "Recognized physical-education qualifications and institution-specific rules apply, not any gym certificate.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc",
+        "ncte",
+        "ctet"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-outdoor-recreation-instructor",
+        "career-yoga-instructor",
+        "career-competitive-athlete"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Teaching",
+        "sport foundations"
+      ],
+      "seo": {
+        "meta_title": "Physical education teacher",
+        "meta_description": "Teach physical education in an educational institution."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sports-coach",
+      "title": "Sports coach",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Teach and develop sport-specific technique and performance.",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        }
+      ],
+      "useful_skills": [
+        "Coaching",
+        "observation",
+        "safeguarding"
+      ],
+      "scope_today": "Appropriate coaching qualification, experience and sport-body requirements may apply.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-competitive-athlete",
+        "career-fitness-trainer",
+        "career-outdoor-recreation-instructor"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Coaching",
+        "observation"
+      ],
+      "seo": {
+        "meta_title": "Sports coach",
+        "meta_description": "Teach and develop sport-specific technique and performance."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sports-manager",
+      "title": "Sports manager",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Coordinate sport events, facilities, teams or commercial operations.",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Operations",
+        "planning",
+        "communication"
+      ],
+      "scope_today": "Often grows through operational experience; an interest in sport alone is not management competence.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-esports-operations-professional",
+        "career-fitness-trainer",
+        "career-competitive-athlete"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Operations",
+        "planning"
+      ],
+      "seo": {
+        "meta_title": "Sports manager",
+        "meta_description": "Coordinate sport events, facilities, teams or commercial operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sports-official-and-referee",
+      "title": "Sports official and referee",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Apply competition rules and manage assigned officiating duties.",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        }
+      ],
+      "useful_skills": [
+        "Rules knowledge",
+        "judgment",
+        "fitness"
+      ],
+      "scope_today": "Sport-body accreditation and selection apply; assignments and earnings can be irregular.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-competitive-athlete",
+        "career-fitness-trainer",
+        "career-outdoor-recreation-instructor"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Rules knowledge",
+        "judgment"
+      ],
+      "seo": {
+        "meta_title": "Sports official and referee",
+        "meta_description": "Apply competition rules and manage assigned officiating duties."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sports-performance-analyst",
+      "title": "Sports performance analyst",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Analyse match or training data to support coaching decisions.",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-science",
+        "route-it"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-it",
+          "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+          "typical_time": "Typically 3–4 years for a degree; skills routes vary."
+        }
+      ],
+      "useful_skills": [
+        "Sport understanding",
+        "data analysis",
+        "video review"
+      ],
+      "scope_today": "A specialized support role; actionable sporting interpretation matters more than dashboards alone.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc",
+        "nqr"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-competitive-athlete",
+        "career-fitness-trainer",
+        "career-outdoor-recreation-instructor"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Sport understanding",
+        "data analysis"
+      ],
+      "seo": {
+        "meta_title": "Sports performance analyst",
+        "meta_description": "Analyse match or training data to support coaching decisions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-sports-psychology-professional",
+      "title": "Sports psychology professional",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Support psychological aspects of sport within qualified competence.",
+      "entry_pathway_ids": [
+        "route-psych"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-psych",
+          "eligibility": "Psychology or related degree followed by role-appropriate postgraduate study and supervised training.",
+          "typical_time": "Usually 3–4 years for bachelor study, with additional professional training."
+        }
+      ],
+      "useful_skills": [
+        "Psychology",
+        "performance context",
+        "ethics"
+      ],
+      "scope_today": "Requires appropriate postgraduate/supervised preparation; clinical work needs the recognized clinical route.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Ordinary graduation does not qualify a clinical psychologist. Do not provide diagnosis or regulated services without required competence and authorization."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc",
+        "rci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-competitive-athlete",
+        "career-esports-operations-professional",
+        "career-fitness-trainer"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Psychology",
+        "performance context"
+      ],
+      "seo": {
+        "meta_title": "Sports psychology professional",
+        "meta_description": "Support psychological aspects of sport within qualified competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-strength-and-conditioning-coach",
+      "title": "Strength and conditioning coach",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Plan physical preparation for trained athletes or clients.",
+      "entry_pathway_ids": [
+        "route-sport"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        }
+      ],
+      "useful_skills": [
+        "Exercise science",
+        "programming",
+        "monitoring"
+      ],
+      "scope_today": "Usually needs advanced preparation and supervised experience beyond a basic fitness course.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-competitive-athlete",
+        "career-fitness-trainer",
+        "career-outdoor-recreation-instructor"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Exercise science",
+        "programming"
+      ],
+      "seo": {
+        "meta_title": "Strength and conditioning coach",
+        "meta_description": "Plan physical preparation for trained athletes or clients."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-yoga-instructor",
+      "title": "Yoga instructor",
+      "sector_id": "sports_wellness",
+      "what_you_do": "Teach safe yoga practices within competence and permitted scope.",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Instruction",
+        "adaptation",
+        "safety"
+      ],
+      "scope_today": "Teaching yoga is not equivalent to physician or clinical-therapy qualification.",
+      "scope_context_id": "sports_wellness",
+      "future_direction": "Performance data and digital coaching tools are expanding. Safe practice, safeguarding and evidence-informed methods remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "sai",
+        "ugc",
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-outdoor-recreation-instructor",
+        "career-fitness-trainer",
+        "career-physical-education-teacher"
+      ],
+      "tags": [
+        "sports_wellness",
+        "Instruction",
+        "adaptation"
+      ],
+      "seo": {
+        "meta_title": "Yoga instructor",
+        "meta_description": "Teach safe yoga practices within competence and permitted scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

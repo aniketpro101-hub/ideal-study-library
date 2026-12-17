@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IDEAL CAREER 360 | Opportunities After 10th & 12th — Science, Commerce, Arts & Govt Exams</title>
+  <meta name="description" content="Explore clear career roadmaps after 10th and 12th standard across Science (PCM/PCB), Commerce, Arts, Diplomas, and Direct Government / Defence Examinations with eligibility, entrance exams, and salary scales.">
+  <meta name="theme-color" content="#4A148C">
+
+  <!-- PWA Manifest & Favicon -->
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/svg+xml" href="/images/ideal-study-library-favicon.svg">
+
+  <!-- Google Fonts CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/src/styles/tokens.css">
+  <link rel="stylesheet" href="/src/styles/main.css">
+  <link rel="stylesheet" href="/src/styles/components.css">
+  <link rel="stylesheet" href="/src/styles/career-360.css">
+  <link rel="stylesheet" href="/src/styles/effects-master.css">
+</head>
+<body>
+  <!-- GOLDEN SCROLL PROGRESS BAR -->
+  <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- SITE-WIDE SACRED CONSTELLATION BACKGROUND -->
+  <canvas id="site-constellation-canvas"></canvas>
+
+  <!-- TOP BRAND HEADER -->
+  <header class="site-header">
+    <div class="container-wide nav-container">
+      <a href="/" class="nav-logo-link">
+        <div class="nav-logo-badge">
+          <img src="/images/ideal-study-library-icon.png" alt="Ideal Study Library Logo" class="nav-logo-img">
+          <span class="logo-aura-ring"></span>
+        </div>
+        <div class="nav-brand-text">
+          <span class="nav-brand-title">IDEAL CAREER 360</span>
+          <span class="nav-brand-subtitle">Bharat Educational Roadmap & Exam Guide</span>
+        </div>
+      </a>
+
+      <div class="nav-actions-group">
+        <a href="/" class="btn btn-outline" style="font-size: 0.88rem; padding: 0.5rem 1.1rem;">
+          🏛️ Back to Library Homepage
+        </a>
+        <a href="https://wa.me/918452098352?text=Hi!%20I'm%20exploring%20IDEAL%20CAREER%20360%20and%20want%20to%20reserve%20a%20study%20desk%20in%20Nerul%20West." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           class="btn btn-gold" 
+           style="font-size: 0.88rem; padding: 0.5rem 1.1rem;">
+          📱 Reserve Study Desk
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main style="position: relative; z-index: 1;">
+    <!-- CAREER HERO -->
+    <section class="career-hero">
+      <div class="container">
+        <span class="section-eyebrow gold">🧭 Official Educational Roadmap & Decision Guide</span>
+        <h1 class="hero-title" style="margin-bottom: 0.75rem;">
+          Career Opportunities After 10th & 12th
+        </h1>
+        <p style="max-width: 760px; margin: 0 auto; font-size: 1.08rem; color: var(--color-text-secondary); line-height: 1.65;">
+          A crystal-clear, structured roadmap for students and parents. Explore verified opportunities across <strong>Science (PCM & PCB)</strong>, <strong>Commerce</strong>, <strong>Arts & Design</strong>, <strong>Polytechnic Diplomas</strong>, and <strong>Direct Government / Defence Exams</strong>.
+        </p>
+
+        <!-- Live Instant Search Bar -->
+        <div class="career-search-wrap">
+          <span class="career-search-icon">🔍</span>
+          <input type="text" id="career-search-input" class="career-search-input" placeholder="Search any career or exam (e.g. NEET, JEE, CA, NDA, Pilot, Law, Police, Polytechnic, UPSC)..." autocomplete="off">
+          <button id="career-search-clear" class="career-search-clear-btn" style="display: none;" title="Clear search">×</button>
+        </div>
+
+        <div class="career-results-counter" id="career-results-counter">
+          Showing 36 Comprehensive Career Pathways
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE NAVIGATION TABS (STICKY BAR) -->
+    <section class="stage-nav-section" id="stage-nav-bar">
+      <div class="container-wide">
+        <div class="stage-tabs-scroll-track" id="stage-tabs-track">
+          <button class="stage-tab-pill active" data-stage="all">
+            🌟 All Pathways
+          </button>
+          <button class="stage-tab-pill" data-stage="after_10th">
+            📌 Opportunities After 10th
+          </button>
+          <button class="stage-tab-pill" data-stage="after_12th_pcm">
+            🔬 After 12th Science (PCM)
+          </button>
+          <button class="stage-tab-pill" data-stage="after_12th_pcb">
+            🩺 After 12th Science (PCB)
+          </button>
+          <button class="stage-tab-pill" data-stage="after_12th_commerce">
+            💼 After 12th Commerce
+          </button>
+          <button class="stage-tab-pill" data-stage="after_12th_arts">
+            ⚖️ After 12th Arts & Design
+          </button>
+          <button class="stage-tab-pill" data-stage="direct_govt">
+            🎯 Direct Govt & Defence Exams
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STREAM OVERVIEW BANNER (DYNAMIC) -->
+    <div class="container stream-banner-container">
+      <div class="stream-overview-banner" id="stream-overview-banner">
+        <div class="stream-banner-content">
+          <div class="stream-banner-badge" id="stream-banner-badge">🌟 Complete Career Compass</div>
+          <h2 class="stream-banner-title" id="stream-banner-title">All Pathways Across India & Maharashtra</h2>
+          <p class="stream-banner-desc" id="stream-banner-desc">
+            Browse through all major professional, technical, healthcare, and competitive tracks. Use the stage filters above or search directly for your target examination.
+          </p>
+        </div>
+        <div class="stream-banner-tip" id="stream-banner-tip">
+          💡 <strong>Study Tip:</strong> Dedicated silent desk focus at Ideal Study Library Nerul West improves daily retention by 300% for competitive syllabus mastery.
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN PATHWAY CARDS GRID -->
+    <section class="section-padding" style="padding-top: 1.5rem; padding-bottom: 4rem;">
+      <div class="container">
+        <div class="pathway-cards-grid" id="pathway-cards-grid">
+          <!-- Dynamically populated by career-360.js -->
+        </div>
+
+        <div id="no-results-box" class="no-results-box" style="display: none;">
+          <div style="font-size: 3rem; margin-bottom: 0.5rem;">🔍</div>
+          <h3>No matching career pathways found</h3>
+          <p>Try searching for a different keyword or select "All Pathways" above to reset the view.</p>
+          <button class="btn btn-primary" id="reset-filters-btn" style="margin-top: 1rem;">Reset All Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-TAP CAREER COMPASS WIZARD -->
+    <section class="section-padding" style="background: rgba(250, 245, 255, 0.7); border-top: 1px solid rgba(74, 20, 140, 0.08); border-bottom: 1px solid rgba(74, 20, 140, 0.08);">
+      <div class="container">
+        <div class="mobile-compass-wizard-section">
+          <div style="text-align: center; max-width: 680px; margin: 0 auto 2rem;">
+            <span class="section-eyebrow gold">🧭 Undecided? Try the 3-Tap Compass</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-imperial-purple); margin: 0.4rem 0;">
+              Find Your Ideal Study Trajectory
+            </h3>
+            <p style="font-size: 1rem; color: var(--color-text-secondary);">
+              Select your current education stage, core interest, and preferred career environment to instantly highlight your top matching pathways.
+            </p>
+          </div>
+
+          <div class="compass-steps-grid">
+            <div class="card-glass compass-card">
+              <div class="compass-step-header">
+                <span class="step-num">1</span> Current Education Stage
+              </div>
+              <div class="compass-pills-list">
+                <button class="pill-option-btn compass-stage-btn" data-val="10th">Class 10th Passed / In School</button>
+                <button class="pill-option-btn compass-stage-btn active" data-val="12th">Class 12th (Science / Comm / Arts)</button>
+                <button class="pill-option-btn compass-stage-btn" data-val="grad">College Graduate / Final Year</button>
+              </div>
+            </div>
+
+            <div class="card-glass compass-card">
+              <div class="compass-step-header">
+                <span class="step-num">2</span> Core Interest & Aptitude
+              </div>
+              <div class="compass-pills-list">
+                <button class="pill-option-btn compass-passion-btn active" data-val="tech">Technology, Coding & Logic</button>
+                <button class="pill-option-btn compass-passion-btn" data-val="medical">Medicine, Biology & Healthcare</button>
+                <button class="pill-option-btn compass-passion-btn" data-val="finance">Finance, Accounts, Stocks & Law</button>
+                <button class="pill-option-btn compass-passion-btn" data-val="public">Public Service, Defence & Nation</button>
+              </div>
+            </div>
+
+            <div class="card-glass compass-card">
+              <div class="compass-step-header">
+                <span class="step-num">3</span> Preferred Career Goal
+              </div>
+              <div class="compass-pills-list">
+                <button class="pill-option-btn compass-work-btn active" data-val="high_growth">High Growth Corporate / Tech</button>
+                <button class="pill-option-btn compass-work-btn" data-val="govt">Prestige Government / Defence Cadre</button>
+                <button class="pill-option-btn compass-work-btn" data-val="professional">Licensed Independent Practice</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="compass-result-box" class="compass-result-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETITIVE EXAMS & ACRONYMS GLOSSARY -->
+    <section class="section-padding">
+      <div class="container">
+        <div class="glossary-section">
+          <div style="text-align: center; max-width: 680px; margin: 0 auto 2.2rem;">
+            <span class="section-eyebrow gold">📖 Quick Reference Guide</span>
+            <h3 style="font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-imperial-purple); margin: 0.5rem 0;">
+              Competitive Exams & Acronyms Glossary
+            </h3>
+            <p style="font-size: 0.98rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+              Decoded explanations for all major Indian national and Maharashtra entrance exams.
+            </p>
+            <div style="position: relative; max-width: 480px; margin: 0 auto;">
+              <input type="text" id="glossary-search-input" class="glossary-search-input" placeholder="Search abbreviation (e.g. NEET, JEE, MHT-CET, CLAT, UPSC, CA)...">
+            </div>
+          </div>
+
+          <div class="glossary-grid" id="glossary-grid-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FULL CAREER DOSSIER MODAL -->
+  <div class="career-modal-backdrop" id="career-dossier-modal">
+    <div class="career-modal-container">
+      <div class="career-modal-header" id="modal-header-strip">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem;">
+          <div>
+            <span class="badge badge-gold" id="modal-category-badge">Science PCM</span>
+            <h2 class="modal-career-title" id="modal-career-title">Computer Science & Engineering</h2>
+            <div class="modal-duration-tag" id="modal-duration-tag">4 Years • Bachelor of Technology (B.Tech)</div>
+          </div>
+          <button class="modal-close-btn" id="close-dossier-modal-btn">×</button>
+        </div>
+      </div>
+
+      <div class="career-modal-body">
+        <div class="dossier-metrics-grid">
+          <div class="dossier-metric-card">
+            <span class="dossier-metric-label">Realistic Starting Package</span>
+            <span class="dossier-metric-val" id="modal-salary-val">₹8.5 - ₹24 LPA</span>
+          </div>
+          <div class="dossier-metric-card">
+            <span class="dossier-metric-label">Minimum Eligibility</span>
+            <span class="dossier-metric-val" id="modal-eligibility-val">10+2 PCM with 60%+</span>
+          </div>
+        </div>
+
+        <div class="dossier-section-block">
+          <h4 class="dossier-block-title">🏆 Key Entrance Examinations</h4>
+          <div class="dossier-exams-pill-wrap" id="modal-exams-wrap"></div>
+        </div>
+
+        <div class="dossier-section-block">
+          <h4 class="dossier-block-title">🏛️ Top Colleges & Institutes in India & Maharashtra</h4>
+          <p class="dossier-block-text" id="modal-colleges-text"></p>
+        </div>
+
+        <div class="dossier-section-block">
+          <h4 class="dossier-block-title">💼 Career Scope, Designations & Growth Ladder</h4>
+          <p class="dossier-block-text" id="modal-scope-text"></p>
+        </div>
+
+        <div class="dossier-section-block" style="background: rgba(255, 160, 0, 0.08); border-left: 3px solid var(--color-wisdom-gold); padding: 1rem 1.25rem; border-radius: var(--radius-sm);">
+          <h4 style="font-size: 0.95rem; font-weight: 800; color: var(--color-imperial-purple); margin-bottom: 0.35rem;">
+            📚 Ideal Study Library Preparation Strategy
+          </h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary); line-height: 1.5;" id="modal-study-tip">
+            Recommended focus: 6 to 8 hours daily uninterrupted silent desk sessions. Morning slots (Batch A: 6 AM – 12 PM) and 24/7 dedicated cubicles are ideal for cracking this examination.
+          </p>
+        </div>
+
+        <div class="modal-cta-row">
+          <a href="#" id="modal-whatsapp-cta" target="_blank" class="btn btn-gold" style="flex: 1; text-align: center;">
+            💬 Reserve Study Desk for this Exam on WhatsApp
+          </a>
+          <button class="btn btn-outline" id="modal-close-bottom-btn">
+            Close
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand-title">Ideal Study Library</div>
+        <p class="footer-desc">
+          Navi Mumbai's premier 24/7 air-conditioned silent study sanctuary. Providing competitive exam aspirants the pin-drop peace, high-speed optical WiFi, and infrastructure to transform ambition into top ranks.
+        </p>
+        <span class="badge badge-gold">Nerul West (120s from Nerul Station)</span>
+      </div>
+      <div>
+        <div class="footer-heading">Career Stages</div>
+        <ul class="footer-links-list">
+          <li><a href="#stage-nav-bar" onclick="window.switchStage('after_10th')">Opportunities After 10th</a></li>
+          <li><a href="#stage-nav-bar" onclick="window.switchStage('after_12th_pcm')">12th Science (PCM)</a></li>
+          <li><a href="#stage-nav-bar" onclick="window.switchStage('after_12th_pcb')">12th Science (PCB)</a></li>
+          <li><a href="#stage-nav-bar" onclick="window.switchStage('after_12th_commerce')">12th Commerce & CA</a></li>
+          <li><a href="#stage-nav-bar" onclick="window.switchStage('direct_govt')">Direct Govt & Defence</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Desk Reservations</div>
+        <ul class="footer-links-list">
+          <li><a href="/#batches">Batch A: 6 AM – 12 PM</a></li>
+          <li><a href="/#batches">Batch B: 12 PM – 6 PM</a></li>
+          <li><a href="/#batches">Batch E: 24/7 Dedicated Scholar Cubicle</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact Reception</div>
+        <p style="font-size: 0.88rem; color: #D1C4E9; margin-bottom: 0.4rem;">
+          📞 Phone: <a href="tel:+918083859535" style="color: #FFA000;">080838 59535</a>
+        </p>
+        <p style="font-size: 0.88rem; color: #D1C4E9; margin-bottom: 0.4rem;">
+          💬 WhatsApp: <a href="https://wa.me/918452098352" target="_blank" style="color: #25D366;">+91 84520 98352</a>
+        </p>
+        <p style="font-size: 0.82rem; color: #B39DDB; margin-top: 0.5rem;">
+          Chandrai Arcade, 2nd Floor, Sector 20, Nerul West, Navi Mumbai.
+        </p>
+      </div>
+    </div>
+    <div class="container footer-bottom-bar">
+      <div>© 2026 Ideal Study Library — IDEAL CAREER 360 Universe.</div>
+      <div><a href="/" style="color: #FFA000;">Return to Main Website</a></div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/scripts/career-360.js"></script>
+</body>
+</html>

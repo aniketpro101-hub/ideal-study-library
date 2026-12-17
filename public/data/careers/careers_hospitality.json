@@ -1,0 +1,932 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "hospitality",
+    "title": "Hospitality, tourism, food and events",
+    "scope_context": "Hospitality combines service, operational discipline and practical experience. Work can involve shifts, seasonal demand and physical customer-facing tasks.",
+    "typical_workplaces": [
+      "Hotels",
+      "Restaurants",
+      "Catering companies",
+      "Travel services",
+      "Event companies",
+      "Tourism businesses"
+    ],
+    "technology_and_future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+    "source_ids": [
+      "nqr",
+      "ncs"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-adventure-tourism-professional",
+      "title": "Adventure tourism professional",
+      "sector_id": "hospitality",
+      "what_you_do": "Support safe outdoor visitor activities within qualified scope.",
+      "entry_pathway_ids": [
+        "route-sport",
+        "route-hotel"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-sport",
+          "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+          "typical_time": "Years of practice; degree/certification durations depend on the occupation."
+        },
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        }
+      ],
+      "useful_skills": [
+        "Activity competence",
+        "risk management",
+        "first response"
+      ],
+      "scope_today": "Activity-specific training, insurance and safety systems matter; enthusiasm is not guiding competence.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification.",
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "sai"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-baker-and-pastry-professional",
+        "career-chef-and-culinary-professional",
+        "career-cruise-hospitality-employee"
+      ],
+      "tags": [
+        "hospitality",
+        "Activity competence",
+        "risk management"
+      ],
+      "seo": {
+        "meta_title": "Adventure tourism professional",
+        "meta_description": "Support safe outdoor visitor activities within qualified scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-baker-and-pastry-professional",
+      "title": "Baker and pastry professional",
+      "sector_id": "hospitality",
+      "what_you_do": "Produce breads, pastries and related baked products.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Baking",
+        "measurement",
+        "food safety"
+      ],
+      "scope_today": "Employment and small-business routes exist; consistency, waste control and costing affect viability.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-chef-and-culinary-professional",
+        "career-food-and-beverage-service-professional",
+        "career-housekeeping-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Baking",
+        "measurement"
+      ],
+      "seo": {
+        "meta_title": "Baker and pastry professional",
+        "meta_description": "Produce breads, pastries and related baked products."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-chef-and-culinary-professional",
+      "title": "Chef and culinary professional",
+      "sector_id": "hospitality",
+      "what_you_do": "Prepare food and coordinate kitchen production within trained responsibility.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-trade",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Cooking",
+        "food safety",
+        "kitchen discipline"
+      ],
+      "scope_today": "Progression requires practical competence; senior chef titles are not automatic degree outcomes.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-baker-and-pastry-professional",
+        "career-food-and-beverage-service-professional",
+        "career-housekeeping-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Cooking",
+        "food safety"
+      ],
+      "seo": {
+        "meta_title": "Chef and culinary professional",
+        "meta_description": "Prepare food and coordinate kitchen production within trained responsibility."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-cruise-hospitality-employee",
+      "title": "Cruise hospitality employee",
+      "sector_id": "hospitality",
+      "what_you_do": "Provide hotel-style services aboard commercial passenger vessels.",
+      "entry_pathway_ids": [
+        "route-hotel"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        }
+      ],
+      "useful_skills": [
+        "Hospitality",
+        "safety",
+        "communication"
+      ],
+      "scope_today": "Seafarer/employer documentation and medical conditions can apply; a hotel course does not guarantee a cruise contract.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-food-and-beverage-service-professional",
+        "career-travel-consultant",
+        "career-adventure-tourism-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Hospitality",
+        "safety"
+      ],
+      "seo": {
+        "meta_title": "Cruise hospitality employee",
+        "meta_description": "Provide hotel-style services aboard commercial passenger vessels."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-event-coordinator",
+      "title": "Event coordinator",
+      "sector_id": "hospitality",
+      "what_you_do": "Organize suppliers, schedules and practical event delivery.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Coordination",
+        "budgeting",
+        "problem solving"
+      ],
+      "scope_today": "Often deadline-intensive and project-based; client contracts and contingency planning are important.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-travel-consultant",
+        "career-baker-and-pastry-professional",
+        "career-chef-and-culinary-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Coordination",
+        "budgeting"
+      ],
+      "seo": {
+        "meta_title": "Event coordinator",
+        "meta_description": "Organize suppliers, schedules and practical event delivery."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-food-and-beverage-service-professional",
+      "title": "Food and beverage service professional",
+      "sector_id": "hospitality",
+      "what_you_do": "Serve food and beverages and support guest service.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Service",
+        "communication",
+        "hygiene"
+      ],
+      "scope_today": "Shift work and customer handling are central; different premises have different lawful service requirements.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-travel-consultant",
+        "career-baker-and-pastry-professional",
+        "career-chef-and-culinary-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Service",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Food and beverage service professional",
+        "meta_description": "Serve food and beverages and support guest service."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-food-service-entrepreneur",
+      "title": "Food-service entrepreneur",
+      "sector_id": "hospitality",
+      "what_you_do": "Run a lawful food outlet, catering or delivery business.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-enterprise"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-enterprise",
+          "eligibility": "Practical domain competence, lawful capacity to contract and activity-specific registrations/permits.",
+          "typical_time": "Variable; test demand and build skills before committing capital."
+        }
+      ],
+      "useful_skills": [
+        "Food safety",
+        "costing",
+        "operations"
+      ],
+      "scope_today": "Registration, hygiene, platform fees and wastage affect profit; sales revenue is not take-home income.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "Business revenue is not salary or profit. Age, safety, tax, consumer and professional rules apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-tour-operator",
+        "career-adventure-tourism-professional",
+        "career-baker-and-pastry-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Food safety",
+        "costing"
+      ],
+      "seo": {
+        "meta_title": "Food-service entrepreneur",
+        "meta_description": "Run a lawful food outlet, catering or delivery business."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-hospitality-operations-manager",
+      "title": "Hospitality operations manager",
+      "sector_id": "hospitality",
+      "what_you_do": "Coordinate hotel or restaurant services and teams.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Operations",
+        "leadership",
+        "guest service"
+      ],
+      "scope_today": "Usually a progression role after operational experience, not an immediate graduate entitlement.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-hotel-front-office-professional",
+        "career-travel-consultant",
+        "career-adventure-tourism-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Operations",
+        "leadership"
+      ],
+      "seo": {
+        "meta_title": "Hospitality operations manager",
+        "meta_description": "Coordinate hotel or restaurant services and teams."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-hotel-front-office-professional",
+      "title": "Hotel front-office professional",
+      "sector_id": "hospitality",
+      "what_you_do": "Manage guest arrivals, bookings and service coordination.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Communication",
+        "booking systems",
+        "service recovery"
+      ],
+      "scope_today": "Digital check-in changes routine tasks; language and problem-solving skills remain useful.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-hospitality-operations-manager",
+        "career-travel-consultant",
+        "career-adventure-tourism-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Communication",
+        "booking systems"
+      ],
+      "seo": {
+        "meta_title": "Hotel front-office professional",
+        "meta_description": "Manage guest arrivals, bookings and service coordination."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-hotel-revenue-analyst",
+      "title": "Hotel revenue analyst",
+      "sector_id": "hospitality",
+      "what_you_do": "Analyse pricing, occupancy and booking patterns.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-commerce"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-commerce",
+          "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+          "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time."
+        }
+      ],
+      "useful_skills": [
+        "Spreadsheets",
+        "pricing analysis",
+        "distribution systems"
+      ],
+      "scope_today": "A specialization combining hospitality and data; projections depend on real market conditions.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-adventure-tourism-professional",
+        "career-baker-and-pastry-professional",
+        "career-chef-and-culinary-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Spreadsheets",
+        "pricing analysis"
+      ],
+      "seo": {
+        "meta_title": "Hotel revenue analyst",
+        "meta_description": "Analyse pricing, occupancy and booking patterns."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-housekeeping-professional",
+      "title": "Housekeeping professional",
+      "sector_id": "hospitality",
+      "what_you_do": "Maintain accommodation cleanliness and coordinate room-readiness work.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Hygiene",
+        "organization",
+        "quality checks"
+      ],
+      "scope_today": "Physical workload and shift conditions matter; supervisory roles generally require experience.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-baker-and-pastry-professional",
+        "career-chef-and-culinary-professional",
+        "career-food-and-beverage-service-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Hygiene",
+        "organization"
+      ],
+      "seo": {
+        "meta_title": "Housekeeping professional",
+        "meta_description": "Maintain accommodation cleanliness and coordinate room-readiness work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-tour-guide",
+      "title": "Tour guide",
+      "sector_id": "hospitality",
+      "what_you_do": "Interpret places and assist visitors within the permitted guiding framework.",
+      "entry_pathway_ids": [
+        "route-humanities",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-humanities",
+          "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+          "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Local knowledge",
+        "languages",
+        "communication"
+      ],
+      "scope_today": "Accreditation and site rules can apply; seasonal demand and safety responsibilities matter.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Policy, research and professional roles often require methods training and experience beyond the degree.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-food-and-beverage-service-professional",
+        "career-travel-consultant",
+        "career-baker-and-pastry-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Local knowledge",
+        "languages"
+      ],
+      "seo": {
+        "meta_title": "Tour guide",
+        "meta_description": "Interpret places and assist visitors within the permitted guiding framework."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-tour-operator",
+      "title": "Tour operator",
+      "sector_id": "hospitality",
+      "what_you_do": "Plan and coordinate travel itineraries and supplier services.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-enterprise"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-enterprise",
+          "eligibility": "Practical domain competence, lawful capacity to contract and activity-specific registrations/permits.",
+          "typical_time": "Variable; test demand and build skills before committing capital."
+        }
+      ],
+      "useful_skills": [
+        "Logistics",
+        "costing",
+        "customer support"
+      ],
+      "scope_today": "A business route involving risk and cash-flow management; travel interest alone is not adequate preparation.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "Business revenue is not salary or profit. Age, safety, tax, consumer and professional rules apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-food-service-entrepreneur",
+        "career-adventure-tourism-professional",
+        "career-baker-and-pastry-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Logistics",
+        "costing"
+      ],
+      "seo": {
+        "meta_title": "Tour operator",
+        "meta_description": "Plan and coordinate travel itineraries and supplier services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-travel-consultant",
+      "title": "Travel consultant",
+      "sector_id": "hospitality",
+      "what_you_do": "Help clients plan and arrange suitable travel services.",
+      "entry_pathway_ids": [
+        "route-hotel",
+        "route-business",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-hotel",
+          "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+          "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Travel systems",
+        "communication",
+        "documentation"
+      ],
+      "scope_today": "Online self-booking increases competition; specialist itineraries and dependable support can differentiate service.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-food-and-beverage-service-professional",
+        "career-baker-and-pastry-professional",
+        "career-chef-and-culinary-professional"
+      ],
+      "tags": [
+        "hospitality",
+        "Travel systems",
+        "communication"
+      ],
+      "seo": {
+        "meta_title": "Travel consultant",
+        "meta_description": "Help clients plan and arrange suitable travel services."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-wedding-planner",
+      "title": "Wedding planner",
+      "sector_id": "hospitality",
+      "what_you_do": "Coordinate wedding vendors, schedules and client requirements.",
+      "entry_pathway_ids": [
+        "route-business",
+        "route-enterprise"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        },
+        {
+          "pathway_id": "route-enterprise",
+          "eligibility": "Practical domain competence, lawful capacity to contract and activity-specific registrations/permits.",
+          "typical_time": "Variable; test demand and build skills before committing capital."
+        }
+      ],
+      "useful_skills": [
+        "Planning",
+        "negotiation",
+        "client service"
+      ],
+      "scope_today": "A business specialization with seasonal and irregular income; supplier control and contracts matter.",
+      "scope_context_id": "hospitality",
+      "future_direction": "Digital booking and automation reshape routine transactions. Service recovery, food safety and reliable operations remain important.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+        "Business revenue is not salary or profit. Age, safety, tax, consumer and professional rules apply."
+      ],
+      "source_ids": [
+        "nqr",
+        "ncs",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-event-coordinator",
+        "career-food-service-entrepreneur",
+        "career-hospitality-operations-manager"
+      ],
+      "tags": [
+        "hospitality",
+        "Planning",
+        "negotiation"
+      ],
+      "seo": {
+        "meta_title": "Wedding planner",
+        "meta_description": "Coordinate wedding vendors, schedules and client requirements."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

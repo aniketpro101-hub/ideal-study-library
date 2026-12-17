@@ -1,0 +1,1502 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "sector": {
+    "id": "agriculture",
+    "title": "Agriculture, food, animals and rural enterprise",
+    "scope_context": "Agricultural careers include scientific, technical, field-service and enterprise work. Weather, local markets, capital and land access influence livelihoods.",
+    "typical_workplaces": [
+      "Farms",
+      "Food processors",
+      "Agricultural service companies",
+      "Research organizations",
+      "Animal-health services",
+      "Rural enterprises"
+    ],
+    "technology_and_future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+    "source_ids": [
+      "icar",
+      "nqr",
+      "vci"
+    ],
+    "scope_evidence": "Qualitative editorial interpretation, not measured occupation-level hiring demand."
+  },
+  "entries": [
+    {
+      "id": "career-agribusiness-professional",
+      "title": "Agribusiness professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Coordinate agricultural input, produce or service businesses.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-business"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-business",
+          "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+          "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years."
+        }
+      ],
+      "useful_skills": [
+        "Market understanding",
+        "operations",
+        "financial planning"
+      ],
+      "scope_today": "Commercial competence and field relationships matter; rural enterprise is not guaranteed income.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-agricultural-drone-services-professional",
+        "career-agricultural-engineer",
+        "career-agricultural-extension-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Market understanding",
+        "operations"
+      ],
+      "seo": {
+        "meta_title": "Agribusiness professional",
+        "meta_description": "Coordinate agricultural input, produce or service businesses."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-agricultural-drone-services-professional",
+      "title": "Agricultural drone-services professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Coordinate permitted drone applications or surveys for agriculture.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Flight safety",
+        "field planning",
+        "crop context"
+      ],
+      "scope_today": "Drone and chemical-application rules both matter; an agriculture degree alone is not operating authorization.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-floriculture-and-nursery-professional",
+        "career-poultry-production-professional",
+        "career-agribusiness-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Flight safety",
+        "field planning"
+      ],
+      "seo": {
+        "meta_title": "Agricultural drone-services professional",
+        "meta_description": "Coordinate permitted drone applications or surveys for agriculture."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-agricultural-engineer",
+      "title": "Agricultural engineer",
+      "sector_id": "agriculture",
+      "what_you_do": "Develop and apply engineering solutions for agricultural operations.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-agri"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Mechanization",
+        "design",
+        "field testing"
+      ],
+      "scope_today": "Requires the relevant engineering or technical preparation; not every agriculture degree qualifies for engineering posts.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dairy-technologist",
+        "career-food-technologist",
+        "career-precision-agriculture-specialist"
+      ],
+      "tags": [
+        "agriculture",
+        "Mechanization",
+        "design"
+      ],
+      "seo": {
+        "meta_title": "Agricultural engineer",
+        "meta_description": "Develop and apply engineering solutions for agricultural operations."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-agricultural-extension-professional",
+      "title": "Agricultural extension professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Help farming communities understand and adopt suitable practices.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-social"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-social",
+          "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+          "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time."
+        }
+      ],
+      "useful_skills": [
+        "Communication",
+        "field assessment",
+        "training"
+      ],
+      "scope_today": "Public and private routes differ; technical advice should be relevant to actual local conditions.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-agribusiness-professional",
+        "career-agricultural-drone-services-professional",
+        "career-agricultural-engineer"
+      ],
+      "tags": [
+        "agriculture",
+        "Communication",
+        "field assessment"
+      ],
+      "seo": {
+        "meta_title": "Agricultural extension professional",
+        "meta_description": "Help farming communities understand and adopt suitable practices."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-agronomist",
+      "title": "Agronomist",
+      "sector_id": "agriculture",
+      "what_you_do": "Study and advise on crop-production practices within professional competence.",
+      "entry_pathway_ids": [
+        "route-agri"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Crop science",
+        "field observation",
+        "experimentation"
+      ],
+      "scope_today": "Professional advice benefits from relevant agricultural education and local field experience.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-plant-breeder",
+        "career-agribusiness-professional",
+        "career-agricultural-drone-services-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Crop science",
+        "field observation"
+      ],
+      "seo": {
+        "meta_title": "Agronomist",
+        "meta_description": "Study and advise on crop-production practices within professional competence."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-dairy-technologist",
+      "title": "Dairy technologist",
+      "sector_id": "agriculture",
+      "what_you_do": "Develop and control dairy processing and product quality.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science",
+        "route-eng"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        }
+      ],
+      "useful_skills": [
+        "Food processing",
+        "microbiology",
+        "quality"
+      ],
+      "scope_today": "Relevant professional education and hygienic plant practice matter; not equivalent to animal medical qualification.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-food-technologist",
+        "career-precision-agriculture-specialist",
+        "career-agricultural-engineer"
+      ],
+      "tags": [
+        "agriculture",
+        "Food processing",
+        "microbiology"
+      ],
+      "seo": {
+        "meta_title": "Dairy technologist",
+        "meta_description": "Develop and control dairy processing and product quality."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-farm-entrepreneur",
+      "title": "Farm entrepreneur",
+      "sector_id": "agriculture",
+      "what_you_do": "Operate a commercially planned crop or livestock enterprise.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-enterprise"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-enterprise",
+          "eligibility": "Practical domain competence, lawful capacity to contract and activity-specific registrations/permits.",
+          "typical_time": "Variable; test demand and build skills before committing capital."
+        }
+      ],
+      "useful_skills": [
+        "Production planning",
+        "costing",
+        "market access"
+      ],
+      "scope_today": "Capital, weather, disease and price risks are substantial; revenue should not be described as salary.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Business revenue is not salary or profit. Age, safety, tax, consumer and professional rules apply."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-agribusiness-professional",
+        "career-agricultural-drone-services-professional",
+        "career-agricultural-engineer"
+      ],
+      "tags": [
+        "agriculture",
+        "Production planning",
+        "costing"
+      ],
+      "seo": {
+        "meta_title": "Farm entrepreneur",
+        "meta_description": "Operate a commercially planned crop or livestock enterprise."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-farm-machinery-service-technician",
+      "title": "Farm-machinery service technician",
+      "sector_id": "agriculture",
+      "what_you_do": "Maintain tractors and other agricultural equipment.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-poly"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-poly",
+          "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+          "typical_time": "Commonly 3 years after Class 10."
+        }
+      ],
+      "useful_skills": [
+        "Mechanical repair",
+        "diagnostics",
+        "safety"
+      ],
+      "scope_today": "Practical repair competence supports rural employment and service businesses.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Leads to technician and junior technical routes; later degree entry is conditional, not automatic."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-floriculture-and-nursery-professional",
+        "career-horticulture-professional",
+        "career-irrigation-technician"
+      ],
+      "tags": [
+        "agriculture",
+        "Mechanical repair",
+        "diagnostics"
+      ],
+      "seo": {
+        "meta_title": "Farm-machinery service technician",
+        "meta_description": "Maintain tractors and other agricultural equipment."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-fisheries-and-aquaculture-professional",
+      "title": "Fisheries and aquaculture professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Manage or study fish production and aquatic resources.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Aquaculture",
+        "water quality",
+        "biology"
+      ],
+      "scope_today": "Species, biosecurity and market conditions shape opportunities; specialist programmes have specific eligibility.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dairy-technologist",
+        "career-food-safety-and-quality-professional",
+        "career-food-technologist"
+      ],
+      "tags": [
+        "agriculture",
+        "Aquaculture",
+        "water quality"
+      ],
+      "seo": {
+        "meta_title": "Fisheries and aquaculture professional",
+        "meta_description": "Manage or study fish production and aquatic resources."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-floriculture-and-nursery-professional",
+      "title": "Floriculture and nursery professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Produce and maintain flowers, ornamental plants and nursery stock.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-agri",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Propagation",
+        "plant care",
+        "marketing"
+      ],
+      "scope_today": "Training supports employment and enterprise, but local demand and plant losses affect profit.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "dgt",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-agricultural-drone-services-professional",
+        "career-horticulture-professional",
+        "career-irrigation-technician"
+      ],
+      "tags": [
+        "agriculture",
+        "Propagation",
+        "plant care"
+      ],
+      "seo": {
+        "meta_title": "Floriculture and nursery professional",
+        "meta_description": "Produce and maintain flowers, ornamental plants and nursery stock."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-food-safety-and-quality-professional",
+      "title": "Food safety and quality professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Monitor food processes and compliance within qualified responsibility.",
+      "entry_pathway_ids": [
+        "route-science",
+        "route-agri"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Food microbiology",
+        "quality systems",
+        "documentation"
+      ],
+      "scope_today": "Statutory food-safety officer/analyst posts have specific qualification and appointment requirements.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-organic-production-and-certification-support-professional",
+        "career-dairy-technologist",
+        "career-fisheries-and-aquaculture-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Food microbiology",
+        "quality systems"
+      ],
+      "seo": {
+        "meta_title": "Food safety and quality professional",
+        "meta_description": "Monitor food processes and compliance within qualified responsibility."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-food-technologist",
+      "title": "Food technologist",
+      "sector_id": "agriculture",
+      "what_you_do": "Develop and improve food products and processing systems.",
+      "entry_pathway_ids": [
+        "route-eng",
+        "route-science",
+        "route-agri"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        },
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Food science",
+        "processing",
+        "safety"
+      ],
+      "scope_today": "Industry requirements vary; practical pilot-plant and quality experience strengthen employability.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dairy-technologist",
+        "career-precision-agriculture-specialist",
+        "career-agricultural-engineer"
+      ],
+      "tags": [
+        "agriculture",
+        "Food science",
+        "processing"
+      ],
+      "seo": {
+        "meta_title": "Food technologist",
+        "meta_description": "Develop and improve food products and processing systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-forestry-scientist",
+      "title": "Forestry scientist",
+      "sector_id": "agriculture",
+      "what_you_do": "Study forest systems, management and ecological processes.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Ecology",
+        "field sampling",
+        "data analysis"
+      ],
+      "scope_today": "Research differs from statutory forest-service appointment and commonly needs advanced subject preparation.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-plant-breeder",
+        "career-soil-scientist",
+        "career-dairy-technologist"
+      ],
+      "tags": [
+        "agriculture",
+        "Ecology",
+        "field sampling"
+      ],
+      "seo": {
+        "meta_title": "Forestry scientist",
+        "meta_description": "Study forest systems, management and ecological processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-horticulture-professional",
+      "title": "Horticulture professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Develop or manage fruit, vegetable and ornamental production.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-trade"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        }
+      ],
+      "useful_skills": [
+        "Plant care",
+        "crop planning",
+        "field methods"
+      ],
+      "scope_today": "Production and advisory routes differ; local climate and market access affect outcomes.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-floriculture-and-nursery-professional",
+        "career-irrigation-technician",
+        "career-agribusiness-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Plant care",
+        "crop planning"
+      ],
+      "seo": {
+        "meta_title": "Horticulture professional",
+        "meta_description": "Develop or manage fruit, vegetable and ornamental production."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-irrigation-technician",
+      "title": "Irrigation technician",
+      "sector_id": "agriculture",
+      "what_you_do": "Install and maintain irrigation equipment and field systems.",
+      "entry_pathway_ids": [
+        "route-trade",
+        "route-agri"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-trade",
+          "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+          "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training."
+        },
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Piping",
+        "pumps",
+        "water management"
+      ],
+      "scope_today": "Trade and field routes vary; matching equipment to crop and site conditions improves service quality.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "dgt"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-floriculture-and-nursery-professional",
+        "career-horticulture-professional",
+        "career-agribusiness-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Piping",
+        "pumps"
+      ],
+      "seo": {
+        "meta_title": "Irrigation technician",
+        "meta_description": "Install and maintain irrigation equipment and field systems."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-organic-production-and-certification-support-professional",
+      "title": "Organic production and certification-support professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Maintain organic-production processes and compliance records.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Farm systems",
+        "traceability",
+        "documentation"
+      ],
+      "scope_today": "Private training does not authorize certification; accepted certification schemes and independent bodies have their own rules.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-food-safety-and-quality-professional",
+        "career-dairy-technologist",
+        "career-fisheries-and-aquaculture-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Farm systems",
+        "traceability"
+      ],
+      "seo": {
+        "meta_title": "Organic production and certification-support professional",
+        "meta_description": "Maintain organic-production processes and compliance records."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-plant-breeder",
+      "title": "Plant breeder",
+      "sector_id": "agriculture",
+      "what_you_do": "Develop and evaluate improved plant varieties.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Genetics",
+        "experimentation",
+        "data analysis"
+      ],
+      "scope_today": "Usually a specialist research route; field trials and advanced education can be necessary.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-forestry-scientist",
+        "career-dairy-technologist",
+        "career-fisheries-and-aquaculture-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Genetics",
+        "experimentation"
+      ],
+      "seo": {
+        "meta_title": "Plant breeder",
+        "meta_description": "Develop and evaluate improved plant varieties."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-plant-protection-professional",
+      "title": "Plant protection professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Assess crop pests and diseases and support appropriate management.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Entomology",
+        "pathology",
+        "safe application"
+      ],
+      "scope_today": "Chemical handling and sales/advisory rules apply; unsupported pesticide recommendations can cause harm.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dairy-technologist",
+        "career-fisheries-and-aquaculture-professional",
+        "career-food-safety-and-quality-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Entomology",
+        "pathology"
+      ],
+      "seo": {
+        "meta_title": "Plant protection professional",
+        "meta_description": "Assess crop pests and diseases and support appropriate management."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-poultry-production-professional",
+      "title": "Poultry production professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Manage poultry husbandry, records and farm processes.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-skill"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        }
+      ],
+      "useful_skills": [
+        "Husbandry",
+        "biosecurity",
+        "production planning"
+      ],
+      "scope_today": "Disease risk and feed economics affect viability; medical treatment requires veterinary competence.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ncs"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-agricultural-drone-services-professional",
+        "career-floriculture-and-nursery-professional",
+        "career-agribusiness-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Husbandry",
+        "biosecurity"
+      ],
+      "seo": {
+        "meta_title": "Poultry production professional",
+        "meta_description": "Manage poultry husbandry, records and farm processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-precision-agriculture-specialist",
+      "title": "Precision agriculture specialist",
+      "sector_id": "agriculture",
+      "what_you_do": "Use location, sensor and field data to improve farm decisions.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-eng",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-eng",
+          "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+          "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "GIS",
+        "sensors",
+        "agronomy"
+      ],
+      "scope_today": "A cross-disciplinary specialization; technology must produce affordable and useful field outcomes.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": true,
+      "modern_label_note": "A technology- or transition-focused specialization; not a claim that this occupation was recently invented.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dairy-technologist",
+        "career-food-technologist",
+        "career-agricultural-engineer"
+      ],
+      "tags": [
+        "agriculture",
+        "GIS",
+        "sensors"
+      ],
+      "seo": {
+        "meta_title": "Precision agriculture specialist",
+        "meta_description": "Use location, sensor and field data to improve farm decisions."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-seed-production-professional",
+      "title": "Seed-production professional",
+      "sector_id": "agriculture",
+      "what_you_do": "Coordinate seed multiplication, quality and production processes.",
+      "entry_pathway_ids": [
+        "route-agri"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        }
+      ],
+      "useful_skills": [
+        "Crop management",
+        "quality",
+        "field inspection"
+      ],
+      "scope_today": "Certification and commercial requirements vary; accurate field and quality records are important.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-dairy-technologist",
+        "career-agribusiness-professional",
+        "career-agricultural-drone-services-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Crop management",
+        "quality"
+      ],
+      "seo": {
+        "meta_title": "Seed-production professional",
+        "meta_description": "Coordinate seed multiplication, quality and production processes."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-soil-scientist",
+      "title": "Soil scientist",
+      "sector_id": "agriculture",
+      "what_you_do": "Investigate soil properties and their use in agriculture or environmental work.",
+      "entry_pathway_ids": [
+        "route-agri",
+        "route-science"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-agri",
+          "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+          "typical_time": "Many agricultural professional bachelor programmes take 4 years."
+        },
+        {
+          "pathway_id": "route-science",
+          "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+          "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD."
+        }
+      ],
+      "useful_skills": [
+        "Soil analysis",
+        "chemistry",
+        "field sampling"
+      ],
+      "scope_today": "Research and specialist appointments often need postgraduate training; testing quality matters.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+        "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ugc"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-forestry-scientist",
+        "career-dairy-technologist",
+        "career-fisheries-and-aquaculture-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Soil analysis",
+        "chemistry"
+      ],
+      "seo": {
+        "meta_title": "Soil scientist",
+        "meta_description": "Investigate soil properties and their use in agriculture or environmental work."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-veterinary-assistant-and-animal-care-support",
+      "title": "Veterinary assistant and animal-care support",
+      "sector_id": "agriculture",
+      "what_you_do": "Support animal handling and veterinary-care tasks within trained scope.",
+      "entry_pathway_ids": [
+        "route-skill",
+        "route-allied"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-skill",
+          "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+          "typical_time": "Several months to 2 years for foundations; competence develops through practice."
+        },
+        {
+          "pathway_id": "route-allied",
+          "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+          "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession."
+        }
+      ],
+      "useful_skills": [
+        "Animal handling",
+        "hygiene",
+        "records"
+      ],
+      "scope_today": "Accepted veterinary-support qualifications vary; the role does not confer veterinary surgeon rights.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+        "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci",
+        "ncs",
+        "ncahp"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-agricultural-drone-services-professional",
+        "career-floriculture-and-nursery-professional",
+        "career-poultry-production-professional"
+      ],
+      "tags": [
+        "agriculture",
+        "Animal handling",
+        "hygiene"
+      ],
+      "seo": {
+        "meta_title": "Veterinary assistant and animal-care support",
+        "meta_description": "Support animal handling and veterinary-care tasks within trained scope."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    },
+    {
+      "id": "career-veterinary-surgeon",
+      "title": "Veterinary surgeon",
+      "sector_id": "agriculture",
+      "what_you_do": "Diagnose and treat animal disease within veterinary practice.",
+      "entry_pathway_ids": [
+        "route-vet"
+      ],
+      "entry_routes": [
+        {
+          "pathway_id": "route-vet",
+          "eligibility": "Prescribed Class 12 PCB/English and applicable recognized veterinary admission process.",
+          "typical_time": "BVSc & AH normally 5.5 years including internship."
+        }
+      ],
+      "useful_skills": [
+        "Animal medicine",
+        "clinical care",
+        "communication"
+      ],
+      "scope_today": "Recognized veterinary education and registration are required; animal-care certificates are not equivalent.",
+      "scope_context_id": "agriculture",
+      "future_direction": "Sensors, mechanization, biological methods and climate adaptation alter production. Field knowledge and viable unit economics remain essential.",
+      "modern_specialization": false,
+      "modern_label_note": "Established or continuing career family; technology and demand can still change.",
+      "important_conditions": [
+        "Recognized qualification and veterinary registration are required; animal-care short courses are not equivalent."
+      ],
+      "source_ids": [
+        "icar",
+        "nqr",
+        "vci"
+      ],
+      "verification_status": "Concise editorial career orientation; not independently verified occupation-level demand or personalized eligibility advice.",
+      "related_career_ids": [
+        "career-agribusiness-professional",
+        "career-agricultural-drone-services-professional",
+        "career-agricultural-engineer"
+      ],
+      "tags": [
+        "agriculture",
+        "Animal medicine",
+        "clinical care"
+      ],
+      "seo": {
+        "meta_title": "Veterinary surgeon",
+        "meta_description": "Diagnose and treat animal disease within veterinary practice."
+      },
+      "alternative_names": [],
+      "career_option_type": "occupation_or_specialization_or_public_entry_route",
+      "scope_review_basis": "Qualitative role and sector interpretation; no live vacancy census, salary survey, guaranteed growth rating or job forecast.",
+      "profile_review_date": "2026-10-15"
+    }
+  ]
+}

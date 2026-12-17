@@ -1,0 +1,83 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "purpose": "The three supplied charts guided broad coverage only. Their dated pathways, durations and job assumptions were not copied as regulations.",
+  "entries": [
+    {
+      "id": "chart-check-1",
+      "topic": "MS-CIT gateway",
+      "correction": "Basic digital literacy is useful, but no single basic computer certificate is a compulsory starting point for every education or career route."
+    },
+    {
+      "id": "chart-check-2",
+      "topic": "Course versus career",
+      "correction": "BCom, BSc and BBA are qualifications; analyst, teacher and accountant are work roles. Keep educational and job nodes separate."
+    },
+    {
+      "id": "chart-check-3",
+      "topic": "Teaching shortcut",
+      "correction": "D.El.Ed, ITEP, BEd and professional special education have different entry and school-stage conditions. TET/CTET eligibility is not a job appointment."
+    },
+    {
+      "id": "chart-check-4",
+      "topic": "Professional accountancy",
+      "correction": "CA, CS and CMA involve exams, training and professional conditions; they are not guaranteed fixed-duration shortcuts to senior jobs."
+    },
+    {
+      "id": "chart-check-5",
+      "topic": "Three-year LLB after school",
+      "correction": "The three-year LLB is a graduate-entry route; recognized integrated law after Class 12 normally takes five years."
+    },
+    {
+      "id": "chart-check-6",
+      "topic": "Medical equivalence",
+      "correction": "MBBS, dentistry, Indian systems of medicine, nursing and allied health have different qualifications and lawful professional scopes."
+    },
+    {
+      "id": "chart-check-7",
+      "topic": "Pilot and aircraft engineer",
+      "correction": "Pilot licensing, aerospace engineering and aircraft maintenance licensing are distinct pathways with different conditions."
+    },
+    {
+      "id": "chart-check-8",
+      "topic": "Navy versus merchant shipping",
+      "correction": "Military naval service and commercial merchant-shipping careers have separate selection, training and employment systems."
+    },
+    {
+      "id": "chart-check-9",
+      "topic": "Diploma to degree",
+      "correction": "An eligible diploma can support a permitted lateral-entry route, not automatic entry to every engineering institution or branch."
+    },
+    {
+      "id": "chart-check-10",
+      "topic": "Old government exam trees",
+      "correction": "School, graduate, technical and officer recruitments have different requirements; no chart can guarantee an unchanged exam pattern or post list."
+    },
+    {
+      "id": "chart-check-11",
+      "topic": "Old equivalence claims",
+      "correction": "Do not reuse blanket professional-equivalence or government-contractor eligibility claims from old charts; check the exact recognized qualification and applicable rules."
+    },
+    {
+      "id": "chart-check-12",
+      "topic": "New careers",
+      "correction": "Add AI/data/security, semiconductors, EV/storage, clean energy, geospatial work, clinical data and other modern specializations without treating every technology label as a guaranteed job."
+    },
+    {
+      "id": "chart-check-13",
+      "topic": "Subject combinations",
+      "correction": "PCMB is not required for every science career. Cross-stream routes exist, but specific mathematics, biology or other subjects can still be mandatory."
+    },
+    {
+      "id": "chart-check-14",
+      "topic": "Minor students and work",
+      "correction": "An after-Class-10 training option is not permission to enter every job immediately; age, hazardous-work, driving, licensing and professional requirements still apply."
+    }
+  ]
+}

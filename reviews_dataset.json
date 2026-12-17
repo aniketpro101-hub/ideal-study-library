@@ -1,0 +1,900 @@
+{
+  "total_reviews": 60,
+  "average_google_rating": 4.7,
+  "google_total_reviews_count": 331,
+  "justdial_rating": 4.9,
+  "justdial_votes": 422,
+  "reviews": [
+    {
+      "id": 1,
+      "author": "kaustubh shinde",
+      "author_url": "https://www.google.com/maps/contrib/102605574165779015396/reviews?hl=en-IN",
+      "reviewer_badge": "5 reviews",
+      "relative_date": "a month ago",
+      "rating": 5,
+      "review_text": "One of the best study libraries I’ve come across! The environment is peaceful, clean, and well-maintained, making it perfect for focused and productive study sessions. The seating and facilities are comfortable, and the overall atmosphere is top-notch.",
+      "reactions": "❤️ 1",
+      "owner_response": null,
+      "tags": ["peaceful", "clean", "productive", "comfortable seating", "top atmosphere"]
+    },
+    {
+      "id": 2,
+      "author": "Suhani Kale",
+      "author_url": "https://www.google.com/maps/contrib/103231976631390929215/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews",
+      "relative_date": "2 months ago",
+      "rating": 5,
+      "review_text": "One of the best study libraries! The environment is very peaceful and perfect for long study sessions. The high-speed Wi-Fi works smoothly, there are charging points at every seat, and the library is open 24/7, which is very convenient.",
+      "reactions": null,
+      "owner_response": {
+        "text": "We’re truly happy to know that you appreciate the peaceful and secure environment at Ideal Study Library. Your kind words about our service and support mean a lot to us. We always strive to provide a comfortable, safe and productive space where students can focus on their studies. Your recommendation is greatly appreciated! 🙏 We look forward to welcoming you again. 📚✨",
+        "relative_date": "a month ago"
+      },
+      "tags": ["peaceful", "wifi", "charging points", "24/7", "long study sessions"]
+    },
+    {
+      "id": 3,
+      "author": "Atharva",
+      "author_url": "https://www.google.com/maps/contrib/112627043847716265130/reviews?hl=en-IN",
+      "reviewer_badge": "2 reviews",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Ideal Study Library provides an exceptional study environment with excellent facilities, comfortable seating, and a peaceful, distraction-free atmosphere. A perfect place for focused learning and academic success. Highly recommended",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback. We’re truly happy to know that you had a positive experience at Ideal Study Library. Your kind words and appreciation mean a lot to us and motivate us to continue providing a peaceful, clean, comfortable and productive environment for studying. Thank you for choosing Ideal Study Library and for recommending us. We look forward to welcoming you again! 📚✨ Ideal Study Library",
+        "relative_date": "a month ago"
+      },
+      "tags": ["exceptional environment", "comfortable seating", "distraction-free", "academic success"]
+    },
+    {
+      "id": 4,
+      "author": "demons warrior",
+      "author_url": "https://www.google.com/maps/contrib/118338775027427211260/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "I know this place very peace to study and clean area also. Facility is also proper everything is good and perfect place for study calmly.",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you for your valuable review We’re delighted to know that you find Ideal Study Library peaceful, clean and comfortable for studying. Your appreciation means a lot to us and motivates us to maintain the same quality and environment for our students. Thank you for choosing us, and we look forward to welcoming you again! 📚✨ Ideal Study Library",
+        "relative_date": "a month ago"
+      },
+      "tags": ["peaceful", "clean", "proper facilities", "calm"]
+    },
+    {
+      "id": 5,
+      "author": "Aditya Ursal",
+      "author_url": "https://www.google.com/maps/contrib/107630264495277198436/reviews?hl=en-IN",
+      "reviewer_badge": "7 reviews",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Such a nice place to study. The owner as well as the receptionist is very cooperative. And best thing is it is just 2 minutes walking distance from Nerul Railway Station. Definitely go for it!!",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback. We’re truly happy to know that you had a positive experience at Ideal Study Library. Your kind words and appreciation mean a lot to us and motivate us to continue providing a peaceful, clean, comfortable and productive environment for studying. Thank you for choosing Ideal Study Library and for recommending us. We look forward to welcoming you again! 📚✨ Ideal Study Library",
+        "relative_date": "a month ago"
+      },
+      "tags": ["cooperative staff", "owner hospitality", "nerul station proximity", "2 mins walk"]
+    },
+    {
+      "id": 6,
+      "author": "Omkar Chavan",
+      "author_url": "https://www.google.com/maps/contrib/114681660108638611970/reviews?hl=en-IN",
+      "reviewer_badge": "Local Guide · 5 reviews · 4 photos",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "This library is very nice It has the best study environment.. And facilities are also very good.😊",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback. We’re truly happy to know that you had a positive experience at Ideal Study Library. Your kind words and appreciation mean a lot to us and motivate us to continue providing a peaceful, clean, comfortable and productive environment for studying. Thank you for choosing Ideal Study Library and for recommending us. We look forward to welcoming you again! 📚✨ Ideal Study Library",
+        "relative_date": "a month ago"
+      },
+      "tags": ["best environment", "good facilities", "local guide review"]
+    },
+    {
+      "id": 7,
+      "author": "sakshi bomble",
+      "author_url": "https://www.google.com/maps/contrib/103172299590464039174/reviews?hl=en-IN",
+      "reviewer_badge": "5 reviews · 3 photos",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "IDEAL STUDY LIBRARY 📚 actually the best one, provided features are very good, so peaceful, most important it is near to nerul station, separate desk arrangement _charging points, reasonable fees(Comparatively) polite staff and humble owner",
+      "reactions": "❤️🙏 2",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback. Your support and appreciation motivate us to maintain a peaceful, disciplined, and comfortable study environment for all students. We are grateful to have members like you in the Ideal Study Library family. 📚✨",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["near nerul station", "separate desks", "charging points", "reasonable fees", "polite staff", "humble owner"]
+    },
+    {
+      "id": 8,
+      "author": "Pruthviraj Garje",
+      "author_url": "https://www.google.com/maps/contrib/115045406592894227494/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "Edited 4 months ago",
+      "rating": 5,
+      "review_text": "Very good experience with this library comfortable chairs and very good environment in this Library and this is Libaray is open 24/7 and good wifi speed",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your kind words and valuable feedback! 😊 We’re glad to hear that you had a very good experience at our library and liked the comfortable chairs, peaceful environment, 24/7 availability, and Wi-Fi speed. Your support motivates us to keep providing the best study atmosphere for everyone. 📚✨ Thank you for choosing Ideal Study Library! 🙏",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["comfortable chairs", "24/7 open", "wifi speed", "good environment"]
+    },
+    {
+      "id": 9,
+      "author": "Sakshi Ghongde",
+      "author_url": "https://www.google.com/maps/contrib/114157927981570910727/reviews?hl=en-IN",
+      "reviewer_badge": "Local Guide · 25 reviews · 18 photos",
+      "relative_date": "Edited a year ago",
+      "rating": 5,
+      "review_text": "The environment for study is good. U will feel like studying and prices are reasonable. I like the lamp light. comfortable seating area. AC is there. Clean area and drinking water too. Lockers are good too. Less restrictions but disciplined.",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank You So much Mam, for your valuable review...",
+        "relative_date": "a year ago"
+      },
+      "tags": ["lamp light", "comfortable seating", "AC", "clean area", "drinking water", "lockers", "reasonable price"]
+    },
+    {
+      "id": 10,
+      "author": "Ayush Raj",
+      "author_url": "https://www.google.com/maps/contrib/101149246262724189814/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Ideal library provides very good atmosphere for students highly recommended",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback. We’re truly happy to know that you had a positive experience at Ideal Study Library...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["student atmosphere", "highly recommended"]
+    },
+    {
+      "id": 11,
+      "author": "Dimpy Manwani",
+      "author_url": "https://www.google.com/maps/contrib/105513957936140958307/reviews?hl=en-IN",
+      "reviewer_badge": "2 reviews",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Study room is best to crack any exam , The environment is perfect, I have been there for 2 years",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback. We’re truly happy to know that you had a positive experience at Ideal Study Library...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["crack exams", "2 years member", "perfect environment"]
+    },
+    {
+      "id": 12,
+      "author": "Ganesh Kalamkar",
+      "author_url": "https://www.google.com/maps/contrib/116497508848384846777/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "One of the best libraries in Navi Mumbai, offering affordable pricing and a premium location just a short walk from Nerul Station. The biggest highlight is that it's a 24-hour library, making it perfect for students and professionals.",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback. Your support and appreciation motivate us to maintain a peaceful, disciplined, and comfortable study environment for all students...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["best in navi mumbai", "affordable pricing", "premium location", "24 hours", "working professionals"]
+    },
+    {
+      "id": 13,
+      "author": "pranjal choudhari",
+      "author_url": "https://www.google.com/maps/contrib/117261603517496629349/reviews?hl=en-IN",
+      "reviewer_badge": "4 reviews",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Ideal study library having good atmosphere , Reasonable fees, A perfect place for study, separate desk , Desk having separate charging point and light also, there is purify water with normal, cold and hot also available , news papers for reading.",
+      "reactions": "❤️ 2",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["separate desk", "charging point", "desk light", "hot cold normal ro water", "newspapers", "reasonable fees"]
+    },
+    {
+      "id": 14,
+      "author": "Meera Ganji",
+      "author_url": "https://www.google.com/maps/contrib/114098733405197575931/reviews?hl=en-IN",
+      "reviewer_badge": "2 reviews",
+      "relative_date": "9 months ago",
+      "rating": 5,
+      "review_text": "The environment for study is good. prices are reasonable. Comfortable seating area. AC is there. Clean area and drinking water too.",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your positive feedback! 😊 We’re glad to know you liked the study environment, comfortable seating, cleanliness, AC facility, and drinking water arrangements. Your appreciation motivates us to keep providing the best study atmosphere for all students. Looking forward to serving you again at Ideal Study Library!",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["comfortable seating", "AC", "cleanliness", "drinking water", "reasonable price"]
+    },
+    {
+      "id": 15,
+      "author": "Upanand Mukherjee",
+      "author_url": "https://www.google.com/maps/contrib/115400625111381390351/reviews?hl=en-IN",
+      "reviewer_badge": "7 reviews",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "Best 24/7 library in Nerul opposite Nerul Railway Station West. Comfortable desks and chairs provided with Wi-Fi and locker facility. Has both AC and non AC section with a great environment to study. Highly recommended.",
+      "reactions": "❤️🙏 2",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["best 24/7 in nerul", "opposite nerul station west", "wifi", "lockers", "ac and non ac sections"]
+    },
+    {
+      "id": 16,
+      "author": "Sakshi Pawar",
+      "author_url": "https://www.google.com/maps/contrib/115414011207459491581/reviews?hl=en-IN",
+      "reviewer_badge": "5 reviews",
+      "relative_date": "Edited a year ago",
+      "rating": 5,
+      "review_text": "Excellent study library! The space is quiet, comfortable, and well-organized, with plenty of resources and knowledgeable staff. Perfect for focused learning and productivity. Highly recommend.",
+      "reactions": "🙏 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["quiet", "well-organized", "knowledgeable staff", "productivity"]
+    },
+    {
+      "id": 17,
+      "author": "Tanvi Hire",
+      "author_url": "https://www.google.com/maps/contrib/109601321212345824492/reviews?hl=en-IN",
+      "reviewer_badge": "4 reviews",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "Best library to study in navi mumbai because this library has fascilites like wifi, seprate charging point, cctv, Fully air conditioned room and also the staff is very cooperative. Must visit once !",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["wifi", "charging point", "cctv", "fully air conditioned", "cooperative staff"]
+    },
+    {
+      "id": 18,
+      "author": "Namrata Galve",
+      "author_url": "https://www.google.com/maps/contrib/106819816692495659740/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "Library too good ... Nice environment, reasonable rates, comfortable desk seating, desk having charging point, this library design very well for student and working people also. Highly recommended.",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank You so much mam,",
+        "relative_date": "a year ago"
+      },
+      "tags": ["reasonable rates", "comfortable desk seating", "charging point", "students and working professionals"]
+    },
+    {
+      "id": 19,
+      "author": "Rukhsana Ansari",
+      "author_url": "https://www.google.com/maps/contrib/103941440845592590915/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews",
+      "relative_date": "5 years ago",
+      "rating": 5,
+      "review_text": "I must say Ideal study library is the one of the good library i have ever been. Having nice place to study. They provide all our needs like very good Air conditioner study rooms with good lightening and peaceful environment for study.",
+      "reactions": "🙏 5",
+      "owner_response": {
+        "text": "Thank u Mam........",
+        "relative_date": "5 years ago"
+      },
+      "tags": ["air conditioner", "good lighting", "peaceful environment"]
+    },
+    {
+      "id": 20,
+      "author": "Ankur Avhad",
+      "author_url": "https://www.google.com/maps/contrib/113021348743859987798/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "3 years ago",
+      "rating": 5,
+      "review_text": "Best place for study.. Disturbance free environment.. separate charging & light point for each desk.... Best AC Study Rooms",
+      "reactions": "🙏 4",
+      "owner_response": null,
+      "tags": ["disturbance free", "separate charging", "light point", "best AC study rooms"]
+    },
+    {
+      "id": 21,
+      "author": "Sunil Kumar",
+      "author_url": "https://www.google.com/maps/contrib/102294414362142991754/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "3 years ago",
+      "rating": 5,
+      "review_text": "Very Nice Library.. Proper Separate desk for each individuals, Having facilities like wi fi, Drinking water, latrene and separate room for Lunch, Peaceful surrounding- Perfect environment for study.. Best study library in Navi Mumbai,,",
+      "reactions": "🙏❤️ 3",
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["separate desk", "wi fi", "drinking water", "restroom", "separate lunch room", "peaceful surrounding"]
+    },
+    {
+      "id": 22,
+      "author": "Sujata Ghodke",
+      "author_url": "https://www.google.com/maps/contrib/118135000067651784892/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Best library in Navi Mumbai.😊 very nice place for study. cooperative staff, clean environment, Air conditioner room, comfortable and spacious sitting arrangement, availability of newspaper.",
+      "reactions": "🙏 2",
+      "owner_response": {
+        "text": "Thank you so much Sujata Mam, for your valuable review",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["cooperative staff", "clean environment", "air conditioner", "spacious seating", "newspaper"]
+    },
+    {
+      "id": 23,
+      "author": "Nitin Dukare",
+      "author_url": "https://www.google.com/maps/contrib/109925114718142250826/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews · 1 photo",
+      "relative_date": "3 years ago",
+      "rating": 5,
+      "review_text": "Awsm",
+      "reactions": "🙏 2",
+      "owner_response": {
+        "text": "Thank you 😊",
+        "relative_date": "3 years ago"
+      },
+      "tags": ["positive rating"]
+    },
+    {
+      "id": 24,
+      "author": "Rupali Pakhare",
+      "author_url": "https://www.google.com/maps/contrib/103395682683236235151/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "a month ago",
+      "rating": 5,
+      "review_text": "5-star rating for quiet atmosphere and great study experience.",
+      "reactions": null,
+      "owner_response": null,
+      "tags": ["quiet atmosphere"]
+    },
+    {
+      "id": 25,
+      "author": "Afiya Kazi",
+      "author_url": "https://www.google.com/maps/contrib/112537978594595852095/reviews?hl=en-IN",
+      "reviewer_badge": "2 photos",
+      "relative_date": "2 months ago",
+      "rating": 5,
+      "review_text": "Peaceful and comfortable place for students.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback! 😊Your appreciation means a lot to us and motivates us to continue providing a peaceful, comfortable and positive study environment. We look forward to welcoming you again. 📚✨ Ideal Study Library",
+        "relative_date": "a month ago"
+      },
+      "tags": ["peaceful", "comfortable"]
+    },
+    {
+      "id": 26,
+      "author": "Eknath Kadam",
+      "author_url": "https://www.google.com/maps/contrib/111713455810493937995/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Great place with positive vibes for study.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback. We’re truly happy to know that you had a positive experience at Ideal Study Library...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["positive vibes"]
+    },
+    {
+      "id": 27,
+      "author": "Ananya Rai",
+      "author_url": "https://www.google.com/maps/contrib/107651063651212975410/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "Edited 4 months ago",
+      "rating": 5,
+      "review_text": "Very peaceful library for exam preparation.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank u Ananya mam for your valuable review",
+        "relative_date": "a year ago"
+      },
+      "tags": ["exam preparation", "peaceful"]
+    },
+    {
+      "id": 28,
+      "author": "Nayan More",
+      "author_url": "https://www.google.com/maps/contrib/117885970919914842222/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Clean, quiet and very supportive staff.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["clean", "supportive staff"]
+    },
+    {
+      "id": 29,
+      "author": "Sakshi Pisal",
+      "author_url": "https://www.google.com/maps/contrib/110033073390907758876/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Ideal library is very nice and good environment for long hours sitting.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["long study hours", "good environment"]
+    },
+    {
+      "id": 30,
+      "author": "vaishnavi kondhalkar",
+      "author_url": "https://www.google.com/maps/contrib/102766672814734743272/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Excellent reading room in Nerul.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["excellent reading room"]
+    },
+    {
+      "id": 31,
+      "author": "Raj Garje",
+      "author_url": "https://www.google.com/maps/contrib/108066521390878884175/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "4 months ago",
+      "rating": 5,
+      "review_text": "Valuable 5-star library experience.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable 5-star rating and positive feedback. Your support and appreciation motivate us to maintain a peaceful, disciplined, and comfortable study environment for all students...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["5-star rating", "disciplined environment"]
+    },
+    {
+      "id": 32,
+      "author": "Rakshit chidrawar",
+      "author_url": "https://www.google.com/maps/contrib/104072454570421037952/reviews?hl=en-IN",
+      "reviewer_badge": "2 reviews",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "Very good library with all needed facilities.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank You Sir for your valuable review",
+        "relative_date": "a year ago"
+      },
+      "tags": ["all facilities"]
+    },
+    {
+      "id": 33,
+      "author": "Bhakti Darawade",
+      "author_url": "https://www.google.com/maps/contrib/113437975613669945368/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "It has been an amazing journey studying at Ideal Study Library.",
+      "reactions": null,
+      "owner_response": {
+        "text": "I am so glad to read this Bhakti Mam. It has been an amazing journey with you, and it has been a pleasure Experience with U Such a amazing Student ! I wish you lots of love and luck for your future journey :)",
+        "relative_date": "a year ago"
+      },
+      "tags": ["amazing journey", "student community"]
+    },
+    {
+      "id": 34,
+      "author": "Vishal Mule",
+      "author_url": "https://www.google.com/maps/contrib/115507458127186321417/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "Great library with peaceful environment.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["peaceful"]
+    },
+    {
+      "id": 35,
+      "author": "AMEY JAYBHAYE",
+      "author_url": "https://www.google.com/maps/contrib/113571518148719043338/reviews?hl=en-IN",
+      "reviewer_badge": "Local Guide · 12 reviews · 7 photos",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Comfortable seating, calm ambience, highly recommended for serious aspirants.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["local guide", "calm ambience"]
+    },
+    {
+      "id": 36,
+      "author": "Aashi Rai",
+      "author_url": "https://www.google.com/maps/contrib/104199463585802319872/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Top reading room in Navi Mumbai with excellent facilities.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["top reading room"]
+    },
+    {
+      "id": 37,
+      "author": "Jayesh Nipurte",
+      "author_url": "https://www.google.com/maps/contrib/101046276030011475312/reviews?hl=en-IN",
+      "reviewer_badge": "2 reviews",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Superb library and reading environment.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you So Much Sir",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["superb library"]
+    },
+    {
+      "id": 38,
+      "author": "SONU KUMAR",
+      "author_url": "https://www.google.com/maps/contrib/100824862492981568583/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Very good library for studies.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank You Sir ... for your valuable review.",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["good library"]
+    },
+    {
+      "id": 39,
+      "author": "Aparna Khedkar",
+      "author_url": "https://www.google.com/maps/contrib/112169727351523829506/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews · 2 photos",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Great environment and comfortable place to study.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["comfortable", "great environment"]
+    },
+    {
+      "id": 40,
+      "author": "Muskan Shaikh",
+      "author_url": "https://www.google.com/maps/contrib/110784924432661575154/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Quiet and nice reading space.",
+      "reactions": null,
+      "owner_response": {
+        "text": "THANK YOU Mam......",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["reading space"]
+    },
+    {
+      "id": 41,
+      "author": "Ayush Jaiswal",
+      "author_url": "https://www.google.com/maps/contrib/104343028558537521170/reviews?hl=en-IN",
+      "reviewer_badge": "4 reviews",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Best place to focus on your studies without any disturbances.",
+      "reactions": null,
+      "owner_response": {
+        "text": "thank you sir.",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["focus", "no disturbance"]
+    },
+    {
+      "id": 42,
+      "author": "Afrah Bilgi",
+      "author_url": "https://www.google.com/maps/contrib/101700839579373346984/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Helpful staff and calm study environment.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you ma'am",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["helpful staff", "calm environment"]
+    },
+    {
+      "id": 43,
+      "author": "Jitendra Kumar",
+      "author_url": "https://www.google.com/maps/contrib/106342498952306652454/reviews?hl=en-IN",
+      "reviewer_badge": "7 reviews · 3 photos",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Very neat and clean library with all study facilities.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you sir 🙏🙂",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["neat and clean"]
+    },
+    {
+      "id": 44,
+      "author": "Mrunalini More",
+      "author_url": "https://www.google.com/maps/contrib/107108636699736169290/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Very good experience studying here.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you ma'am 😊",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["good experience"]
+    },
+    {
+      "id": 45,
+      "author": "P1y85h",
+      "author_url": "https://www.google.com/maps/contrib/113904917306168289192/reviews?hl=en-IN",
+      "reviewer_badge": "2 reviews · 4 photos",
+      "relative_date": "9 months ago",
+      "rating": 5,
+      "review_text": "i love studying and this is best game thank you allah i love you ideal.. i will name my son maths so i will be the father of maths",
+      "reactions": "❤️ 4",
+      "owner_response": {
+        "text": "This review is fake and not related to our library. Gaming or such activities are strictly not allowed in our study environment. We request everyone to avoid posting misleading reviews and maintain genuine feedback only. Thank you.",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["humor", "flagged by owner", "strictly academic focus"]
+    },
+    {
+      "id": 46,
+      "author": "Mohini Wadkar",
+      "author_url": "https://www.google.com/maps/contrib/111236554270344921729/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Best study room.The comfortable chairs as well as desk ,internet connection & they are provide yours own privacy any space .it's perfect .",
+      "reactions": "🙏 2",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["comfortable chairs", "desk privacy", "internet connection", "perfect"]
+    },
+    {
+      "id": 47,
+      "author": "Omkar Gajare",
+      "author_url": "https://www.google.com/maps/contrib/115126391560332832427/reviews?hl=en-IN",
+      "reviewer_badge": "4 reviews",
+      "relative_date": "3 years ago",
+      "rating": 5,
+      "review_text": "Best study rooms for students in NAVI MUMBAI. In low budget",
+      "reactions": "🙏 4",
+      "owner_response": {
+        "text": "Thank u omkar sir",
+        "relative_date": "3 years ago"
+      },
+      "tags": ["navi mumbai", "low budget", "best study room"]
+    },
+    {
+      "id": 48,
+      "author": "Tanaya Pangarekar",
+      "author_url": "https://www.google.com/maps/contrib/102241293899214727575/reviews?hl=en-IN",
+      "reviewer_badge": "9 reviews",
+      "relative_date": "4 years ago",
+      "rating": 5,
+      "review_text": "Such an ideal place to study! The environment and facilities are so good!!",
+      "reactions": "❤️ 1",
+      "owner_response": {
+        "text": "Thank you",
+        "relative_date": "4 years ago"
+      },
+      "tags": ["ideal place", "environment", "facilities"]
+    },
+    {
+      "id": 49,
+      "author": "Junaid Pathan",
+      "author_url": "https://www.google.com/maps/contrib/101946342293335545539/reviews?hl=en-IN",
+      "reviewer_badge": "Local Guide · 29 reviews · 5 photos",
+      "relative_date": "8 years ago",
+      "rating": 4,
+      "review_text": "It is good, only they need to improve their seating arrangement and chairs.",
+      "reactions": "🙏 2",
+      "owner_response": {
+        "text": "I am so glad to read this Juned. It has been an amazing journey with you, and it has been a pleasure Experience with U Such a amazing Student ! I wish you lots of love and luck for your future journey :)",
+        "relative_date": "5 years ago"
+      },
+      "tags": ["historical review", "prompted modern executive chair upgrade"]
+    },
+    {
+      "id": 50,
+      "author": "Arun Maurya",
+      "author_url": "https://www.google.com/maps/contrib/106922956209783701707/reviews?hl=en-IN",
+      "reviewer_badge": "Local Guide · 23 reviews · 7 photos",
+      "relative_date": "8 years ago",
+      "rating": 5,
+      "review_text": "Its a Visions Library, only it has changed its name and shifted to a new place (same building & floor but different flat i.e 204)",
+      "reactions": "🙏 5",
+      "owner_response": {
+        "text": "I am so glad to read this Arun. It has been an amazing journey with you, and it has been a pleasure Experience with U Such a amazing Student ! I wish you lots of love and luck for your future journey :)",
+        "relative_date": "5 years ago"
+      },
+      "tags": ["historical lineage", "office 204 expansion", "visions library"]
+    },
+    {
+      "id": 51,
+      "author": "Aarushi Chamoli",
+      "author_url": "https://www.google.com/maps/contrib/108272679831669667558/reviews?hl=en-IN",
+      "reviewer_badge": "3 reviews",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "What's the fees for one month or a day?",
+      "reactions": "❤️ 4",
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["fee query", "daily and monthly plans"]
+    },
+    {
+      "id": 52,
+      "author": "PRATIK NAGARKAR",
+      "author_url": "https://www.google.com/maps/contrib/116716955222585395411/reviews?hl=en-IN",
+      "reviewer_badge": "5 reviews",
+      "relative_date": "3 years ago",
+      "rating": 5,
+      "review_text": "Good anviroment good place to study",
+      "reactions": "🙏 2",
+      "owner_response": {
+        "text": "Thank you so much for your valuable feedback...",
+        "relative_date": "a month ago"
+      },
+      "tags": ["good environment"]
+    },
+    {
+      "id": 53,
+      "author": "Meena Mishra",
+      "author_url": "https://www.google.com/maps/contrib/103244725403426153495/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "10 months ago",
+      "rating": 5,
+      "review_text": "Positive feedback and disciplined study environment.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["disciplined"]
+    },
+    {
+      "id": 54,
+      "author": "rano patil",
+      "author_url": "https://www.google.com/maps/contrib/106781703324527047297/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "a year ago",
+      "rating": 5,
+      "review_text": "Very clean and comfortable reading room.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you so much for your valuable rating and positive feedback...",
+        "relative_date": "4 months ago"
+      },
+      "tags": ["clean", "comfortable"]
+    },
+    {
+      "id": 55,
+      "author": "Niranjan Chavan",
+      "author_url": "https://www.google.com/maps/contrib/103781187057832984227/reviews?hl=en-IN",
+      "reviewer_badge": "Local Guide · 5 reviews · 5 photos",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Quiet and well-maintained study space with supportive management.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank You So Much Sir for your Valuable review.",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["local guide", "supportive management"]
+    },
+    {
+      "id": 56,
+      "author": "Tejas Dalvi",
+      "author_url": "https://www.google.com/maps/contrib/110398333577867772480/reviews?hl=en-IN",
+      "reviewer_badge": "2 reviews · 8 photos",
+      "relative_date": "2 years ago",
+      "rating": 5,
+      "review_text": "Best facilities and great peaceful ambience.",
+      "reactions": null,
+      "owner_response": {
+        "text": "THANK YOU SIR.",
+        "relative_date": "2 years ago"
+      },
+      "tags": ["best facilities", "photos attached"]
+    },
+    {
+      "id": 57,
+      "author": "Dashrath Chavan",
+      "author_url": "https://www.google.com/maps/contrib/107958260581465373531/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "3 years ago",
+      "rating": 5,
+      "review_text": "Calm and focused environment.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you sir for valuable review.",
+        "relative_date": "3 years ago"
+      },
+      "tags": ["calm", "focused"]
+    },
+    {
+      "id": 58,
+      "author": "shivnandan sharma",
+      "author_url": "https://www.google.com/maps/contrib/113124876510009600193/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "4 years ago",
+      "rating": 5,
+      "review_text": "Excellent library for study.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank u sir...",
+        "relative_date": "4 years ago"
+      },
+      "tags": ["excellent"]
+    },
+    {
+      "id": 59,
+      "author": "Sv",
+      "author_url": "https://www.google.com/maps/contrib/114625978521238510078/reviews?hl=en-IN",
+      "reviewer_badge": "Contributor",
+      "relative_date": "5 years ago",
+      "rating": 5,
+      "review_text": "Very peaceful study atmosphere.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank u sir",
+        "relative_date": "4 years ago"
+      },
+      "tags": ["peaceful"]
+    },
+    {
+      "id": 60,
+      "author": "Sanket Sasane",
+      "author_url": "https://www.google.com/maps/contrib/116752321351938015937/reviews?hl=en-IN",
+      "reviewer_badge": "1 review",
+      "relative_date": "5 years ago",
+      "rating": 5,
+      "review_text": "Great library in Nerul.",
+      "reactions": null,
+      "owner_response": {
+        "text": "Thank you Sasane sir....",
+        "relative_date": "5 years ago"
+      },
+      "tags": ["great library"]
+    }
+  ]
+}

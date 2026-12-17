@@ -1,0 +1,1009 @@
+{
+  "schema_version": "2.0",
+  "edition": "Career options only",
+  "language": "en",
+  "editorial_review_date": "2026-10-15",
+  "country": "India",
+  "regional_focus": "Maharashtra where relevant",
+  "scope_note": "Concise education-to-work orientation. No institution directories, rankings, fee tables or recruitment announcements.",
+  "accuracy_note": "Eligibility summaries are not complete regulations. Scope is qualitative interpretation, not independently measured demand for each occupation. Verify current authority rules before committing.",
+  "usage_note": "Can-start-after fields describe when the educational pathway can begin, not when a student is qualified to perform the occupation. Role-specific requirements override broad route summaries.",
+  "entries": [
+    {
+      "id": "route-eng",
+      "title": "Engineering degree",
+      "eligibility": "Usually Class 12 with the prescribed mathematics/science combination; eligible diploma holders can investigate permitted lateral entry.",
+      "typical_time": "Typically 4 years; eligible lateral-entry routes commonly take 3 further years.",
+      "can_start_education_after": [
+        "12th_pcm"
+      ],
+      "important_conditions": "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-poly",
+      "title": "Engineering or technology diploma",
+      "eligibility": "Usually Class 10 with the prescribed subjects and marks; trade-specific rules apply.",
+      "typical_time": "Commonly 3 years after Class 10.",
+      "can_start_education_after": [
+        "10th"
+      ],
+      "important_conditions": "Leads to technician and junior technical routes; later degree entry is conditional, not automatic.",
+      "source_ids": [
+        "dgt"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-trade",
+      "title": "ITI or structured trade training and apprenticeship",
+      "eligibility": "Class 8, 10 or 12 depending on the exact trade; many technical trades specify science/mathematics.",
+      "typical_time": "Often 6 months to 2 years plus employer/apprenticeship training.",
+      "can_start_education_after": [
+        "10th"
+      ],
+      "important_conditions": "Verify the exact trade. Training admission is not permission for hazardous work or proof of an occupational licence.",
+      "source_ids": [
+        "dgt",
+        "nqr"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-skill",
+      "title": "Role-specific practical training and portfolio",
+      "eligibility": "Entry can be school-level; employers assess competence and sometimes require Class 12 or a degree.",
+      "typical_time": "Several months to 2 years for foundations; competence develops through practice.",
+      "can_start_education_after": [
+        "10th",
+        "12th_any"
+      ],
+      "important_conditions": "No universal course duration or guaranteed job. Age, safety, professional and employment rules still apply.",
+      "source_ids": [
+        "nqr",
+        "ncs"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-it",
+      "title": "Computing degree or demonstrable software competence",
+      "eligibility": "Class 12 and programme-specific subject conditions for BCA/BSc/BTech; portfolio routes vary by employer.",
+      "typical_time": "Typically 3–4 years for a degree; skills routes vary.",
+      "can_start_education_after": [
+        "12th_any",
+        "12th_pcm"
+      ],
+      "important_conditions": "Some programmes require mathematics. A short certificate is not equivalent to a degree or deep engineering experience.",
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-science",
+      "title": "Science degree and subject specialization",
+      "eligibility": "Class 12 with the relevant science/mathematics subjects.",
+      "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-mbbs",
+      "title": "Modern-medicine doctor",
+      "eligibility": "Prescribed Class 12 science/English eligibility and NEET UG, followed by recognized medical education.",
+      "typical_time": "Normally 5.5 years including internship.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Recognized qualification, internship and applicable registration are required before independent medical practice.",
+      "source_ids": [
+        "nmc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-medicalpg",
+      "title": "Medical specialist",
+      "eligibility": "Recognized MBBS, internship/registration and applicable postgraduate entry process.",
+      "typical_time": "MBBS first; specialty training commonly adds 3 years, with further training for some fields.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "This is a long postgraduate route, not a separate direct-after-12th short course.",
+      "source_ids": [
+        "nmc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-bds",
+      "title": "Dentistry",
+      "eligibility": "Prescribed Class 12 science/English eligibility and NEET UG, followed by recognized BDS.",
+      "typical_time": "Normally 5 years including internship.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Dental registration and practice conditions apply; specialist practice can need further study.",
+      "source_ids": [
+        "dental"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-ayurveda",
+      "title": "Ayurvedic medicine",
+      "eligibility": "Prescribed Class 12 science/English conditions and NEET UG for recognized BAMS entry.",
+      "typical_time": "Normally 5.5 years including internship.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Registration and permitted scope are system-specific; not the same qualification as MBBS.",
+      "source_ids": [
+        "ayush"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-homeopathy",
+      "title": "Homoeopathic medicine",
+      "eligibility": "Prescribed Class 12 science/English conditions and NEET UG for recognized BHMS entry.",
+      "typical_time": "Normally 5.5 years including internship.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "System-specific recognition and registration apply; do not imply unrestricted modern-medicine rights.",
+      "source_ids": [
+        "ayush"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-unani",
+      "title": "Unani medicine",
+      "eligibility": "Prescribed Class 12 science conditions, NEET UG and any applicable language requirements.",
+      "typical_time": "Normally 5.5 years including internship.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Check recognized BUMS education and system-specific registration and practice rules.",
+      "source_ids": [
+        "ayush"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-siddha",
+      "title": "Siddha medicine",
+      "eligibility": "Prescribed Class 12 science conditions, NEET UG and applicable language requirements.",
+      "typical_time": "Normally 5.5 years including internship.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Check recognized BSMS education and system-specific registration and practice rules.",
+      "source_ids": [
+        "ayush"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-naturopathy",
+      "title": "Naturopathy and yogic-science degree",
+      "eligibility": "Science-subject and admission conditions depend on the accepted BNYS programme and authority.",
+      "typical_time": "Often 5.5 years including internship; verify the programme.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Do not assume one universal NEET or registration rule across all programmes or states.",
+      "source_ids": [
+        "ayush"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-nurse",
+      "title": "Professional nursing",
+      "eligibility": "For BSc Nursing, prescribed Class 12 PCB/English and other conditions; recognized GNM is a separate permitted route where applicable.",
+      "typical_time": "BSc commonly 4 years; GNM commonly 3 years, with its own requirements.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Approved education, clinical training and applicable nursing registration are required; do not treat a caregiver certificate as nursing qualification.",
+      "source_ids": [
+        "inc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-allied",
+      "title": "Allied-health degree or accepted professional diploma",
+      "eligibility": "Usually Class 12 science with profession/programme-specific subjects; some technical routes have different conditions.",
+      "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Verify the exact profession, course standard, recognition, clinical hours and registration framework. These roles do not confer physician rights.",
+      "source_ids": [
+        "ncahp"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-physio",
+      "title": "Physiotherapy",
+      "eligibility": "Prescribed Class 12 science eligibility and recognized professional programme.",
+      "typical_time": "Typically about 4–5 years including clinical/internship requirements; verify applicable standards.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Professional standards and registration conditions must be checked; a fitness certificate is not physiotherapy qualification.",
+      "source_ids": [
+        "ncahp"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-occupational",
+      "title": "Occupational therapy",
+      "eligibility": "Prescribed Class 12 science eligibility and recognized professional programme.",
+      "typical_time": "Typically about 4–5 years including clinical requirements.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Recognized professional education is needed; occupational therapy is not the same as general exercise coaching.",
+      "source_ids": [
+        "ncahp"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-speech",
+      "title": "Audiology and speech-language professional route",
+      "eligibility": "Class 12 with the subject combination accepted for a recognized professional course.",
+      "typical_time": "BASLP commonly 4 years including internship; specialization may add study.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Verify RCI-recognized qualification and registration for the intended professional role.",
+      "source_ids": [
+        "rci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-optometry",
+      "title": "Optometry",
+      "eligibility": "Class 12 science with the subjects accepted by the programme.",
+      "typical_time": "Commonly 4 years including internship; verify applicable standards.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Optometrist is distinct from ophthalmologist, who follows the medical-specialist route.",
+      "source_ids": [
+        "ncahp"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-pharmacy",
+      "title": "Registered pharmacist",
+      "eligibility": "Recognized DPharm or BPharm and applicable entry, practical and registration requirements.",
+      "typical_time": "DPharm typically 2 academic years plus prescribed training; BPharm typically 4 years.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "State registration and applicable examination/practical rules apply. A pharmacy sales course is not pharmacist qualification.",
+      "source_ids": [
+        "pci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-pharmd",
+      "title": "PharmD and clinical-pharmacy route",
+      "eligibility": "Prescribed Class 12 science or accepted prior pharmacy qualification for the permitted entry route.",
+      "typical_time": "Regular PharmD typically 6 years including internship/residency.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "PharmD is not MBBS and does not confer independent physician practice rights.",
+      "source_ids": [
+        "pci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-vet",
+      "title": "Veterinary medicine",
+      "eligibility": "Prescribed Class 12 PCB/English and applicable recognized veterinary admission process.",
+      "typical_time": "BVSc & AH normally 5.5 years including internship.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Recognized qualification and veterinary registration are required; animal-care short courses are not equivalent.",
+      "source_ids": [
+        "vci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-nutrition",
+      "title": "Nutrition or dietetics",
+      "eligibility": "Relevant science/home-science degree; professional dietetics roles can require postgraduate and supervised clinical training.",
+      "typical_time": "Often 3–4 years plus professional specialization where needed.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcmb",
+        "12th_any"
+      ],
+      "important_conditions": "Programme subject eligibility varies. Clinical responsibilities and applicable professional standards must be verified.",
+      "source_ids": [
+        "ncahp"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-psych",
+      "title": "Psychology and supervised professional development",
+      "eligibility": "Psychology or related degree followed by role-appropriate postgraduate study and supervised training.",
+      "typical_time": "Usually 3–4 years for bachelor study, with additional professional training.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Ordinary graduation does not qualify a clinical psychologist. Do not provide diagnosis or regulated services without required competence and authorization.",
+      "source_ids": [
+        "ugc",
+        "rci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-clinicalpsych",
+      "title": "Clinical psychology professional route",
+      "eligibility": "Relevant prior degree plus the RCI-recognized professional qualification accepted under applicable rules.",
+      "typical_time": "Multi-stage degree and professional training; duration depends on the accepted qualification.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "RCI-recognized qualification and applicable registration are essential; a generic MA or online counselling certificate is not automatically sufficient.",
+      "source_ids": [
+        "rci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-commerce",
+      "title": "Commerce or finance degree",
+      "eligibility": "Class 12 with the university/programme's subject conditions; many routes accept more than commerce students.",
+      "typical_time": "Usually 3–4 years; postgraduate study and credentials can add time.",
+      "can_start_education_after": [
+        "12th_any",
+        "12th_commerce"
+      ],
+      "important_conditions": "Mathematics or other subjects may be required for particular programmes. A degree alone does not grant regulated practice rights.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-ca",
+      "title": "Chartered Accountancy",
+      "eligibility": "ICAI Foundation school-leaver route with Class 12/study conditions, or permitted direct entry.",
+      "typical_time": "Several years; staged exams and prescribed practical training affect completion.",
+      "can_start_education_after": [
+        "12th_any",
+        "12th_commerce"
+      ],
+      "important_conditions": "Exams, training, membership and certificate-of-practice requirements are separate milestones.",
+      "source_ids": [
+        "icai"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-cs",
+      "title": "Company Secretary",
+      "eligibility": "ICSI entry route or permitted exemption, then Executive/Professional and applicable training.",
+      "typical_time": "Several years; completion depends on exams and training.",
+      "can_start_education_after": [
+        "12th_any",
+        "12th_commerce"
+      ],
+      "important_conditions": "Professional CS is not an office-secretary course. Membership and practice requirements apply.",
+      "source_ids": [
+        "icsi"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-cma",
+      "title": "Cost and Management Accountancy",
+      "eligibility": "ICMAI Foundation or permitted direct-entry route, examinations and training.",
+      "typical_time": "Several years; progression and training affect duration.",
+      "can_start_education_after": [
+        "12th_any",
+        "12th_commerce"
+      ],
+      "important_conditions": "Distinguish the Indian statutory qualification from other similarly named credentials; practice rights require applicable conditions.",
+      "source_ids": [
+        "icmai"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-actuary",
+      "title": "Actuarial professional training",
+      "eligibility": "Strong mathematics; permitted student-entry route and staged actuarial examinations/experience.",
+      "typical_time": "Multiple years alongside or after a degree; no guaranteed completion time.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb",
+        "12th_commerce"
+      ],
+      "important_conditions": "Check accepted entry and experience requirements. A degree called actuarial science does not alone confer full professional status.",
+      "source_ids": [
+        "ncs"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-business",
+      "title": "Management or business degree plus work experience",
+      "eligibility": "Class 12 for BBA/BMS and related programmes; graduation for MBA or equivalent postgraduate routes.",
+      "typical_time": "Undergraduate study commonly 3–4 years; postgraduate management commonly adds 2 years.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "A management degree does not make an inexperienced graduate a senior manager; progression is competence- and experience-based.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-humanities",
+      "title": "Humanities or social-science degree",
+      "eligibility": "Class 12; specific subject combinations may be required by the programme.",
+      "typical_time": "Bachelor study commonly 3–4 years; postgraduate specialization often adds 1–2 years.",
+      "can_start_education_after": [
+        "12th_any",
+        "12th_arts"
+      ],
+      "important_conditions": "Policy, research and professional roles often require methods training and experience beyond the degree.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-law",
+      "title": "Legal professional education",
+      "eligibility": "Recognized five-year integrated law after Class 12 or three-year LLB after an eligible degree.",
+      "typical_time": "5 years after Class 12, or degree plus 3-year LLB.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Advocacy requires applicable enrolment and practice conditions. Judiciary has separate rules; an LLB is not automatic judicial appointment.",
+      "source_ids": [
+        "bci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-teacher",
+      "title": "School-teacher qualification",
+      "eligibility": "Recognized stage-appropriate teacher education: examples include D.El.Ed, ITEP or eligible-degree-plus-BEd routes.",
+      "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Teaching class/subject eligibility varies. TET/CTET where applicable is eligibility, not appointment; BEd alone is not a universal primary-teacher route.",
+      "source_ids": [
+        "ncte",
+        "ctet"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-academic",
+      "title": "Higher-education teaching and research",
+      "eligibility": "Relevant postgraduate/professional qualifications and applicable NET/SET/PhD or regulator-specific conditions.",
+      "typical_time": "Several years beyond school; a degree alone rarely establishes faculty eligibility.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Verify discipline and appointment rules; not every professional discipline uses the same eligibility framework.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-design",
+      "title": "Design education and portfolio",
+      "eligibility": "Class 12 for many design degrees; diplomas and portfolio routes differ.",
+      "typical_time": "BDes often 4 years; diploma and skill routes vary.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Some specialized programmes require particular subjects. Portfolio and problem-solving matter; no universal entrance test covers every route.",
+      "source_ids": [
+        "ugc",
+        "nqr"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-architecture",
+      "title": "Architecture professional route",
+      "eligibility": "Accepted school/diploma subject combination and applicable aptitude/admission requirements.",
+      "typical_time": "BArch normally 5 years, followed by applicable registration.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Check current COA subject rules, aptitude requirements and registration; an interior-design certificate does not authorize use of architect title.",
+      "source_ids": [
+        "coa"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-planning",
+      "title": "Town and regional planning",
+      "eligibility": "Class 12 with accepted subject conditions for BPlan, or relevant degree plus planning specialization.",
+      "typical_time": "BPlan commonly 4 years; postgraduate routes vary.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Check programme subjects and employer requirements; planning and architecture are distinct qualifications.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-hotel",
+      "title": "Hospitality and culinary training",
+      "eligibility": "Class 12 for many degrees/diplomas; skill and trade routes can have other entry thresholds.",
+      "typical_time": "Degrees commonly 3–4 years; craft and skill courses vary.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Food safety, service skills, shift work and supervised practice matter; a certificate does not guarantee an international job.",
+      "source_ids": [
+        "nqr"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-pilot",
+      "title": "Commercial pilot licensing",
+      "eligibility": "Prescribed 10+2 Physics/Mathematics or accepted equivalent, medical fitness and aviation eligibility.",
+      "typical_time": "Often 18–36 months or longer for training; weather, flying access, exams and ratings affect time.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "DGCA licensing, flying hours, exams, ratings and medical conditions apply. CPL does not guarantee airline employment.",
+      "source_ids": [
+        "dgca"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-ame",
+      "title": "Aircraft maintenance licensing",
+      "eligibility": "Accepted science/technical education and the approved training or experience route for the licence category.",
+      "typical_time": "Several years of modules and practical experience; course completion is not a licence.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Aerospace engineering degree and aircraft maintenance certification privileges are not interchangeable.",
+      "source_ids": [
+        "dgca"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-aviation",
+      "title": "Aviation operations or service training",
+      "eligibility": "Class 12 or relevant degree depending on role; safety, language, medical and employer conditions vary.",
+      "typical_time": "Role-specific months of training or a relevant degree; operational authorizations can require more.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Pilot, dispatcher, ATC, cabin crew and ground staff have different qualification/authorization requirements.",
+      "source_ids": [
+        "dgca"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-atc",
+      "title": "Air traffic control selection and training",
+      "eligibility": "Specified science/engineering degree and language/other conditions in the recruiting authority's rules.",
+      "typical_time": "Degree plus selection and operational training.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Employer selection, aviation training, medical and operational authorizations apply; no private course guarantees appointment.",
+      "source_ids": [
+        "dgca"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-seadeck",
+      "title": "Merchant-shipping deck officer",
+      "eligibility": "Prescribed Class 12 PCM/English, approved training and seafarer medical conditions.",
+      "typical_time": "Typically approved diploma/degree route plus sea service, competency examinations and certificates.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "DGS-approved training, shipboard berths and certification matter; commercial shipping is not the Indian Navy.",
+      "source_ids": [
+        "shipping"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-seaengine",
+      "title": "Merchant-shipping engineering officer",
+      "eligibility": "Accepted PCM-based marine-engineering degree or approved conversion route.",
+      "typical_time": "Typically 4-year degree route or accepted prior-degree conversion, plus sea-service/certification requirements.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Medical, training approval, sea time and certificates of competency govern progression.",
+      "source_ids": [
+        "shipping"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-rating",
+      "title": "Merchant-shipping rating",
+      "eligibility": "Accepted school qualification and approved pre-sea training for the specific rating route.",
+      "typical_time": "Approved pre-sea training often months, followed by sea service and further certification.",
+      "can_start_education_after": [
+        "10th",
+        "12th_any"
+      ],
+      "important_conditions": "Check age, subjects, medical fitness and training approval. Never assume paid training guarantees a sea berth.",
+      "source_ids": [
+        "shipping"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-agri",
+      "title": "Agricultural or related professional degree",
+      "eligibility": "Prescribed Class 12 science/agriculture subjects for the programme.",
+      "typical_time": "Many agricultural professional bachelor programmes take 4 years.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Agriculture, forestry, fisheries and food programmes have different accepted subjects and employer requirements.",
+      "source_ids": [
+        "icar"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-sport",
+      "title": "Sports training, qualification and performance pathway",
+      "eligibility": "Sport-specific participation, selection, coaching or fitness qualifications appropriate to the role.",
+      "typical_time": "Years of practice; degree/certification durations depend on the occupation.",
+      "can_start_education_after": [
+        "10th",
+        "12th_any"
+      ],
+      "important_conditions": "Competitive results, coaching authorization, safety and actual competence matter. Clinical treatment requires separate health-professional qualification.",
+      "source_ids": [
+        "sai"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-upsc",
+      "title": "Graduate civil-service selection",
+      "eligibility": "Recognized degree and service-specific nationality, age, attempt, medical and other conditions.",
+      "typical_time": "Degree first, then competitive selection; preparation time is variable.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Selection does not guarantee the preferred service, cadre or posting. This is not direct employment after Class 12.",
+      "source_ids": [
+        "upsc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-public",
+      "title": "Post-specific public-sector recruitment",
+      "eligibility": "Class 10, Class 12, diploma, degree or professional education as specified by the exact post.",
+      "typical_time": "Qualification first, then selection and training as required.",
+      "can_start_education_after": [
+        "10th",
+        "12th_any"
+      ],
+      "important_conditions": "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+      "source_ids": [
+        "ssc",
+        "mpsc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-police",
+      "title": "Police selection and training",
+      "eligibility": "School or graduate qualification depending on constable, sub-inspector or officer route; prescribed physical/medical conditions.",
+      "typical_time": "Qualifying education plus selection, training and probation.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Rank-specific rules apply. No numeric physical standard is assumed universal across services or entry routes.",
+      "source_ids": [
+        "police",
+        "mpsc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-bank",
+      "title": "Bank recruitment or relevant finance employment",
+      "eligibility": "Degree for many officer/customer-service routes; specialists need the specified education and sometimes experience.",
+      "typical_time": "Degree plus recruitment/training; specialist progression can take longer.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "IBPS, SBI, RBI and development-finance employers have separate processes; allotment is not final appointment.",
+      "source_ids": [
+        "ibps"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-miloff",
+      "title": "Military officer entry",
+      "eligibility": "Entry-specific Class 12 or graduate qualification; Navy/Air Force technical school routes generally require PCM, with service-specific conditions.",
+      "typical_time": "Selection plus years of academy/service training, varying by entry.",
+      "can_start_education_after": [
+        "12th_any",
+        "12th_pcm"
+      ],
+      "important_conditions": "Army, Navy and Air Force entry conditions differ. Written qualification is followed by prescribed service selection and medical assessment.",
+      "source_ids": [
+        "upsc",
+        "defence"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-miltech",
+      "title": "Military technical officer entry",
+      "eligibility": "Specified PCM school route or accepted engineering qualification for the particular service/branch.",
+      "typical_time": "Degree/academy route plus service-specific training.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Service selection, medical standards, age and branch rules apply; an engineering degree alone does not confer a commission.",
+      "source_ids": [
+        "defence"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-milrank",
+      "title": "Military enlisted and other-rank entry",
+      "eligibility": "Class 10/12, technical or other qualifications depending on the service and trade.",
+      "typical_time": "Selection and service training; tenure follows the actual engagement terms.",
+      "can_start_education_after": [
+        "10th",
+        "12th_any"
+      ],
+      "important_conditions": "Check the exact entry and engagement terms. Do not imply every entry is permanent or all trainees are retained.",
+      "source_ids": [
+        "defence"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-social",
+      "title": "Social-work, development or community-service route",
+      "eligibility": "Relevant degree for professional roles; supervised field training is valuable.",
+      "typical_time": "BSW/related degree commonly 3–4 years; MSW and specialization add time.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Safeguarding, field competence and role boundaries matter; community work is not a substitute for clinical qualification.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-enterprise",
+      "title": "Self-employment or small enterprise",
+      "eligibility": "Practical domain competence, lawful capacity to contract and activity-specific registrations/permits.",
+      "typical_time": "Variable; test demand and build skills before committing capital.",
+      "can_start_education_after": [
+        "10th",
+        "12th_any"
+      ],
+      "important_conditions": "Business revenue is not salary or profit. Age, safety, tax, consumer and professional rules apply.",
+      "source_ids": [
+        "ncs",
+        "nqr"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-govgrad",
+      "title": "Graduate government-post selection",
+      "eligibility": "Recognized degree plus the exact post-specific subject, age, nationality and selection conditions.",
+      "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+      "source_ids": [
+        "ssc",
+        "mpsc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-gov12",
+      "title": "Higher-secondary government-post selection",
+      "eligibility": "Class 12 or equivalent plus any prescribed subjects, typing, skill or other conditions.",
+      "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+      "source_ids": [
+        "ssc",
+        "mpsc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-gov10",
+      "title": "School-level government-post selection",
+      "eligibility": "Class 10 or equivalent plus post-specific trade, physical, skill or other conditions.",
+      "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration.",
+      "can_start_education_after": [
+        "10th"
+      ],
+      "important_conditions": "School-level eligibility for one post does not cover all roles. Each profile's role-specific condition overrides this broad route.",
+      "source_ids": [
+        "ssc",
+        "mpsc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-govtech",
+      "title": "Technical government-post selection",
+      "eligibility": "The prescribed engineering diploma or degree in an accepted branch; experience may also be required.",
+      "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration.",
+      "can_start_education_after": [
+        "12th_pcm"
+      ],
+      "important_conditions": "Branch, admission and employer conditions differ. Diploma does not confer an engineering degree or automatic entry to every institution.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-govscience",
+      "title": "Scientific government-post selection",
+      "eligibility": "Specified science, mathematics, economics, statistics or other subject qualification, often postgraduate.",
+      "typical_time": "Qualifying education plus the authority's selection and training; no guaranteed preparation duration.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Subject prerequisites differ. Research scientist is generally not a direct school-leaver appointment.",
+      "source_ids": [
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-specialedu",
+      "title": "Recognized special-education teacher route",
+      "eligibility": "The RCI-recognized qualification and relevant school-stage/subject conditions accepted for the specific appointment.",
+      "typical_time": "Common examples: 2-year D.El.Ed, 4-year ITEP or eligible degree plus 2-year BEd.",
+      "can_start_education_after": [
+        "12th_any"
+      ],
+      "important_conditions": "Check RCI recognition and registration plus the actual teaching appointment requirements; ordinary teacher education is not automatically equivalent.",
+      "source_ids": [
+        "rci",
+        "ncte"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-prosthetics",
+      "title": "Recognized prosthetics and orthotics route",
+      "eligibility": "Prescribed science eligibility followed by the recognized professional qualification and supervised clinical training.",
+      "typical_time": "Often 2–4 years plus applicable clinical training; exact standard varies by profession.",
+      "can_start_education_after": [
+        "12th_pcb",
+        "12th_pcm",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Verify applicable RCI-recognized education, registration and clinical scope; a fabrication workshop certificate is not equivalent.",
+      "source_ids": [
+        "rci"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    },
+    {
+      "id": "route-medicalphysics",
+      "title": "Qualified medical-physics route",
+      "eligibility": "The accepted physics/medical-physics postgraduate qualification and prescribed clinical preparation for the intended role.",
+      "typical_time": "Bachelor degree commonly 3–4 years; postgraduate study usually adds 1–2 years; research often needs a PhD.",
+      "can_start_education_after": [
+        "12th_pcm",
+        "12th_pcb",
+        "12th_pcmb"
+      ],
+      "important_conditions": "Radiation-safety responsibilities can have additional AERB requirements; generic physics graduation does not establish eligibility.",
+      "source_ids": [
+        "aerb",
+        "ugc"
+      ],
+      "evidence_level": "Editorial pathway synthesis; exact programme, licence and employer rules must be checked."
+    }
+  ]
+}
