@@ -82,7 +82,6 @@
       <a href="/" class="nav-logo-link">
         <div class="nav-logo-badge">
           <img src="/images/ideal-study-library-icon.png" alt="Ideal Study Library Logo" class="nav-logo-img">
-          <span class="logo-aura-ring"></span>
         </div>
         <div class="nav-brand-text">
           <span class="nav-brand-title">Ideal Study Library</span>
@@ -153,8 +152,16 @@
             <span class="title-word">Ambitions</span>
             <span class="title-word">Transform</span>
             <span class="title-word">Into</span>
-            <span class="gold-highlight marker-sweep title-word">Top Ranks</span>
+            <span class="gold-highlight title-word">Top Ranks</span>
           </h1>
+
+          <!-- Fixed-Alignment Bilingual (Hindi / Marathi / English) Typewriter Stage -->
+          <div class="hero-typewriter-stage" aria-live="polite">
+            <span class="hero-typewriter-tag" id="hero-typewriter-tag">हिंदी</span>
+            <div class="hero-typewriter-viewport">
+              <span class="hero-typewriter-text" id="hero-typewriter-text">जहाँ खामोशी बोलती है, और मेहनत रैंक बनती है 🏆</span><span class="hero-typewriter-cursor" aria-hidden="true"></span>
+            </div>
+          </div>
 
           <!-- Systematic Feature Presentation with Animated Loop Highlight -->
           <div class="hero-features-showcase">
@@ -217,40 +224,77 @@
           </div>
         </div>
 
-        <!-- 24-HOUR INTERACTIVE SUN & ACTIVE BATCH CARD -->
+        <!-- HERO RIGHT: REAL SANCTUARY SHOWCASE + 24-HOUR DESK AMBIANCE SIMULATOR -->
         <div>
           <div class="hero-interactive-card">
-            <div class="sun-card-header">
-              <div>
-                <span style="font-size: 0.78rem; font-weight: 800; text-transform: uppercase; color: var(--color-wisdom-gold-dark); letter-spacing: 0.1em;">
-                  24-Hour Desk Ambiance Simulator
-                </span>
-                <div class="sun-live-time" id="sun-live-time">☀️ 09:00 AM</div>
+            <!-- Real Library Campus Visual Showcase -->
+            <div class="hero-campus-showcase" id="hero-campus-stage">
+              <div class="hero-campus-slides">
+                <div class="hero-campus-slide active" data-title="24/7 Chilled AC Reading Hall" data-sub="पिंड्रॉप सायलेंस व थंडगार AC अभ्यास कक्ष • Sector-20">
+                  <img src="/images/24-7-air-conditioned-study-hall-nerul-navi-mumbai.jpg" alt="Ideal Study Library 24/7 Air Conditioned Hall in Nerul West" loading="eager">
+                </div>
+                <div class="hero-campus-slide" data-title="Private LED Cubicles & Sockets" data-sub="प्रत्येक डेस्कवर स्वतंत्र LED लाईट व पॉवर सॉकेट">
+                  <img src="/images/private-study-cubicles-with-led-light-navi-mumbai.jpg" alt="Private Study Cubicles with LED Light at Ideal Study Library" loading="lazy">
+                </div>
+                <div class="hero-campus-slide" data-title="750+ Focused Competitive Aspirants" data-sub="UPSC, MPSC, CA व NEET तयारीसाठी सर्वोत्तम वातावरण">
+                  <img src="/images/students-studying-in-study-library-nerul-navi-mumbai.jpg" alt="Focused Competitive Aspirants Studying at Ideal Study Library" loading="lazy">
+                </div>
+                <div class="hero-campus-slide" data-title="Sacred Peaceful Sanctum" data-sub="माँ सरस्वती की कृपा एवं सकारात्मक अध्ययन ऊर्जा 🪷">
+                  <img src="/images/saraswati-yantra-peaceful-ambience-ideal-library.jpg" alt="Saraswati Yantra Peaceful Ambience at Ideal Study Library" loading="lazy">
+                </div>
               </div>
-              <span class="badge badge-purple" id="active-batch-badge">Batch A • Flexible Open</span>
+
+              <div class="hero-campus-topbar">
+                <span class="hero-campus-live-pill">🏛️ Real Campus • Nerul (W)</span>
+                <a href="#gallery" class="hero-campus-tour-link">📸 Full Tour ↗</a>
+              </div>
+
+              <div class="hero-campus-caption-bar">
+                <div class="hero-campus-caption-text">
+                  <strong id="hero-campus-title">24/7 Chilled AC Reading Hall</strong>
+                  <span id="hero-campus-subtitle">पिंड्रॉप सायलेंस व थंडगार AC अभ्यास कक्ष • Sector-20</span>
+                </div>
+                <div class="hero-campus-dots" role="tablist" aria-label="Campus scenes">
+                  <button class="hero-campus-dot active" type="button" aria-label="Scene 1: AC Reading Hall">1</button>
+                  <button class="hero-campus-dot" type="button" aria-label="Scene 2: Private Cubicles">2</button>
+                  <button class="hero-campus-dot" type="button" aria-label="Scene 3: Focused Aspirants">3</button>
+                  <button class="hero-campus-dot" type="button" aria-label="Scene 4: Saraswati Sanctum">4</button>
+                </div>
+              </div>
             </div>
 
-            <div class="sun-slider-wrap">
-              <div class="sun-slider-labels">
-                <span>6 AM Morning</span>
-                <span>12 PM Noon</span>
-                <span>6 PM Evening</span>
-                <span>12 AM Midnight</span>
+            <!-- Compact 24-Hour Desk Ambiance Simulator -->
+            <div class="hero-simulator-dock">
+              <div class="sun-card-header">
+                <div>
+                  <span class="sun-eyebrow-lbl">24-Hour Desk Ambiance Simulator</span>
+                  <div class="sun-live-time" id="sun-live-time">☀️ 09:00 AM</div>
+                </div>
+                <span class="badge badge-purple" id="active-batch-badge">Batch A • Flexible Open</span>
               </div>
-              <input type="range" min="0" max="23" value="9" class="sun-range-input" id="sun-hour-slider" aria-label="Simulate Hour of Day">
-            </div>
 
-            <div class="sun-batch-preview-box">
-              <div class="batch-preview-top">
-                <span class="batch-preview-name" id="active-batch-name">Batch A: Morning Glory</span>
-                <span class="batch-preview-timing" id="active-batch-timing">6:00 AM – 12:00 PM</span>
+              <div class="sun-slider-wrap">
+                <div class="sun-slider-labels">
+                  <span>6 AM</span>
+                  <span>12 PM</span>
+                  <span>6 PM</span>
+                  <span>12 AM</span>
+                </div>
+                <input type="range" min="0" max="23" value="9" class="sun-range-input" id="sun-hour-slider" aria-label="Simulate Hour of Day">
               </div>
-              <p class="batch-preview-desc" id="active-batch-desc">
-                Fresh sunrise focus slot. Ideal for intense mock tests & early revision.
-              </p>
-              <a href="https://wa.me/918452098352" target="_blank" class="btn btn-outline" id="active-batch-whatsapp-btn" style="width: 100%; font-size: 0.88rem; padding: 0.55rem 1rem;">
-                💬 Reserve This Batch on WhatsApp
-              </a>
+
+              <div class="sun-batch-preview-box">
+                <div class="batch-preview-top">
+                  <span class="batch-preview-name" id="active-batch-name">Batch A: Morning Glory</span>
+                  <span class="batch-preview-timing" id="active-batch-timing">6:00 AM – 12:00 PM</span>
+                </div>
+                <p class="batch-preview-desc" id="active-batch-desc">
+                  Fresh sunrise focus slot. Ideal for intense mock tests & early revision.
+                </p>
+                <a href="https://wa.me/918452098352" target="_blank" class="btn btn-outline" id="active-batch-whatsapp-btn" style="width: 100%; font-size: 0.85rem; padding: 0.5rem 0.9rem;">
+                  💬 Reserve This Batch on WhatsApp
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -437,6 +481,9 @@
           <p class="section-subtitle">
             A visual walkthrough of our peaceful study atmosphere, air-cooled halls, and modern workstation amenities.
           </p>
+          <p class="devanagari-section-hook">
+            ✨ "शांततेचा आणि प्रगतीचा संगम — जहाँ हर घड़ी सिर्फ़ लक्ष्य की बात होती है।"
+          </p>
           
           <div style="display: flex; justify-content: center; gap: 0.5rem; margin-top: 1.5rem; flex-wrap: wrap;">
             <button class="sector-chip-btn gallery-filter-btn active" data-category="all">All Photos</button>
@@ -534,6 +581,9 @@
           <p class="section-subtitle">
             Tap the golden hotspot pins on the workstation below to see every ergonomic feature engineered for your 12+ hour focus sessions.
           </p>
+          <p class="devanagari-section-hook">
+            💡 "पढ़ाई वही जो बिना रुकावट हो — प्रकाश, एकाग्रता आणि आराम यांचा सुंदर मेळ।"
+          </p>
         </div>
 
         <!-- Workstation Interactive Photo Explorer with 3D Light Switch -->
@@ -559,36 +609,6 @@
           </div>
           <!-- Dedicated Hotspot Details Panel Below Photo -->
           <div class="workstation-details-dock" id="hotspot-popover"></div>
-        </div>
-
-        <!-- INTERACTIVE 3D THREE.JS WORKSTATION DESK INSPECTOR -->
-        <div class="workstation-3d-box">
-          <div class="workstation-3d-topbar">
-            <div class="workstation-3d-title-group">
-              <span class="workstation-3d-badge">3D Studio Mode</span>
-              <strong style="color: var(--color-imperial-purple); font-size: 1.05rem;">
-                Virtual Workstation 360° Inspector
-              </strong>
-            </div>
-            <div class="workstation-3d-actions">
-              <button class="btn-3d-control active" id="toggle-3d-lamp-btn" title="Toggle 3D LED Lamp">
-                💡 Lamp: ON
-              </button>
-              <button class="btn-3d-control active" id="toggle-3d-socket-btn" title="Toggle 3-Pin Socket Power">
-                🔌 Socket: Active (240V)
-              </button>
-              <button class="btn-3d-control" id="reset-3d-angle-btn" title="Reset 3D Camera Angle">
-                ↺ Reset View
-              </button>
-            </div>
-          </div>
-
-          <div class="cubicle-3d-canvas-wrap" id="cubicle-3d-canvas-wrap">
-            <canvas id="cubicle-3d-canvas"></canvas>
-            <div class="cubicle-3d-hint">
-              <span>🖱️ Drag to rotate 360°</span> • <span>Tap buttons to test lamp & charging</span>
-            </div>
-          </div>
         </div>
 
         <!-- BEFORE / AFTER FOCUS COMPARISON SLIDER -->
@@ -640,6 +660,9 @@
           <h2 class="section-title">9 Study Batches Crafted for Every Routine</h2>
           <p class="section-subtitle">
             From sunrise revisions to 24/7 round-the-clock workstations.
+          </p>
+          <p class="devanagari-section-hook">
+            🌅 "सुबह की ताज़गी से रात के सन्नाटे तक — स्वप्न तुमचे, शांत वातावरण आमचे!"
           </p>
         </div>
 
@@ -766,6 +789,9 @@
         <h2 class="section-title">Feeling Exhausted, Anxious, or Burnt Out?</h2>
         <p>
           Competitive preparation is a marathon. When self-doubt strikes, take 60 seconds to reset your mind with our sacred box-breathing ritual and science-backed affirmations.
+        </p>
+        <p class="devanagari-spark-hook">
+          🔥 "थकना मना है — थांबायचं नाही, जिंकायचंच! हर पन्ना आपको आपके लक्ष्य के करीब ले जाता है।"
         </p>
         <button class="ignite-spark-btn" id="ignite-spark-btn">
           ⚡ IGNITE MY SPARK ⚡

@@ -241,3 +241,128 @@ export function initSunMoodSlider() {
     updateTimeline(e.target.value);
   });
 }
+
+/**
+ * FIXED-ALIGNMENT BILINGUAL (HINDI / MARATHI / ENGLISH) TYPEWRITER ENGINE
+ * Uses Intl.Segmenter so Devanagari conjuncts & matras never tear while typing or backspacing.
+ */
+export function initHeroTypewriter() {
+  const target = document.getElementById('hero-typewriter-text');
+  const tagEl = document.getElementById('hero-typewriter-tag');
+  if (!target) return;
+
+  const PHRASES = [
+    { lang: 'हिंदी', text: 'जहाँ खामोशी बोलती है, और मेहनत रैंक बनती है 🏆' },
+    { lang: 'मराठी', text: 'शांत अभ्यास, अढळ निश्चय — यशाची खरी सुरुवात 🚩' },
+    { lang: 'ENG', text: '24/7 AC Study Sanctuary for UPSC, MPSC, CA & NEET 🎯' },
+    { lang: 'हिंदी', text: 'सिर्फ़ लाइब्रेरी नहीं — आपकी कामयाबी का मंदिर ✨' },
+    { lang: 'मराठी', text: 'अभ्यासिका अशी, जिथे स्वप्नांना मिळते नवी दिशा 📚' }
+  ];
+
+  // Respect reduced motion
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    target.textContent = PHRASES[0].text;
+    if (tagEl) tagEl.textContent = PHRASES[0].lang;
+    return;
+  }
+
+  const segmenter = typeof Intl !== 'undefined' && Intl.Segmenter
+    ? new Intl.Segmenter('hi-IN', { granularity: 'grapheme' })
+    : null;
+
+  const toGraphemes = (str) => (
+    segmenter
+      ? Array.from(segmenter.segment(str), s => s.segment)
+      : Array.from(str)
+  );
+
+  let phraseIdx = 0;
+  let graphemes = toGraphemes(PHRASES[0].text);
+  let charIdx = graphemes.length;
+  let isDeleting = true;
+
+  // Hold the initial phrase briefly before backspacing into the cycle
+  function tick() {
+    const current = PHRASES[phraseIdx];
+    if (tagEl && tagEl.textContent !== current.lang) {
+      tagEl.textContent = current.lang;
+    }
+
+    if (!isDeleting) {
+      charIdx++;
+      target.textContent = graphemes.slice(0, charIdx).join('');
+      if (charIdx >= graphemes.length) {
+        isDeleting = true;
+        setTimeout(tick, 2200);
+        return;
+      }
+      setTimeout(tick, 44);
+    } else {
+      charIdx--;
+      target.textContent = graphemes.slice(0, charIdx).join('');
+      if (charIdx <= 0) {
+        isDeleting = false;
+        phraseIdx = (phraseIdx + 1) % PHRASES.length;
+        graphemes = toGraphemes(PHRASES[phraseIdx].text);
+        if (tagEl) tagEl.textContent = PHRASES[phraseIdx].lang;
+        setTimeout(tick, 260);
+        return;
+      }
+      setTimeout(tick, 22);
+    }
+  }
+
+  setTimeout(tick, 2000);
+}
+
+/**
+ * HERO REAL LIBRARY VISUAL SHOWCASE (AUTO CROSSFADE + INTERACTIVE SCENES)
+ */
+export function initHeroCampusShowcase() {
+  const stage = document.getElementById('hero-campus-stage');
+  if (!stage) return;
+
+  const slides = Array.from(stage.querySelectorAll('.hero-campus-slide'));
+  const dots = Array.from(stage.querySelectorAll('.hero-campus-dot'));
+  const titleEl = document.getElementById('hero-campus-title');
+  const subEl = document.getElementById('hero-campus-subtitle');
+  if (!slides.length) return;
+
+  let activeIdx = 0;
+  let autoTimer = null;
+
+  function showSlide(index) {
+    activeIdx = (index + slides.length) % slides.length;
+    slides.forEach((s, idx) => s.classList.toggle('active', idx === activeIdx));
+    dots.forEach((d, idx) => d.classList.toggle('active', idx === activeIdx));
+
+    const cur = slides[activeIdx];
+    if (titleEl && cur.dataset.title) titleEl.textContent = cur.dataset.title;
+    if (subEl && cur.dataset.sub) subEl.textContent = cur.dataset.sub;
+  }
+
+  function startAuto() {
+    stopAuto();
+    autoTimer = setInterval(() => showSlide(activeIdx + 1), 4500);
+  }
+
+  function stopAuto() {
+    if (autoTimer) {
+      clearInterval(autoTimer);
+      autoTimer = null;
+    }
+  }
+
+  dots.forEach((dot, idx) => {
+    dot.addEventListener('click', () => {
+      showSlide(idx);
+      startAuto();
+    });
+  });
+
+  stage.addEventListener('mouseenter', stopAuto);
+  stage.addEventListener('mouseleave', startAuto);
+
+  showSlide(0);
+  startAuto();
+}

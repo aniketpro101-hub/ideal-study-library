@@ -3,7 +3,7 @@
  */
 
 import { initNoticeTicker } from './notice-ticker.js';
-import { initHeroParticles, initSunMoodSlider } from './hero-particles.js';
+import { initHeroParticles, initSunMoodSlider, initHeroTypewriter, initHeroCampusShowcase } from './hero-particles.js';
 import { initThoughtOracle } from './thought-oracle.js';
 import { initCubicleExplorer } from './cubicle-explorer.js';
 import { initBatchSection } from './batch-recommender.js';
@@ -18,7 +18,6 @@ import { initConcentrationBooster } from './concentration-booster.js';
 import { initMindRelaxArcade } from './mind-relax-arcade.js';
 import { ApiBridge } from './api-bridge.js';
 import { initLenisScroll } from './lenis-scroll.js';
-import { init3DCubicleExplorer } from './cubicle-3d.js';
 import { initFocusCompare } from './focus-compare.js';
 import { initAcademicLuxury } from './academic-lux.js';
 
@@ -42,9 +41,10 @@ function initAll() {
   safeInit('NoticeTicker', initNoticeTicker);
   safeInit('HeroParticles', initHeroParticles);
   safeInit('SunMoodSlider', initSunMoodSlider);
+  safeInit('HeroTypewriter', initHeroTypewriter);
+  safeInit('HeroCampusShowcase', initHeroCampusShowcase);
   safeInit('ThoughtOracle', initThoughtOracle);
   safeInit('CubicleExplorer', initCubicleExplorer);
-  safeInit('3DCubicleExplorer', init3DCubicleExplorer);
   safeInit('BatchSection', initBatchSection);
   safeInit('Gallery', initGallery);
   safeInit('ReviewsCarousel', initReviewsCarousel);

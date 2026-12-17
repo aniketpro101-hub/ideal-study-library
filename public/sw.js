@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ideal-study-v2.4.0';
+const CACHE_NAME = 'ideal-study-v2.5.0';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
@@ -31,10 +31,16 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
 
-  // For data requests, use Network First, fallback to cache
-  if (url.pathname.startsWith('/data/')) {
+  // Network First for HTML navigations & JSON data (ensures fresh asset hashes after deploys)
+  const isHtmlNav =
+    event.request.mode === 'navigate' ||
+    url.pathname === '/' ||
+    url.pathname.endsWith('.html');
+
+  if (isHtmlNav || url.pathname.startsWith('/data/')) {
     event.respondWith(
       fetch(event.request)
         .then((response) => {
